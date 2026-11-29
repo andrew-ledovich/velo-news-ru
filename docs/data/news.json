@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T20:33:02.120992Z",
+  "generatedAt": "2026-11-29T01:37:31.319612Z",
   "sourceCount": 1,
-  "count": 14,
+  "count": 15,
   "items": [
     {
       "id": "stockanalysis:e2bed8a3fb777aae",
@@ -121,12 +121,21 @@
       "published": null
     },
     {
-      "id": "stockanalysis:3e3faba9308942a9",
-      "titleEn": "Why are CoreWeave and Nebius stocks soaring despite mounting debt risks?",
-      "summaryEn": "Buy CRWV. The key catalyst is a $4.5B Meta-linked loan at ~7–7.5% secured by GPUs and tied to Meta demand—far cheaper than ~18% bond yields. That signals lenders believe cash flows are contract-backed, and it can quickly reduce near-term refinancing stress. The stock’s rebound after heavy shorting also gives upside momentum if the market starts pricing the cheaper funding path. Key Risk: The loan terms fall apart or Meta-linked collateral doesn’t translate into real repayment coverage, forcing CRWV back into high-cost refinancing. Buy NBIS. Management expects $17–$20B of customer prepayments in 2027 plus contract-backed borrowing to cover most of $40–$45B capex, leaving a smaller funding gap. With a cash cushion (~$7.4B), the market can re-rate NBIS if investors believe prepayments are durable and not delayed.",
+      "id": "stockanalysis:c8ad1e22dfccde2a",
+      "titleEn": "Sensormatic Solutions ShopperTrak Analytics Data Indicates Intentional Shopping Shaped Black Friday 2026 in the U.S.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/11/27/coreweave-nebius-stocks-surge-despite-debt-risks/",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128632894/en/Sensormatic-Solutions-ShopperTrak-Analytics-Data-Indicates-Intentional-Shopping-Shaped-Black-Friday-2026-in-the-U.S./",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:60f3b9d2c8518ab5",
+      "titleEn": "Mastercard SpendingPulse: Tech Takes Center Stage This Black Friday as U.S. Retail Sales Rise 5.8% YOY",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128470263/en/Mastercard-SpendingPulse-Tech-Takes-Center-Stage-This-Black-Friday-as-U.S.-Retail-Sales-Rise-5.8-YOY/",
       "published": null
     }
   ]
