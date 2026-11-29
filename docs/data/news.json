@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T09:24:33.245092Z",
+  "generatedAt": "2026-11-29T18:01:12.961457Z",
   "sourceCount": 1,
-  "count": 23,
+  "count": 25,
   "items": [
     {
       "id": "stockanalysis:af7e750b71d20337",
@@ -112,12 +112,30 @@
       "published": null
     },
     {
-      "id": "stockanalysis:0647d4b75c0863c8",
-      "titleEn": "Micron, SK Hynix, SanDisk stocks rise but what's the verdict on demand outlook?",
-      "summaryEn": "Buy MU. The article flags oversupply risk, but also notes supply may stay tight into 2028 because capacity is being steered toward AI-focused HBM and manufacturers can cut production to defend LTA pricing. With MU down >35% in a month, the market is pricing a worse demand collapse than the base-case implies; the rebound signals buyers are already positioning for a “not-quite-glut” outcome. Key Risk: Data-center permitting delays turn into a real demand break and prices roll over faster than manufacturers can cut supply. Buy SK Hynix. It’s up ~6% on the day while the core debate is whether AI infrastructure spending persists. Hynix is better positioned than pure-play conventional DRAM because AI systems pull more HBM, and the article explicitly says capacity allocation toward AI can keep conventional supply constrained. If AI capex holds, Hynix should outperform as the market reprices “tight supply longer.”",
+      "id": "stockanalysis:cceeccb638917456",
+      "titleEn": "Agenus to Present Expanded Outcomes Analysis of BOT+BAL Across Historically Immunotherapy-Resistant Solid Tumors at ESMO Asia Congress 2026",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/11/27/micron-sk-hynix-sandisk-stocks-rise-but-whats-the-verdict-on-demand-outlook/",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261129405521/en/Agenus-to-Present-Expanded-Outcomes-Analysis-of-BOTBAL-Across-Historically-Immunotherapy-Resistant-Solid-Tumors-at-ESMO-Asia-Congress-2026/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b32155297133c3bb",
+      "titleEn": "GE HealthCare showcases innovations advancing connected precision care at RSNA 2026",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128467723/en/GE-HealthCare-showcases-innovations-advancing-connected-precision-care-at-RSNA-2026/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:58ba4d3d26aefb02",
+      "titleEn": "GE HealthCare's icometrix aims to advance multiple sclerosis assessment and tumor segmentation with U.S. FDA 510(k) submission of expanded icobrain capabilities",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128068677/en/GE-HealthCare%E2%80%99s-icometrix-aims-to-advance-multiple-sclerosis-assessment-and-tumor-segmentation-with-U.S.-FDA-510-k-submission-of-expanded-icobrain-capabilities/",
       "published": null
     },
     {
