@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-11-29T01:37:31.319612Z",
+  "generatedAt": "2026-11-29T09:24:33.245092Z",
   "sourceCount": 1,
-  "count": 15,
+  "count": 23,
   "items": [
+    {
+      "id": "stockanalysis:af7e750b71d20337",
+      "titleEn": "Trump Media stock has plunged: Top reasons it may drop below $1 eventually",
+      "summaryEn": "Short Trump Media (DJT). The core business is Truth Social, with traffic down 22% and revenue at ~$3M/quarter—far too small for its valuation. Add heavy dilution/financing pressure from convertible notes and the need to raise ~$850M soon at a much lower stock price. If BTC stays weak, the “only hope” thesis collapses and the stock grinds toward sub-$1. Key Risk: Bitcoin rebounds hard and the company can refinance/avoid forced dilution, stopping the cash crunch narrative. Short TAE Technologies (TAE) or avoid it outright. The proposed merger is framed as a lifeline, but it combines two unprofitable businesses and likely requires more borrowing or dilution. Proxy-advisor pressure signals shareholder pushback risk; if the deal stalls or terms worsen, the market will re-rate TAE’s funding needs and execution risk.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/11/29/trump-media-stock-has-plunged-top-reasons-it-may-drop-below-1-eventually/",
+      "published": null
+    },
     {
       "id": "stockanalysis:e2bed8a3fb777aae",
       "titleEn": "Wall Street's bullish bets tick higher after gold bounces back above $3,600, Main Street maintains bearish bias with payrolls on deck",
@@ -112,12 +121,75 @@
       "published": null
     },
     {
-      "id": "stockanalysis:13015971ff76074f",
-      "titleEn": "Gold rallies above $3,600, silver surges as dollar weakness supports metals - Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in early U.S. trading Friday, extending their recovery from recent lows as a softer U.S. dollar, renewed Chinese physical demand and improving global equity sentiment supported precious metals despite persistent expectations for additional Federal Reserve tightening. Gold climbed back above $3,600.00 an ounce after falling to its lowest level since September 2025 earlier this week, while silver posted substantially stronger gains as bargain hunting and renewed speculative demand accelerated the rebound. Reduced trading activity following Thursday&#x27;s U.S. Thanksgiving holiday also helped ease the liquidation pressure that had weighed on bullion during the recent equity market selloff. Spot gold was trading near $3,649.60 an ounce, up $84.10, or 2.36%, while silver was trading near $43.640, up approximately $2.230, or 5.37%, on the session. Gold had traded between $3,569.60 and $3,686.00 during the day, while silver&#x27;s range extended from $41.630 to $44.690. Wednesday&#x27;s U.S. economic releases reinforced expectations for restrictive Federal Reserve monetary policy as stronger-than-expected economic growth coincided with persistent underlying inflation. The October personal consumption expenditures price index increased 0.3% on the month and 3.8% from a year earlier, while core PCE inflation, excluding food and energy, accelerated to 3.3% annually. The second estimate of third-quarter gross domestic product was revised higher to an annualized 4.3%, indicating continued economic resilience despite elevated borrowing costs. Personal income increased 0.7% in October, while consumer spending advanced 0.3%, although inflation-adjusted spending was essentially unchanged. Initial unemployment claims declined to 189,000, suggesting continued resilience in the labor market, while durable goods orders increased just 0.2%. The stronger growth and inflation figures reinforced expectations for additional Federal Reserve tightening, although Friday&#x27;s recovery in precious metals suggested that easing dollar strength and reduced selling pressure were temporarily offsetting the impact of higher expected interest rates.",
+      "id": "stockanalysis:2bd77a0a569f0676",
+      "titleEn": "AREC Investors Have Opportunity to Join American Resources Corporation Fraud Investigation with SBS Law",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-11-27/gold-rallies-above-3600-silver-surges-dollar-weakness-supports-metals-kitco",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128617981/en/AREC-Investors-Have-Opportunity-to-Join-American-Resources-Corporation-Fraud-Investigation-with-SBS-Law/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:58689761594a60b9",
+      "titleEn": "SA Investors Have Opportunity to Join Seabridge Gold Inc. Fraud Investigation with SBS Law",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128825796/en/SA-Investors-Have-Opportunity-to-Join-Seabridge-Gold-Inc.-Fraud-Investigation-with-SBS-Law/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:815d0b539952633b",
+      "titleEn": "SBC Investors Have Opportunity to Join SBC Medical Group Holdings Incorporated Fraud Investigation with SBS Law",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128794682/en/SBC-Investors-Have-Opportunity-to-Join-SBC-Medical-Group-Holdings-Incorporated-Fraud-Investigation-with-SBS-Law/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c1690e4de091276e",
+      "titleEn": "CYPH Investors Have Opportunity to Join Cypherpunk Technologies Inc. Fraud Investigation with SBS Law",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128204003/en/CYPH-Investors-Have-Opportunity-to-Join-Cypherpunk-Technologies-Inc.-Fraud-Investigation-with-SBS-Law/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0ef596f02323de31",
+      "titleEn": "QTI Investors Have Opportunity to Join QT Imaging Holdings, Inc. Fraud Investigation with SBS Law",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128480127/en/QTI-Investors-Have-Opportunity-to-Join-QT-Imaging-Holdings-Inc.-Fraud-Investigation-with-SBS-Law/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:25d2334858825a18",
+      "titleEn": "AMBA Investors Have Opportunity to Join Ambarella, Inc. Fraud Investigation with SBS Law",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128676268/en/AMBA-Investors-Have-Opportunity-to-Join-Ambarella-Inc.-Fraud-Investigation-with-SBS-Law/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7b8befdb8cc5a350",
+      "titleEn": "GDRX Investors Have Opportunity to Join GoodRx Holdings, Inc. Fraud Investigation with SBS Law",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128006740/en/GDRX-Investors-Have-Opportunity-to-Join-GoodRx-Holdings-Inc.-Fraud-Investigation-with-SBS-Law/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ec413cbf163adb8d",
+      "titleEn": "DY Investors Have Opportunity to Join Dycom Industries, Inc. Fraud Investigation with SBS Law",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261128830602/en/DY-Investors-Have-Opportunity-to-Join-Dycom-Industries-Inc.-Fraud-Investigation-with-SBS-Law/",
       "published": null
     },
     {
