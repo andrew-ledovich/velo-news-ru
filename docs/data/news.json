@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T18:01:12.961457Z",
+  "generatedAt": "2026-11-30T00:04:07.977805Z",
   "sourceCount": 1,
-  "count": 25,
+  "count": 21,
   "items": [
     {
       "id": "stockanalysis:af7e750b71d20337",
@@ -91,24 +91,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/11/27/why-nvidia-pared-opening-gains-to-decline-again-on-friday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:df29c85a84ff899f",
-      "titleEn": "Gold will reach $4,600/oz by Q4 2027 as rates fall, USD gives back 10% overvaluation – J.P. Morgan's Tang",
-      "summaryEn": "(Kitco News) – Gold prices will likely remain under pressure in the near term as monetary policy continues to tighten, but central bank purchases and demand for the precious metal as a hedge against currency debasement will support gold over the medium term, with prices reaching $4600 by year-end 2027, according to Yuxuan Tang, strategist at J.P. Morgan. “I think over the near term it&#x27;s going to be tough, because it&#x27;s not the best environment for gold in a rising yield environment,” she said in a recent interview with CNBC. “And I&#x27;m not talking about the day-to-day moves in Treasuries. It&#x27;s the overall monetary tightening backdrop that is adding pressure to gold.” However, Tang said that conditions will become more favorable for gold in the second half of the coming year.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-11-27/gold-will-reach-4600oz-q4-2027-rates-fall-usd-gives-back-10-overvaluation",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c05321012fc9d2b5",
-      "titleEn": "What's driving SanDisk stock higher today?",
-      "summaryEn": "Buy SNDK. The Nvidia GB200 rack demo shows AI can use far more NAND via SSD “memory expansion,” and SanDisk already has Kioxia JV coverage through 2034 plus accelerating data-center revenue (+61% QoQ) with fiscal Q2 revenue guidance ($12.2B+). The stock is deeply off YTD highs, so any sustained shipment/margin confirmation can re-rate the name quickly. Key Risk: NAND prices fall hard enough that higher volumes don’t translate into profit growth (margin compression wipes out the earnings rebound). Buy Micron (MU) as a higher-beta way to play the same NAND demand theme. If AI servers truly need more SSD-backed flash capacity, the whole NAND supply chain benefits, and MU is positioned to capture incremental pricing/volume as data-center builds expand.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/11/27/whats-driving-sandisk-stock-higher-today/",
       "published": null
     },
     {
@@ -208,24 +190,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.businesswire.com/news/home/20261128830602/en/DY-Investors-Have-Opportunity-to-Join-Dycom-Industries-Inc.-Fraud-Investigation-with-SBS-Law/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c8ad1e22dfccde2a",
-      "titleEn": "Sensormatic Solutions ShopperTrak Analytics Data Indicates Intentional Shopping Shaped Black Friday 2026 in the U.S.",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128632894/en/Sensormatic-Solutions-ShopperTrak-Analytics-Data-Indicates-Intentional-Shopping-Shaped-Black-Friday-2026-in-the-U.S./",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:60f3b9d2c8518ab5",
-      "titleEn": "Mastercard SpendingPulse: Tech Takes Center Stage This Black Friday as U.S. Retail Sales Rise 5.8% YOY",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128470263/en/Mastercard-SpendingPulse-Tech-Takes-Center-Stage-This-Black-Friday-as-U.S.-Retail-Sales-Rise-5.8-YOY/",
       "published": null
     }
   ]
