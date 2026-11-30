@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-11-30T00:04:07.977805Z",
+  "generatedAt": "2026-11-30T08:05:21.254083Z",
   "sourceCount": 1,
-  "count": 21,
+  "count": 18,
   "items": [
+    {
+      "id": "stockanalysis:f408626079d6103c",
+      "titleEn": "SK Hynix outpaces Samsung with an 8% rally: what are investors betting on?",
+      "summaryEn": "Buy SK Hynix. The stock is getting a near-term mechanical bid from doubled daily buybacks (350k→700k shares/day), and it’s trading at a relative valuation discount (~17%) versus Samsung despite faster expected earnings growth and very high operating margins. Add the fundamental catalyst: HBM4 ramp and shipment share gains, plus 2027–2028 production coverage that boosts earnings visibility. Key Risk: Memory pricing collapses faster than HBM4 ramps, crushing margins and making the buyback support look temporary. Sell Samsung Electronics. Even with similar shareholder-return plans, the market is rewarding SK Hynix’s faster buyback acceleration and stronger memory upside. Samsung’s semiconductor margin is lower (~72% vs SK Hynix’s ~80%), and its buybacks are more back-end loaded (finalizing in January), so it has less immediate support while still facing the same memory-cycle risk.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/11/30/sk-hynix-stock-surges-outperforms-samsung/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e7c1321068be1248",
+      "titleEn": "JPMorgan Building Private Club to Court Ultra-Rich Clients",
+      "summaryEn": "JPMorganChase is reportedly developing a new perk for its wealthiest clients: a private club. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); As The Wall Street Journal (WSJ) reported Friday (Nov. 27), the banking giant has for more than a year been renovating a three-story brick building on New York City’s Upper East Side, turning it into a space featuring lounges and a dining room.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ebe8506a1b7d93dc",
+      "titleEn": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
+      "summaryEn": "OpenAI has reportedly countersued Apple , accusing the iPhone maker of stealing trade secrets. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); This new legal action also accuses Apple of blocking OpenAI’s access to hardware suppliers to “compete unfairly by any means available,” the Financial Times (FT) reported Saturday (Nov. 28).",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
+      "published": null
+    },
     {
       "id": "stockanalysis:af7e750b71d20337",
       "titleEn": "Trump Media stock has plunged: Top reasons it may drop below $1 eventually",
@@ -58,39 +85,21 @@
       "published": null
     },
     {
-      "id": "stockanalysis:25233cda01148a14",
-      "titleEn": "Nasdaq, Dow rise over 500 pts as Anthropic pops 11% to lead AI rebound",
-      "summaryEn": "Buy Anthropic (NASDAQ: ANTHR). The stock is up ~11% and reclaimed above its $83 IPO price after heavy infrastructure/financing fears. This is a clean “de-risking” setup: investors are willing to pay again for AI exposure as the market rotates back into beaten-down growth. Key follow-through catalyst is continued AI sentiment improving alongside semis/data-center names. Key Risk: Another wave of funding/infrastructure cost concerns that forces ANTHR to guide higher spending without matching revenue growth. Buy iShares Semiconductor ETF (SOXX) (or SMH). The article shows broad AI rebound participation: Sandisk, Micron, AMD, Broadcom, and the Philadelphia Semiconductor Index all surged while the Nasdaq rallied hard. This is second-order breadth: when the whole AI supply chain moves together, it usually signals the market is rotating back into the entire earnings engine, not just one headline stock.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/11/27/nasdaq-dow-rise-over-500-pts-as-anthropic-pops-11-to-lead-ai-rebound/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a2a4f06e36676b99",
-      "titleEn": "Selling fatigue and seasonal tailwinds fueling gold's recovery – Saxo Bank",
-      "summaryEn": "(Kitco News) - The gold market, while off its overnight highs, continues to hold its recent gains above $3,600 an ounce. Although prices have seen a solid bounce off their recent 15-month lows, one market strategist said that it might still be too early to call a clear bottom in the market. In a comment to Kitco News, Ole Hansen, Head of Commodity Strategy at Saxo Bank, said gold is benefiting from positive seasonal factors and selling fatigue. He added that it is too soon to tell whether higher prices reflect a shift in short-term fundamentals. In a note Thursday, Hansen pointed out that gold has swung from trading 45% above its 200-day moving average in January to 20% below it this week. He described the recent volatility as the deepest drawdown within a 12-month period since the early 1980s.",
+      "id": "stockanalysis:8439faec1eda0ce0",
+      "titleEn": "PRIMERICA HOUSEHOLD BUDGET INDEX™ (HBI™): Middle-Income Purchasing Power Dipped Slightly in October Amid Higher Gas and Heating Costs",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-11-27/selling-fatigue-and-seasonal-tailwinds-fueling-golds-recovery-saxo-bank",
+      "link": "https://www.businesswire.com/news/home/20261129556359/en/PRIMERICA-HOUSEHOLD-BUDGET-INDEX%E2%84%A2-HBI%E2%84%A2-Middle-Income-Purchasing-Power-Dipped-Slightly-in-October-Amid-Higher-Gas-and-Heating-Costs/",
       "published": null
     },
     {
-      "id": "stockanalysis:94e1961680d7564a",
-      "titleEn": "Why Tesla shares jumped 5% on Friday?",
-      "summaryEn": "Buy TSLA. Germany’s antitrust filing to acquire EMAG hints Tesla is securing precision-machining capability for Optimus actuators—exactly the bottleneck for reliable, low-cost mass production. If Tesla can shorten retooling cycles and cut scrap/rework, Optimus economics improve and the market can re-rate TSLA on faster commercialization plus potential supervised-driving EU approval as a near-term catalyst. Key Risk: Tesla can’t integrate EMAG fast enough (or the acquired assets don’t match Optimus needs), so Optimus costs and timelines don’t improve. Buy EMAG. The filing puts EMAG on the radar as a likely acquisition target; even without disclosed assets/pricing, the probability of a deal and deal-related premium tends to lift the stock. If Tesla is serious about actuator machining, EMAG’s core equipment and know-how become more valuable.",
+      "id": "stockanalysis:8107329d5bc25ceb",
+      "titleEn": "Faraday Future Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II, Advances California School District Partnership, and Reaches Key Milestone Toward Majority Ownership of FFR",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "EV",
-      "link": "https://invezz.com/news/2026/11/27/why-tesla-shares-jumped-5-on-friday-emag/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:57c890a64377c442",
-      "titleEn": "Why Nvidia pared opening gains to decline again on Friday?",
-      "summaryEn": "Sell NVDA. The news stacks three separate threats: (1) Blackwell hardware in a Shanghai facility tied to the Alice Huang controversy raises export-licensing and compliance risk, (2) new US export controls are already forcing Dell/Supermicro to halt shipments of Nvidia-chip servers across Southeast Asia, and (3) CreditWatch Negative signals governance/oversight risk that can lead to a downgrade. Together, this pressures both near-term sales and the multiple. Key Risk: A fast, credible resolution that Nvidia is fully compliant (licenses obtained or hardware use proven legitimate) plus clear guidance that export-control revenue at risk is far smaller than estimates. Sell Super Micro Computer (SMCI). The article names Supermicro as one of the manufacturing partners told to halt shipments of servers containing Nvidia chips to Malaysia/Singapore/Thailand/Indonesia. That’s direct demand disruption for SMCI’s AI server pipeline, and it compounds NVDA-specific compliance/export fears into a broader supply-chain hit.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/11/27/why-nvidia-pared-opening-gains-to-decline-again-on-friday/",
+      "topic": "MACRO",
+      "link": "https://www.businesswire.com/news/home/20261129888155/en/Faraday-Future-Announces-FF-OmniMind-Ranks-No.-1-Overall-in-RoboColiseum-Season-II-Advances-California-School-District-Partnership-and-Reaches-Key-Milestone-Toward-Majority-Ownership-of-FFR/",
       "published": null
     },
     {
@@ -154,42 +163,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.businesswire.com/news/home/20261128204003/en/CYPH-Investors-Have-Opportunity-to-Join-Cypherpunk-Technologies-Inc.-Fraud-Investigation-with-SBS-Law/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0ef596f02323de31",
-      "titleEn": "QTI Investors Have Opportunity to Join QT Imaging Holdings, Inc. Fraud Investigation with SBS Law",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128480127/en/QTI-Investors-Have-Opportunity-to-Join-QT-Imaging-Holdings-Inc.-Fraud-Investigation-with-SBS-Law/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:25d2334858825a18",
-      "titleEn": "AMBA Investors Have Opportunity to Join Ambarella, Inc. Fraud Investigation with SBS Law",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128676268/en/AMBA-Investors-Have-Opportunity-to-Join-Ambarella-Inc.-Fraud-Investigation-with-SBS-Law/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7b8befdb8cc5a350",
-      "titleEn": "GDRX Investors Have Opportunity to Join GoodRx Holdings, Inc. Fraud Investigation with SBS Law",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128006740/en/GDRX-Investors-Have-Opportunity-to-Join-GoodRx-Holdings-Inc.-Fraud-Investigation-with-SBS-Law/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ec413cbf163adb8d",
-      "titleEn": "DY Investors Have Opportunity to Join Dycom Industries, Inc. Fraud Investigation with SBS Law",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128830602/en/DY-Investors-Have-Opportunity-to-Join-Dycom-Industries-Inc.-Fraud-Investigation-with-SBS-Law/",
       "published": null
     }
   ]
