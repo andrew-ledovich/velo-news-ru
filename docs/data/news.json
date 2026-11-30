@@ -1,168 +1,168 @@
 {
-  "generatedAt": "2026-11-30T08:05:21.254083Z",
+  "generatedAt": "2026-11-30T21:19:34.921741Z",
   "sourceCount": 1,
   "count": 18,
   "items": [
     {
-      "id": "stockanalysis:f408626079d6103c",
-      "titleEn": "SK Hynix outpaces Samsung with an 8% rally: what are investors betting on?",
-      "summaryEn": "Buy SK Hynix. The stock is getting a near-term mechanical bid from doubled daily buybacks (350k→700k shares/day), and it’s trading at a relative valuation discount (~17%) versus Samsung despite faster expected earnings growth and very high operating margins. Add the fundamental catalyst: HBM4 ramp and shipment share gains, plus 2027–2028 production coverage that boosts earnings visibility. Key Risk: Memory pricing collapses faster than HBM4 ramps, crushing margins and making the buyback support look temporary. Sell Samsung Electronics. Even with similar shareholder-return plans, the market is rewarding SK Hynix’s faster buyback acceleration and stronger memory upside. Samsung’s semiconductor margin is lower (~72% vs SK Hynix’s ~80%), and its buybacks are more back-end loaded (finalizing in January), so it has less immediate support while still facing the same memory-cycle risk.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/11/30/sk-hynix-stock-surges-outperforms-samsung/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e7c1321068be1248",
-      "titleEn": "JPMorgan Building Private Club to Court Ultra-Rich Clients",
-      "summaryEn": "JPMorganChase is reportedly developing a new perk for its wealthiest clients: a private club. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); As The Wall Street Journal (WSJ) reported Friday (Nov. 27), the banking giant has for more than a year been renovating a three-story brick building on New York City’s Upper East Side, turning it into a space featuring lounges and a dining room.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/banking/2026/jpmorgan-building-private-club-to-court-ultra-rich-clients/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ebe8506a1b7d93dc",
-      "titleEn": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
-      "summaryEn": "OpenAI has reportedly countersued Apple , accusing the iPhone maker of stealing trade secrets. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); This new legal action also accuses Apple of blocking OpenAI’s access to hardware suppliers to “compete unfairly by any means available,” the Financial Times (FT) reported Saturday (Nov. 28).",
+      "id": "stockanalysis:c9639e632caa56e9",
+      "titleEn": "Marvell Technology stock nears death cross: will it crash after earnings?",
+      "summaryEn": "Buy Marvell Technology (MRVL). The setup is a high-quality AI supply-chain winner with accelerating revenue/profit and consensus expecting a big EPS jump (76c→$1.10) plus strong forward guidance (revenue +68% to ~$3.73B). The stock is already priced for disappointment (down ~52%, near a death-cross), so upside is skewed if results and guidance land cleanly despite the Lumentum deal. Key Risk: Earnings or forward guidance disappoints—especially if AI accelerator demand or hyperscaler supply ramp slows, making the high valuation (P/E ~33) unjustifiable. Sell/short Marvell (MRVL) if the death-cross confirms and price fails to reclaim $162. Technicals are already bearish (below $162 support; below Supertrend and Ichimoku). If earnings is merely “good” but not strong enough to re-rate the multiple, the market can keep de-risking AI-exposed semis and push toward ~$100.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
+      "link": "https://invezz.com/news/2026/11/30/marvell-technology-stock-nears-death-cross-will-it-crash-after-earnings/",
       "published": null
     },
     {
-      "id": "stockanalysis:af7e750b71d20337",
-      "titleEn": "Trump Media stock has plunged: Top reasons it may drop below $1 eventually",
-      "summaryEn": "Short Trump Media (DJT). The core business is Truth Social, with traffic down 22% and revenue at ~$3M/quarter—far too small for its valuation. Add heavy dilution/financing pressure from convertible notes and the need to raise ~$850M soon at a much lower stock price. If BTC stays weak, the “only hope” thesis collapses and the stock grinds toward sub-$1. Key Risk: Bitcoin rebounds hard and the company can refinance/avoid forced dilution, stopping the cash crunch narrative. Short TAE Technologies (TAE) or avoid it outright. The proposed merger is framed as a lifeline, but it combines two unprofitable businesses and likely requires more borrowing or dilution. Proxy-advisor pressure signals shareholder pushback risk; if the deal stalls or terms worsen, the market will re-rate TAE’s funding needs and execution risk.",
+      "id": "stockanalysis:df9c487f22bdec15",
+      "titleEn": "Gold faces further downside as the Fed makes a major policy mistake – Jay Hatfield",
+      "summaryEn": "(Kitco News) - Gold prices continue to hold critical support above $3,600 an ounce, but the market could face further selling pressure as the Federal Reserve doubles down on its hawkish monetary policy; however, one market strategist is warning that the central bank is making a significant policy mistake that could eventually push the U.S. economy into a recession. In an interview with Kitco News, Jay Hatfield, founder of Infrastructure Capital Advisors, said that although he expects the Federal Reserve to eventually reverse course and cut interest rates next year, investors should remain cautious on gold until there is a clear shift in monetary policy. Hatfield said that following the speculative buying frenzy that drove gold prices to record highs at the start of the year, the precious metal is once again trading on its traditional fundamental drivers: the U.S. dollar and interest rates. Kitco Global Index shows how much of today&#x27;s gold move is the dollar versus the gold market itself.)",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-11-30/gold-faces-further-downside-fed-makes-major-policy-mistake-jay-hatfield",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a08e4200bad2425f",
+      "titleEn": "Why are Micron, SK Hynix and SanDisk stocks rallying on Monday?",
+      "summaryEn": "Buy MU. KB says 2027 DRAM wafer capacity for HBM rises to ~32% (from 22%), tightening conventional DRAM supply just as Micron already sold ~75% of its 2027 supply and has 26 strategic multi-year agreements. Add the $35.2B buyback starting Dec 9—this turns “tight supply” into real EPS support while the market is still pricing oversupply. Key Risk: AI memory demand growth slows and hyperscalers renegotiate/stop long-term DRAM commitments, letting supply catch up and crushing ASPs. Buy SK Hynix. Same core setup as MU: more wafer allocation to HBM (KB: ~32% in 2027) plus evidence customers are prepaying/locking supply years ahead (HBM/DRAM commitments extending into 2028–2029). With the stock down ~14% recently, the upside is from re-rating away from “oversupply is inevitable” toward “capacity is constrained by AI mix.”",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/11/30/why-are-micron-sk-hynix-and-sandisk-stocks-rallying-on-monday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:23da3798b959f97e",
+      "titleEn": "What it may mean for Nvidia stock if Huang invokes 5th Amendment right",
+      "summaryEn": "Nvidia NVDA investors will get their first public look at how Jensen Huang answers lawmakers’ questions about chip exports to China when he appears before the Senate Banking Committee on Dec. 3. On CNBC this morning , former congressional aide Michael Yaki flagged one scenario that could put fresh pressure on Nvidia shares.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/11/30/what-it-may-mean-for-nvidia-stock-if-huang-invokes-5th-amendment-right/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a0d939896feae86e",
+      "titleEn": "SpaceX and Tesla near merger deal: WSJ",
+      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Elon Musk–led SpaceX and Tesla could reach a merger agreement before the end of the year, The Wall Street Journal reported Sunday. The combination of the tech billionaire's two biggest companies could be the largest corporate deal in history.",
+      "source": "Stock Analysis",
+      "topic": "EV",
+      "link": "https://techxplore.com/news/2026-11-spacex-tesla-merger-wsj.html",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0a4040e64d81ab76",
+      "titleEn": "Biotech stocks: why SMMT is soaring but CADL is crashing today",
+      "summaryEn": "Buy Summit Therapeutics (SMMT). The Phase 3 HARMONi-3 head-to-head shows ivonescimab beats Merck’s Keytruda on progression/death (30% risk reduction) and adds ~4 months to median PFS, on a regimen doctors already use. That directly counters the FDA’s earlier “no clear life benefit” stance in a different lung cancer group, and the next survival analysis can re-rate the whole approval odds. Key risk: overall survival fails to confirm the PFS advantage, forcing regulators to deny or narrow approval despite the strong trial comparison. Key Risk: Overall survival doesn’t improve enough to confirm the PFS win, leading to a denial or major label restriction. Key Risk: CADL wins back FDA confidence by proving the missed biopsies didn’t bias results, restoring filing/approval odds.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/11/30/biotech-stocks-why-smmt-is-soaring-but-cadl-is-crashing-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0fb7b1c2b8063ae7",
+      "titleEn": "Rubrik stock is rising before earnings as options market predict a big swing",
+      "summaryEn": "Buy Rubrik (RBRK) into earnings. Options imply a huge move (134% IV) and call positioning is heavier than puts, with calls clustered near $115. The business backdrop is strong (cyber incidents rising; 38% revenue growth; subscription momentum) and the stock is near a technical inflection ($113 23.6% fib). If results confirm, upside likely extends toward ~$120+ rather than mean-reverting. Key Risk: Earnings disappoint—guidance or subscription growth slows enough to make the implied move fade and the stock breaks below ~$100 support. Buy CrowdStrike (CRWD) as a second beneficiary of the same cyber-incident/AI-driven resilience demand. The article highlights ongoing consolidation (CRWD buying Zscaler) and Rubrik’s strength in agentic cyber resilience; that same enterprise security spend tends to lift category leaders when budgets shift toward incident prevention/response and data protection.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/11/30/rubrik-stock-is-rising-before-earnings-as-options-market-predict-a-big-swing/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:d760e7c2f371bb0d",
+      "titleEn": "Gold slips below $3,650, silver weakens as Fed tightening expectations persist - Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were lower in early U.S. trading Monday, retreating from overnight highs as a firmer U.S. dollar and expectations for another Federal Reserve interest rate increase weighed on precious metals ahead of a busy week of economic releases. Gold briefly climbed above $3,700.00 an ounce during Asian trading before reversing its gains, while silver gave back its overnight advance as investors reassessed the outlook for industrial demand and monetary policy. Both metals were headed for their third consecutive monthly declines despite Friday&#x27;s strong recovery, with gold benefiting from continued Chinese central bank buying and underlying geopolitical uncertainty. Spot gold was trading near $3,634.50 an ounce, down $18.50, or 0.51%, while silver was trading near $43.050 an ounce, down $0.570, or 1.31%. Gold had traded between $3,632.40 and $3,703.70 during the session, while silver&#x27;s range extended from $43.020 to $45.110. The latest economic data highlighted continuing tensions between resilient U.S. growth, persistent inflation and uneven global industrial demand. Wednesday&#x27;s U.S. reports indicated that the economy expanded at an annualized 4.3% during the third quarter, while October personal consumption expenditures inflation reached 3.8% annually and core inflation accelerated to 3.3%. Initial unemployment claims declined to 189,000, reinforcing evidence of continued labor market resilience despite weaker manufacturing and housing activity. Meanwhile, China&#x27;s official November manufacturing purchasing managers&#x27; index increased slightly to 49.4 from 49.3 in October, remaining in contraction territory for a second consecutive month. Production improved to 50.5, but new orders remained weak at 49.4, highlighting subdued domestic demand. The figures reinforced concerns about industrial consumption in the world&#x27;s second-largest economy, particularly for silver and base metals. However, continued physical gold accumulation in China provided some longer-term support for bullion, with the People&#x27;s Bank of China purchasing 26 tonnes during October, its largest monthly acquisition since October 2023.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/11/29/trump-media-stock-has-plunged-top-reasons-it-may-drop-below-1-eventually/",
+      "link": "https://www.kitco.com/news/article/2026-11-30/gold-slips-below-3650-silver-weakens-fed-tightening-expectations-persist",
       "published": null
     },
     {
-      "id": "stockanalysis:e2bed8a3fb777aae",
-      "titleEn": "Wall Street's bullish bets tick higher after gold bounces back above $3,600, Main Street maintains bearish bias with payrolls on deck",
-      "summaryEn": "(Kitco News) – Gold prices staged a sharp selloff followed by a strong recovery during the U.S. Thanksgiving-shortened trading week, with bargain-hunting and a weaker U.S. dollar helping the precious metal rebound from last week&#x27;s steep losses after stronger economic data, persistent inflation, and expectations for another Federal Reserve rate hike drove prices to their lowest level in 15 months. Spot gold kicked off the week trading at $3,532.80 per ounce on Sunday evening, and the yellow metal rallied sharply on Monday as the dollar retreated from recent highs and buyers returned following the previous week&#x27;s collapse toward $3,500. The rebound carried gold back above $3,600, with prices setting their weekly high at $3,689.08 per ounce on Monday before sellers returned as traders positioned themselves for Wednesday&#x27;s inflation and economic growth reports. The recovery faded Tuesday after November consumer confidence jumped to 103.3, well above expectations, reinforcing the resilience of the U.S. economy and reducing immediate safe-haven demand. Selling then intensified Wednesday after October PCE inflation rose 3.8% annually and third-quarter GDP growth was revised higher to 4.3%, strengthening expectations that the Fed would raise rates again in December. Gold broke decisively below $3,500 in the wake of the data releases, and set its weekly low at $3,426.35 per ounce on Wednesday, its lowest level since August 2025.",
+      "id": "stockanalysis:5c70f5809887f13b",
+      "titleEn": "Amazon stock gains as Black Friday sales and AWS AI tools boost investor optimism",
+      "summaryEn": "Buy Amazon (AMZN). The setup is twofold: record Black Friday/Cyber Week demand supports near-term e-commerce cash flow, while AWS re:Invent plus new AI productivity tools (Quick Docs/Sheets/Slides) strengthen the “AI platform” story versus Microsoft/Google. AWS is still growing fast (Q3 revenue +39% YoY) and management is guiding to >40% growth in 2027–2028, which the market will reward if re:Invent delivers concrete AI infrastructure and agent adoption. Key Risk: AWS cloud growth slows faster than expected, and the AI tools don’t convert into meaningful new customer spend. Sell Microsoft (MSFT). AWS is pushing directly into Word/Excel/PowerPoint-style workflows with AI agents that edit using connected business data and import/export Microsoft formats. If enterprises start piloting AWS Quick for AI productivity, it can pressure Microsoft’s “default productivity” narrative and slow incremental seat growth or upsell momentum.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/11/30/amazon-stock-gains-as-black-friday-sales-and-aws-ai-tools-boost-investor-optimism/",
       "published": null
     },
     {
-      "id": "stockanalysis:95d68b771c4d85cc",
-      "titleEn": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in late U.S. trading Friday, extending their recovery from recent lows as a technology-led equity rally, improved investor risk appetite and renewed Chinese physical demand supported precious metals despite rising Treasury yields and a firmer dollar. Gold recovered above $3,650.00 an ounce after falling to a 14-month low earlier this week, while silver recorded substantially stronger gains as bargain hunting and renewed speculative demand accelerated the rebound. The advance coincided with Wall Street&#x27;s strongest weekly performance since April 2025, although trading activity remained subdued following Thursday&#x27;s Thanksgiving holiday. At 4:46 p.m. EST, spot gold was trading near $3,653.00 an ounce, up $87.50, or 2.45%, while silver was trading near $43.620, up $2.205, or 5.32%, on the session. Gold traded between $3,569.60 and $3,686.00 during the day, while silver&#x27;s range extended from $41.630 to $44.690. The latest U.S. economic figures continued to highlight the resilience of the American economy despite persistent inflation and signs of weakening activity in selected sectors. Wednesday&#x27;s October personal consumption expenditures price index increased 0.3% on the month and 3.8% from a year earlier, while annual core inflation accelerated to 3.3% , reinforcing concerns about underlying price pressures. The second estimate of third-quarter gross domestic product indicated that the economy expanded at an annualized 4.3%, while personal income increased 0.7% in October and consumer spending advanced 0.3%. Initial unemployment claims declined to 189,000, suggesting continued resilience in the labor market. However, inflation-adjusted consumer spending was essentially unchanged, indicating that higher prices continued to constrain purchasing power. Friday&#x27;s post-Thanksgiving session brought no comparable major economic release, leaving investors focused on the implications of Wednesday&#x27;s data and the outlook for additional Federal Reserve tightening.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:29ea4c35e7d228c9",
-      "titleEn": "Gold and silver bounce from 15-month lows, but Fed risks loom large",
-      "summaryEn": "(Kitco News) - After another difficult week, there appears to be some light at the end of the tunnel; however, some analysts note that it could just be the next oncoming train. In a modest recovery, the gold market is ending the week back above $3,600 an ounce. While prices are on track to end the week with a 3% gain, the precious metal rallied as much as 7.5% from its 15-month low reached midweek, hitting $3,685 an ounce on Friday. Meanwhile, silver has seen an even more impressive recovery, rallying more than 16% in less than two days after testing support near $38 an ounce Wednesday and pushing above $44.50 an ounce Friday.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-11-27/gold-and-silver-bounce-15-month-lows-fed-risks-loom-large",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:dbf18f708980dfe8",
-      "titleEn": "Gold may get a relief rally following the Fed, but Warsh's tone could still hammer prices lower – BubbleBubble Report's Colombo",
-      "summaryEn": "(Kitco News) – Gold ’s long decline from its late-January highs is likely over, but the yellow metal will probably remain in a holding pattern until markets get only a 25-basis-point rate hike and a less hawkish tone from the Federal Reserve, according to Jesse Colombo, independent precious metals analyst and founder of the BubbleBubble Report. “$3,200 to $3,500 was exactly the support zone that I delineated this past weekend,” he said. “The reason why it was significant was because that was where gold consolidated in the summer of 2025. From around mid-April until early September, it was in that range, bounced around, and consolidated before launching into that fall 2025 run. And sure enough, we did bounce off of there and it became oversold according to RSI and other oscillators. The stock market bounced as well the past couple days, so that removed some of the downward pressure of liquidations from precious metals, allowing them to have that bounce.” “I see that as being a strong support,” Colombo said. “I highly doubt it&#x27;s going to drop below there. I don&#x27;t think it will necessarily have to test down [to the lower edge of the range]. I think [Wednesday] was the test.”",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-11-27/gold-may-get-relief-rally-following-fed-warshs-tone-could-still-hammer",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:cb791cf5c60d08d1",
-      "titleEn": "Gold could ride the double tailwind of equities and seasonals higher into the new year – investingLive's Button",
-      "summaryEn": "(Kitco News) – Gold prices are now marching in lockstep with equity valuations, and if the yellow metal’s long-running bullish seasonal pattern kicks in, precious metals could be back on the upswing over the medium term, according to Adam Button, head of currency strategy at investingLive. “Correlations have gone to one this week, in terms of equities and gold,” Button said on Friday afternoon. “There was this intense washout in sentiment earlier in the week, and then a surprising turnaround that has really snowballed in the past three days.” Button said one of the most dependable seasonal trends is also due to kick in, with India’s wedding and festival season, the run-up to Christmas, Chinese New Year, and Valentine’s Day. “The seasonals really pick up for gold here from now, and equities as well,” he said. “If those two are going to go together, that’s a double tailwind there.”",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-11-27/gold-could-ride-double-tailwind-equities-and-seasonals-higher-new-year",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8439faec1eda0ce0",
-      "titleEn": "PRIMERICA HOUSEHOLD BUDGET INDEX™ (HBI™): Middle-Income Purchasing Power Dipped Slightly in October Amid Higher Gas and Heating Costs",
+      "id": "stockanalysis:9c92d665ef324af4",
+      "titleEn": "Ancora Issues Statement of Support for Ashland's Sale to Clariant and CD&amp;R",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261129556359/en/PRIMERICA-HOUSEHOLD-BUDGET-INDEX%E2%84%A2-HBI%E2%84%A2-Middle-Income-Purchasing-Power-Dipped-Slightly-in-October-Amid-Higher-Gas-and-Heating-Costs/",
+      "link": "https://www.businesswire.com/news/home/20261130357875/en/Ancora-Issues-Statement-of-Support-for-Ashland%E2%80%99s-Sale-to-Clariant-and-CDR/",
       "published": null
     },
     {
-      "id": "stockanalysis:8107329d5bc25ceb",
-      "titleEn": "Faraday Future Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II, Advances California School District Partnership, and Reaches Key Milestone Toward Majority Ownership of FFR",
+      "id": "stockanalysis:20b3967e8d8a7b8c",
+      "titleEn": "WSS and Soles4Souls Join Forces This Holiday Season to Put New Shoes on Kids and Create Opportunity Worldwide",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261129888155/en/Faraday-Future-Announces-FF-OmniMind-Ranks-No.-1-Overall-in-RoboColiseum-Season-II-Advances-California-School-District-Partnership-and-Reaches-Key-Milestone-Toward-Majority-Ownership-of-FFR/",
+      "link": "https://www.businesswire.com/news/home/20261130473492/en/WSS-and-Soles4Souls-Join-Forces-This-Holiday-Season-to-Put-New-Shoes-on-Kids-and-Create-Opportunity-Worldwide/",
       "published": null
     },
     {
-      "id": "stockanalysis:cceeccb638917456",
-      "titleEn": "Agenus to Present Expanded Outcomes Analysis of BOT+BAL Across Historically Immunotherapy-Resistant Solid Tumors at ESMO Asia Congress 2026",
+      "id": "stockanalysis:36c40563314fdf8e",
+      "titleEn": "Manhattan Associates Investigation Initiated: Kahn Swick &amp; Foti, LLC Investigates the Officers and Directors of Manhattan Associates, Inc. - MANH",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261129405521/en/Agenus-to-Present-Expanded-Outcomes-Analysis-of-BOTBAL-Across-Historically-Immunotherapy-Resistant-Solid-Tumors-at-ESMO-Asia-Congress-2026/",
+      "link": "https://www.businesswire.com/news/home/20261130158731/en/Manhattan-Associates-Investigation-Initiated-Kahn-Swick-Foti-LLC-Investigates-the-Officers-and-Directors-of-Manhattan-Associates-Inc.---MANH/",
       "published": null
     },
     {
-      "id": "stockanalysis:b32155297133c3bb",
-      "titleEn": "GE HealthCare showcases innovations advancing connected precision care at RSNA 2026",
+      "id": "stockanalysis:0778e310da191582",
+      "titleEn": "T-Mobile US, Inc. to Present at the UBS Global Media and Communications Conference",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128467723/en/GE-HealthCare-showcases-innovations-advancing-connected-precision-care-at-RSNA-2026/",
+      "link": "https://www.businesswire.com/news/home/20261130567650/en/T-Mobile-US-Inc.-to-Present-at-the-UBS-Global-Media-and-Communications-Conference/",
       "published": null
     },
     {
-      "id": "stockanalysis:58ba4d3d26aefb02",
-      "titleEn": "GE HealthCare's icometrix aims to advance multiple sclerosis assessment and tumor segmentation with U.S. FDA 510(k) submission of expanded icobrain capabilities",
+      "id": "stockanalysis:084a52397ed3c7d4",
+      "titleEn": "Union Pacific Recognizes 16 Customers, Suppliers with Sustainability Partner Awards",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128068677/en/GE-HealthCare%E2%80%99s-icometrix-aims-to-advance-multiple-sclerosis-assessment-and-tumor-segmentation-with-U.S.-FDA-510-k-submission-of-expanded-icobrain-capabilities/",
+      "link": "https://www.businesswire.com/news/home/20261130149513/en/Union-Pacific-Recognizes-16-Customers-Suppliers-with-Sustainability-Partner-Awards/",
       "published": null
     },
     {
-      "id": "stockanalysis:2bd77a0a569f0676",
-      "titleEn": "AREC Investors Have Opportunity to Join American Resources Corporation Fraud Investigation with SBS Law",
+      "id": "stockanalysis:8e347a3776ca1268",
+      "titleEn": "Northern Trust's 2027 Wealth Planning Outlook Examines the Changing Demands of Managing Family Wealth",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128617981/en/AREC-Investors-Have-Opportunity-to-Join-American-Resources-Corporation-Fraud-Investigation-with-SBS-Law/",
+      "link": "https://www.businesswire.com/news/home/20261130568585/en/Northern-Trusts-2027-Wealth-Planning-Outlook-Examines-the-Changing-Demands-of-Managing-Family-Wealth/",
       "published": null
     },
     {
-      "id": "stockanalysis:58689761594a60b9",
-      "titleEn": "SA Investors Have Opportunity to Join Seabridge Gold Inc. Fraud Investigation with SBS Law",
+      "id": "stockanalysis:85fa3de5c073b7db",
+      "titleEn": "CORRECTING and REPLACING SBA Communications Corporation to Speak at the UBS Global Media and Communications Conference",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128825796/en/SA-Investors-Have-Opportunity-to-Join-Seabridge-Gold-Inc.-Fraud-Investigation-with-SBS-Law/",
+      "link": "https://www.businesswire.com/news/home/20261130739170/en/CORRECTING-and-REPLACING-SBA-Communications-Corporation-to-Speak-at-the-UBS-Global-Media-and-Communications-Conference/",
       "published": null
     },
     {
-      "id": "stockanalysis:815d0b539952633b",
-      "titleEn": "SBC Investors Have Opportunity to Join SBC Medical Group Holdings Incorporated Fraud Investigation with SBS Law",
+      "id": "stockanalysis:5a468b913cbb17c8",
+      "titleEn": "Nutrien to Outline Three-Year Plan to Deliver $1 Billion in Free Cash Flow Growth and Higher Shareholder Returns at Investor Day",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128794682/en/SBC-Investors-Have-Opportunity-to-Join-SBC-Medical-Group-Holdings-Incorporated-Fraud-Investigation-with-SBS-Law/",
+      "link": "https://www.businesswire.com/news/home/20261129934335/en/Nutrien-to-Outline-Three-Year-Plan-to-Deliver-1-Billion-in-Free-Cash-Flow-Growth-and-Higher-Shareholder-Returns-at-Investor-Day/",
       "published": null
     },
     {
-      "id": "stockanalysis:c1690e4de091276e",
-      "titleEn": "CYPH Investors Have Opportunity to Join Cypherpunk Technologies Inc. Fraud Investigation with SBS Law",
+      "id": "stockanalysis:115942b3bdb0f856",
+      "titleEn": "Andersen Group Inc. Appoints Sandra Breber to Board of Directors",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261128204003/en/CYPH-Investors-Have-Opportunity-to-Join-Cypherpunk-Technologies-Inc.-Fraud-Investigation-with-SBS-Law/",
+      "link": "https://www.businesswire.com/news/home/20261202139472/en/Andersen-Group-Inc.-Appoints-Sandra-Breber-to-Board-of-Directors/",
       "published": null
     }
   ]
