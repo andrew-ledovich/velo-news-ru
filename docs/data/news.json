@@ -1,141 +1,51 @@
 {
-  "generatedAt": "2026-12-01T10:00:35.203244Z",
+  "generatedAt": "2026-12-02T07:55:47.603617Z",
   "sourceCount": 1,
-  "count": 15,
+  "count": 5,
   "items": [
     {
-      "id": "stockanalysis:39b36bb2825fc628",
-      "titleEn": "SoftBank stock rallies 5% despite credit warnings: which market has it right?",
-      "summaryEn": "Buy SoftBank Group. The stock is ~60% below an indicative NAV using updated Arm/Vision Fund marks, and AI-led semis strength is giving the equity a tailwind. If the market re-rates the concentrated Arm + OpenAI exposure, upside is large versus the current price. Credit stress is already priced via CDS, so equity can rally even before refinancing improves. Key Risk: A refinancing shock: credit spreads keep widening and SoftBank can’t roll debt cheaply, forcing asset sales or dilution that crushes the NAV discount thesis. Sell SoftBank CDS protection (buy credit risk). The equity rally despite a 4-year-high CDS suggests the market may be overpricing near-term default risk relative to SoftBank’s demonstrated liquidity actions (bridge repayment, OpenAI-share-backed loan). If spreads mean-revert while AI sentiment holds, CDS tightens and the carry improves.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/01/softbank-stock-rallies-5-despite-credit-warnings-which-market-has-it-right/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:fc6c96cfbbe9f3ba",
-      "titleEn": "He believes in gold, sold it anyway, and now holds only dollars: Chris Vermeulen on why he's waiting",
-      "summaryEn": "(Kitco News) - Selling gold at the top sounds easy until you try it. Everyone you know is buying, the price is climbing every day, and you look like the one person in the room who has lost the plot. \"When you want to sell precious metals at a peak, trust me, you&#x27;re gonna be pretty much the only one who&#x27;s selling it,\" Chris Vermeulen told Kitco News on Monday. \"Everybody will think you&#x27;re ludicrous and crazy.\" .embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-11-30/he-believes-gold-sold-it-anyway-and-now-holds-only-dollars-chris-vermeulen",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ef13454e0d808924",
-      "titleEn": "Gold, silver end November lower despite Hormuz tensions, technology-led stock gains - Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were lower in late U.S. trading Monday, reversing their overnight gains as a stronger dollar and rising Treasury yields pressured precious metals ahead of a series of economic releases that could influence the Federal Reserve&#x27;s December interest rate decision. Gold failed to sustain an early move above $3,700.00 an ounce, while silver retreated after briefly trading above $45.000 as renewed concerns about industrial demand and restrictive monetary policy weighed on the market. Both metals finished November with substantial monthly losses despite Friday&#x27;s recovery and continuing geopolitical tensions involving Iran. At approximately 5:10 p.m. EST, spot gold was trading near $3,625.80 an ounce, down $27.20, or 0.74%, while silver was trading near $42.860, down $0.765, or 1.75%, on the session. Gold traded between $3,607.70 and $3,703.70 during the day, while silver&#x27;s range extended from $42.580 to $45.110. Monday&#x27;s U.S. economic data presented a mixed picture of manufacturing activity, with stronger business conditions in the Chicago region contrasting with slower growth among Texas manufacturers. The November Chicago purchasing managers&#x27; index increased to 57.4 from 55.3 in October, exceeding expectations near 55.0 and indicating a further expansion in regional business activity. However, the Dallas Fed&#x27;s general business activity index declined to 6.8 from 13.4, falling below expectations for 10.2. The survey&#x27;s production index dropped sharply to 4.4 from 15.8, while new orders fell to minus 1.0 from 9.3, indicating a renewed contraction in demand. Capacity utilization declined to 7.7 from 13.7, although employment remained positive at 11.6. Raw material price pressures moderated, with the prices paid index falling to 41.7 from 55.3, but remained elevated by historical standards. The divergent reports suggested that manufacturing growth remained uneven heading into December, reinforcing the importance of Tuesday&#x27;s national ISM manufacturing survey for assessing underlying economic momentum.",
+      "id": "stockanalysis:48c8c97aef26f21e",
+      "titleEn": "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold prices were lower and silver prices were modestly higher in late U.S. trading Tuesday, as a stronger dollar and rising Treasury yields pressured bullion despite escalating tensions in the Strait of Hormuz and another technology-led rally on Wall Street. Gold surrendered its early advance and retreated toward $3,600.00 an ounce after stronger U.S. manufacturing and labor-market figures reinforced expectations for additional Federal Reserve tightening. Silver held modest gains, supported by improving equity-market sentiment, although prices retreated substantially from their morning highs. Spot gold was trading near $3,605.40 an ounce, down $20.40, or 0.56%, while silver was trading near $43.040, up $0.180, or 0.43%, on the session. Gold traded between $3,587.20 and $3,677.20 during the day, while silver&#x27;s range extended from $42.470 to $44.620. The gold price in Canadian dollars was near C$5,148.16 an ounce and the silver price in Canadian dollars near C$61.62, as of 5:00 p.m. ET. Tuesday&#x27;s U.S. economic data indicated that manufacturing activity continued expanding while labor demand remained comparatively resilient, reinforcing expectations that the Federal Reserve will maintain a restrictive monetary policy stance. The Institute for Supply Management&#x27;s November manufacturing purchasing managers&#x27; index eased marginally to 55.4 from 55.5 in October, broadly matching expectations and marking the sector&#x27;s 11th consecutive month of expansion . New orders strengthened to 56.9 from 55.5, while the employment index increased to 54.2 from 52.4, indicating faster hiring. However, the production index declined to 54.8 from 59.0, suggesting a moderation in factory output growth. The prices paid index fell to 70.2 from 75.2, indicating some easing in input inflation, although price pressures remained substantial. Separately, the October Job Openings and Labor Turnover Survey indicated that vacancies increased to approximately 7.7 million from 7.5 million in September, exceeding expectations and reaching their highest level since May 2024. Hiring remained subdued at approximately 5.4 million, while layoffs and voluntary departures changed little. The combination of resilient labor demand, continued manufacturing expansion and elevated input costs provided little reason for policymakers to abandon their tightening bias.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock",
+      "link": "https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street",
       "published": null
     },
     {
-      "id": "stockanalysis:f921ab8ca81bca5c",
-      "titleEn": "Lawsuit Accuses Perplexity of Tracking Users Despite Privacy Toggle",
-      "summaryEn": "A proposed class action lawsuit filed Friday (Nov. 27) in San Francisco alleges that Perplexity AI ’s Comet browser collects the URLs of websites visited by users, even when users switch off a toggle that the company says will stop this tracking, Reuters reported Monday (Nov. 30). &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Perplexity collects this data through software extensions it added to the open-source browser Chromium , according to the report.",
+      "id": "stockanalysis:ea69e1d3f4c97db9",
+      "titleEn": "Nasdaq rises 1.3% as Nvidia leads AI stocks higher in December",
+      "summaryEn": "Buy Nvidia (NVDA). The stock is rebounding on management clarity: Huang denies sensitive leaks and CFO says growth plans hold despite export restrictions. That reduces headline risk and should keep AI semis bid as the Nasdaq rotates back into AI leaders. Key Risk: A new, credible export-control or customer-access violation forces a real downgrade to NVDA’s China revenue outlook. Buy AMD (AMD). It jumped ~8% alongside NVDA, signaling investors are paying for the “AI compute alternatives” trade, not just one name. If NVDA’s narrative stabilizes, AMD’s relative momentum should persist as buyers broaden beyond NVDA.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/auto-draft/",
+      "link": "https://invezz.com/news/2026/12/01/nasdaq-rises-1-3-as-nvidia-leads-ai-stocks-higher-in-december/",
       "published": null
     },
     {
-      "id": "stockanalysis:7a5b88fa2537b6c6",
-      "titleEn": "Gold's fair value remains above $4,000, with risks skewed to the upside - WisdomTree's Nitesh Shah",
-      "summaryEn": "(Kitco News) - The recent selling pressure that pushed gold prices to a 15-month low, testing support just above $3,400 an ounce, did a lot of damage to the market, leaving many investors questioning the precious metal’s role in a portfolio. However, one commodity analyst said that despite the volatility, gold remains an important diversification tool. In an interview with Kitco News, Nitesh Shah, Head of Commodities and Macroeconomic Research at WisdomTree, said that the recent selloff has created an attractive buying opportunity, with gold trading significantly below its fundamental fair value. Despite the recent volatility, he said that his gold valuation model, based on preliminary assumptions, puts the precious metal’s fair value just above $4,000 an ounce. Although prices could fall another couple of hundred dollars in the near term, he said that the potential upside could exceed $1,000 an ounce.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-11-30/golds-fair-value-remains-above-4000-risks-skewed-upside-wisdomtrees-nitesh",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:d5a9959b9258f03e",
-      "titleEn": "Apple Strikes Deals With Over 25 News Publishers to Feed Siri AI",
-      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); This collaboration will enable Siri AI to deliver news content that is accurate and up to date, according to the release. “As Siri AI continues to roll out to users around the world, Apple will partner with additional global and regional publishers to deliver locally relevant news content in Siri AI responses,” the company said in the release.",
+      "id": "stockanalysis:479fb35001569c9e",
+      "titleEn": "Why is AMD stock gaining 8% today?",
+      "summaryEn": "Buy NASDAQ:AMD. Waymo choosing AMD embedded x86 chips is a credible “physical AI” win tied to real fleet scaling (4,000→8,000 vehicles by end-2026). This is not just a lab demo—Waymo needs reliable onboard compute for sensor processing, routing, and vehicle control, which should support sustained embedded demand and improve AMD’s narrative with autonomous-driving customers. Key Risk: Waymo’s robotaxi rollout slips or the program switches to another compute platform, cutting embedded orders faster than AMD expects. Buy Hyundai Motor (KRX:005380) and/or Zeekr parent Geely (HK:0175). The article links Waymo’s fleet growth to Hyundai supplying ~50,000 Ioniq 5 autonomous vehicles and Zeekr providing ~5,100 vehicles by end-2026. If Waymo scales as planned, vehicle supply volumes and related revenue should rise, and AMD’s win reinforces that the autonomy stack is progressing.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/apple-strikes-deals-with-over-25-news-publishers-to-feed-siri-ai/",
+      "link": "https://invezz.com/news/2026/12/01/why-is-amd-stock-gaining-8-today/",
       "published": null
     },
     {
-      "id": "stockanalysis:f2e87fa4246154fe",
-      "titleEn": "Netlist stock jumps 39% as company secures return to Nasdaq after 7 years",
-      "summaryEn": "Buy Netlist (NLST). The stock is returning to Nasdaq Global Select, which typically unlocks institutional access, improves liquidity, and reduces “OTC discount” pressure. The catalyst is real: $200M Samsung upfront + $600M Micron settlement, plus recurring licensing through 2031, and a cash balance around $328M. The 39% jump is the re-rating; the next leg is continued multiple expansion as more funds can own it. Key Risk: A Nasdaq listing doesn’t translate into sustained demand—if the patent licensing revenue disappoints or new settlements stall, the stock will fade fast after the relist pop. Buy Micron (MU). Netlist’s settlements with MU validate that major memory players are willing to pay for IP and keep licensing cash flowing. That reduces tail risk of disruptive IP litigation across the sector and supports MU’s confidence in ongoing licensing/production economics. If Netlist can monetize broadly, it’s a positive read-through for MU’s legal and cash-flow stability.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/11/30/netlist-stock-jumps-39-as-company-secures-return-to-nasdaq-after-7-years/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:833ffa9ed5f2979e",
-      "titleEn": "ChatGPT turns 4: these 3 stocks have outperformed Nvidia since its launch",
-      "summaryEn": "Buy CVNA. The article highlights a massive post-ChatGPT rerating tied to a real turnaround plus AI/agentic commerce ambitions (better solutions, faster/lower-cost supply chains). The setup is asymmetric: if AI agents improve pricing, inventory, and logistics, the market can keep rewarding execution beyond the initial “AI hype” bounce. Key Risk: Another downturn in used-car demand or financing costs that forces Carvana back toward distress, overwhelming any AI upside. Buy PLTR. The stock’s outsized AI-era performance is tied to software that helps businesses analyze data and improve operations—exactly where AI adoption turns into budgets. If more companies deploy AI for decision-making and workflow automation, Palantir can capture that spend as an “operational AI” layer rather than a consumer-facing tool.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/11/30/chatgpt-turns-4-these-3-stocks-have-outperformed-nvidia-since-its-launch/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:477ef6952af5736b",
-      "titleEn": "Here's why CoreWeave, Nebius, and Sharon AI stocks are rising today",
-      "summaryEn": "Buy CRWV. It’s down >50% from its YTD high and is rebounding for a third straight day with the whole “neocloud” basket. If AI infrastructure demand keeps accelerating (Gartner) and the market stays risk-on into/after Jensen Huang testimony, CRWV should keep catching up versus the broader AI complex. Key Risk: The rebound is a dead-cat bounce and CRWV breaks back below the recent lows as AI capex expectations fade. Buy NBIS. It’s also down >50% from its YTD peak and moving with the same AI-rotation bid. If Anthropic’s rebound signals sustained AI demand and investors keep rotating into AI infrastructure names, NBIS has room to re-rate from depressed levels.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/11/30/heres-why-coreweave-nebius-and-sharon-ai-stocks-are-rising-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8aa98c36652f1323",
-      "titleEn": "Gold faces near-term pressure from strong US data and equity rebound, but fiscal concerns and sovereign demand support long-term – Standard Chartered",
-      "summaryEn": "(Kitco News) – Gold prices could see more pressure in the near term as U.S. data shows continued resilience, while equities continue to rebound from their recent lows, but the downside is likely limited, while central bank demand combined with investor worries about governments’ deteriorating fiscal positions will support prices over the longer term, according to strategists at Standard Chartered. “US equity volatility has returned to levels previously seen during last year’s Liberation Day tariffs,” wrote Senior Investment Strategists Fook Hien Yap and Vincent Tan on Friday. “The downturn in US equities from their October record high has taken valuations back to 2022 bear market levels. Our quantitative models still signal caution, but investor positioning and sentiment suggest the market is oversold, with potential for strong forward returns, based on history.” The strategists remained Neutral on equities through the recent stock market sell-off, but they are now upgrading their position on global equities to Overweight as valuations improve. “President Trump’s intervention at Nvidia reinforces our view that AI spending remains central to the US growth outlook,” they said.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.kitco.com/news/article/2026-11-30/gold-faces-near-term-pressure-strong-us-data-and-equity-rebound-fiscal",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:4ca8e465e97058a3",
-      "titleEn": "GeoPark Announces Changes to Its Board of Directors",
+      "id": "stockanalysis:79697ab833e13302",
+      "titleEn": "DAVE Investors Have Opportunity to Join Dave Inc. Fraud Investigation with SBS Law",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261130091617/en/GeoPark-Announces-Changes-to-Its-Board-of-Directors/",
+      "link": "https://www.businesswire.com/news/home/20261201896772/en/DAVE-Investors-Have-Opportunity-to-Join-Dave-Inc.-Fraud-Investigation-with-SBS-Law/",
       "published": null
     },
     {
-      "id": "stockanalysis:157a98e77434be52",
-      "titleEn": "MasTec Announces Pricing of $1,500,000,000 of Senior Notes",
+      "id": "stockanalysis:7549b5f932b3c1cf",
+      "titleEn": "Carlisle Companies Elects Mark Rourke to its Board of Directors",
       "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261130730470/en/MasTec-Announces-Pricing-of-1500000000-of-Senior-Notes/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:19ce2c210004b8d7",
-      "titleEn": "Lost Money on Trip.com Group Limited Shares? The Law Offices of Frank R.",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261130740560/en/Lost-Money-on-Trip.com-Group-Limited-Shares-The-Law-Offices-of-Frank-R.-Cruz-Investigates-Potential-Securities-Fraud-After-17-Stock-Decline/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:1d34eef164192511",
-      "titleEn": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.businesswire.com/news/home/20261130596383/en/Royal-Gold-Acquires-Royalties-on-the-Large-Scale-Long-Life-MARA-and-La-Arena-II-Copper-Gold-Development-Projects-Operated-by-Glencore-and-Zijin-Mining/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:de9190aee639ce3e",
-      "titleEn": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261130172348/en/Pan-American-Silver-Announces-Non-core-Asset-Divestments-for-Total-Cash-Consideration-of-up-to-US300-Million/",
+      "link": "https://www.businesswire.com/news/home/20261201948576/en/Carlisle-Companies-Elects-Mark-Rourke-to-its-Board-of-Directors/",
       "published": null
     }
   ]
