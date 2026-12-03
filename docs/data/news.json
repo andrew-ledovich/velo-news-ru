@@ -1,51 +1,96 @@
 {
-  "generatedAt": "2026-12-02T07:55:47.603617Z",
+  "generatedAt": "2026-12-03T09:36:21.310826Z",
   "sourceCount": 1,
-  "count": 5,
+  "count": 10,
   "items": [
     {
-      "id": "stockanalysis:48c8c97aef26f21e",
-      "titleEn": "Gold retreats toward $3,600 as yields rise, silver holds gains amid Wall Street rally - Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold prices were lower and silver prices were modestly higher in late U.S. trading Tuesday, as a stronger dollar and rising Treasury yields pressured bullion despite escalating tensions in the Strait of Hormuz and another technology-led rally on Wall Street. Gold surrendered its early advance and retreated toward $3,600.00 an ounce after stronger U.S. manufacturing and labor-market figures reinforced expectations for additional Federal Reserve tightening. Silver held modest gains, supported by improving equity-market sentiment, although prices retreated substantially from their morning highs. Spot gold was trading near $3,605.40 an ounce, down $20.40, or 0.56%, while silver was trading near $43.040, up $0.180, or 0.43%, on the session. Gold traded between $3,587.20 and $3,677.20 during the day, while silver&#x27;s range extended from $42.470 to $44.620. The gold price in Canadian dollars was near C$5,148.16 an ounce and the silver price in Canadian dollars near C$61.62, as of 5:00 p.m. ET. Tuesday&#x27;s U.S. economic data indicated that manufacturing activity continued expanding while labor demand remained comparatively resilient, reinforcing expectations that the Federal Reserve will maintain a restrictive monetary policy stance. The Institute for Supply Management&#x27;s November manufacturing purchasing managers&#x27; index eased marginally to 55.4 from 55.5 in October, broadly matching expectations and marking the sector&#x27;s 11th consecutive month of expansion . New orders strengthened to 56.9 from 55.5, while the employment index increased to 54.2 from 52.4, indicating faster hiring. However, the production index declined to 54.8 from 59.0, suggesting a moderation in factory output growth. The prices paid index fell to 70.2 from 75.2, indicating some easing in input inflation, although price pressures remained substantial. Separately, the October Job Openings and Labor Turnover Survey indicated that vacancies increased to approximately 7.7 million from 7.5 million in September, exceeding expectations and reaching their highest level since May 2024. Hiring remained subdued at approximately 5.4 million, while layoffs and voluntary departures changed little. The combination of resilient labor demand, continued manufacturing expansion and elevated input costs provided little reason for policymakers to abandon their tightening bias.",
+      "id": "stockanalysis:812176f85da6bb32",
+      "titleEn": "Why Snowflake added $7.5 billion in market value despite an earnings miss",
+      "summaryEn": "Buy NYSE:SNOW. The stock jumped on accelerating product revenue (+45% YoY), raised annual product revenue forecast ($6.232B; ~39% growth), and improving net revenue retention (129%). The earnings miss is being treated as a timing issue while guidance and retention show demand is still strengthening. Key risk: AI workloads fail to offset lower margins—product gross margin keeps sliding faster than management can raise operating margin, forcing a valuation reset. Key Risk: AI-driven demand doesn’t expand enough to protect margins, leading to a valuation reset. Buy MSFT. Snowflake replaced a fixed $1B Azure spend with a multibillion, ~5-year arrangement that adds infrastructure capacity. Even if it’s not guaranteed sales, it supports Snowflake’s ability to scale AI/consumption workloads, which should keep Snowflake’s growth trajectory intact and support Azure usage. Key risk: the Azure deal is mostly capacity with weak incremental consumption—Snowflake’s AI usage doesn’t materialize, limiting Azure upside.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/03/snowflake-stock-earnings-ai-revenue-growth/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f7feedaef5a4f810",
+      "titleEn": "Xiaomi stock has plunged this year: Will smartphone and EV woes drive it lower?",
+      "summaryEn": "Sell Xiaomi (1810.HK). The news shows a double hit: smartphone share loss is worst at the low end where Xiaomi competes, and margins are getting squeezed by rising component costs. Results confirm it (revenue -7.4%, net income -48.5%). The chart adds fuel: a weekly death cross is forming and price is below the 61.8% Fibonacci level, with H$21.4 the next support—if it breaks, downside likely accelerates. Key Risk: A sharp rebound in smartphone demand or pricing power that reverses the earnings slide and breaks the technical downtrend. Sell a China low-end smartphone basket versus Apple/Samsung exposure: short Xiaomi (1810.HK) and pair with shorts in other China value handset makers, while staying lighter on Apple/Samsung. The article says shipments fell across all vendors, but Xiaomi and other low-end-focused brands were hit hardest (29.2% shipment drop vs ~4–6% for Apple/Samsung). If memory costs keep pressuring the low end, the relative weakness should persist even if the overall market stabilizes.",
+      "source": "Stock Analysis",
+      "topic": "EV",
+      "link": "https://invezz.com/news/2026/12/03/xiaomi-stock-has-plunged-this-year-will-smartphone-and-ev-woes-drive-it-lower/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c5b176042ba1d420",
+      "titleEn": "Why Salesforce stock plunged 11% after it raised its annual sales forecast",
+      "summaryEn": "Buy MSFT. Salesforce’s AI monetisation uncertainty is a near-term negative for CRM-specific sentiment, but it’s also a positive for Microsoft’s enterprise AI stack (Azure + Copilot) where customers can deploy AI without betting on Salesforce’s conversion speed. If enterprises slow down on incremental CRM spend while they validate AI ROI, they still keep funding platform AI budgets—Microsoft is the default enterprise AI infrastructure. Key Risk: Enterprises shift AI spend toward Salesforce’s agent integrations faster than expected, boosting CRM demand and weakening the relative MSFT advantage. Sell CRM. The stock sold off on guidance: Q4 revenue and EPS guidance missed, and cRPO growth (the contracted revenue pipeline) is forecast to slow sharply (14%→9%). That’s the monetisation test for AI failing in the numbers—usage is rising, but contracted revenue momentum is decelerating. Even with a higher FY27 revenue range, the market is paying for faster conversion of AI/Slackbot/agent activity into durable revenue.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/03/salesforce-stock-falls-earnings-revenue-guidance-ai/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:81bc2e3d3eaa3497",
+      "titleEn": "Why SK Hynix is jumping 4% and Samsung 2% despite aggressive retail selling",
+      "summaryEn": "Buy SK Hynix. The news confirms a real NAND/DRAM demand tailwind: data centers are ~50% of NAND demand and could reach 60%, while AI customers aren’t cutting memory spend (inventory cited as ~10 days). Exports and DRAM pricing are already moving (DRAM export prices +22% in November). Valuation is cheap versus 2027 earnings (about 2.2x), so even a partial normalization of supply tightness can re-rate the stock. Key upside catalyst: pricing strength plus constrained supply (new capacity takes ~3 years). Key Risk: DRAM/NAND pricing breaks fast because major customers suddenly reduce AI infrastructure spending or inventory is replenished sooner than expected. Buy Samsung. Same demand/supply setup as SK Hynix, but with strong near-term momentum from foreign inflows despite retail selling. The article points to record exports (+264.9% overall; memory +297%) and rising DRAM prices, which should support earnings through the cycle. Valuation is also low (around 2.5x projected 2027 earnings), so the market is underpricing the duration of the memory shortage. If pricing holds, the multiple can expand even without perfect earnings.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/03/why-sk-hynix-is-jumping-4-and-samsung-2-despite-aggressive-retail-selling/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:4d72775c32763809",
+      "titleEn": "Harrington names 3 stocks worth owning amid market turmoil",
+      "summaryEn": "Buy Uber (UBER). The thesis is that autonomous/agentic AI won’t replace Uber’s core cash engine soon; instead, Uber’s strong free cash flow and trusted consumer platform let it fund partnerships and stay the rider-to-fleet link. Delivery scaling toward rides plus capital return supports upside even if headlines stay negative. Key Risk: A sustained drop in take rates or trips that forces Uber to burn cash instead of generating free cash flow. Buy Sabra Health Care REIT (SBRA). The thesis is demographic demand for senior housing and skilled nursing creates long-run occupancy and rent growth, while the ~5.7% dividend gives you paid waiting. Lease repricing and operating mix shift toward senior housing should lift earnings through the cycle.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/03/harrington-names-3-stocks-worth-owning-amid-market-turmoil/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:8f1957fa3bc801d2",
+      "titleEn": "Instacart Courts Multi-Store Shoppers With Delivery Fee-Free Second Orders",
+      "summaryEn": "Instacart now enables shoppers who have placed an order at one store to place an order at a second store with no delivery fee and no order minimum on the second one if they place it within 30 minutes, the company said in a Wednesday (Dec. 2) blog post . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); This feature, ExtraCart, was made available nationwide Wednesday, according to the post.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/delivery/2026/instacart-courts-multi-store-shoppers-with-delivery-fee-free-second-orders/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:8a8ccea2a9533382",
+      "titleEn": "Macy's Says Lower-Income Shoppers Are Its Weakest Spot Heading Into the Holidays",
+      "summaryEn": "Macy’s raised its full-year sales outlook Wednesday (Dec. 2), but it also warned that lower-income shoppers are spending less. The department store chain’s shares fell more than 15% after it held its holiday-quarter sales forecast steady, according to Seeking Alpha. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The results add to a familiar picture. Wealthier households keep buying, while budget-strapped families cut back.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/retail/2026/macys-says-lower-income-shoppers-are-its-weakest-spot-heading-into-the-holidays/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:de28b2ac5ecdee8c",
+      "titleEn": "Gold gains $54, silver jumps over 3% despite rising yields, hawkish Fed expectations - Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in late U.S. trading Wednesday, extending their recovery from November&#x27;s steep losses despite a comparatively firm dollar, rising Treasury yields and expectations for another Federal Reserve interest rate increase next week. Gold climbed above $3,650.00 an ounce, while silver outperformed as renewed buying interest and a declining gold-silver ratio supported the white metal. Weaker-than-expected U.S. private-sector employment growth provided some support for bullion, although the broader labor market outlook remained uncertain ahead of Friday&#x27;s official employment report. Continuing tensions in the Strait of Hormuz also maintained underlying defensive demand. Spot gold was trading near $3,659.70 an ounce, up $54.10, or 1.50%, while silver was trading near $44.400, up $1.360, or 3.16%, on the session. The gold price in Canadian dollars was trading near C$5,213.03 an ounce and the silver price in Canadian dollars was trading near C$63.935 as of 5:50 p.m. ET. Wednesday&#x27;s U.S. economic data indicated that private-sector employment growth remained relatively subdued in November, adding to uncertainty about the strength of the labor market ahead of the Federal Reserve&#x27;s December policy meeting. Private employers added 76,000 jobs during the month, slightly below expectations near 80,000, while October&#x27;s increase was revised lower to 67,000 from 86,000. Service-producing industries accounted for most of the gains, with education and health services adding 40,000 positions, leisure and hospitality increasing employment by 18,000 and financial activities adding 13,000. Manufacturing employment declined by 5,000, while natural resources and mining lost 4,000 jobs. Annual pay growth for workers remaining in their jobs was 3.3%. The figures followed Tuesday&#x27;s stronger economic reports, when the November ISM manufacturing index registered 55.4, marking continued expansion, while October job openings increased to approximately 7.7 million . The combination of modest private hiring, relatively resilient labor demand and persistent manufacturing price pressures highlighted the uneven economic outlook confronting Federal Reserve policymakers.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-01/gold-retreats-toward-3600-yields-rise-silver-holds-gains-amid-wall-street",
+      "link": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed",
       "published": null
     },
     {
-      "id": "stockanalysis:ea69e1d3f4c97db9",
-      "titleEn": "Nasdaq rises 1.3% as Nvidia leads AI stocks higher in December",
-      "summaryEn": "Buy Nvidia (NVDA). The stock is rebounding on management clarity: Huang denies sensitive leaks and CFO says growth plans hold despite export restrictions. That reduces headline risk and should keep AI semis bid as the Nasdaq rotates back into AI leaders. Key Risk: A new, credible export-control or customer-access violation forces a real downgrade to NVDA’s China revenue outlook. Buy AMD (AMD). It jumped ~8% alongside NVDA, signaling investors are paying for the “AI compute alternatives” trade, not just one name. If NVDA’s narrative stabilizes, AMD’s relative momentum should persist as buyers broaden beyond NVDA.",
+      "id": "stockanalysis:c0856c5c47948094",
+      "titleEn": "Gold slides as market liquidity evaporates, but U.S. and China currency debasement will supercharge it – Sprott's Paul Wong",
+      "summaryEn": "(Kitco News) – Gold prices are sliding in the near term as liquidity drains out of not just precious metals, but the entire market, but the inevitable currency debasement that is the only viable solution to the sovereign debt crisis will set gold on the same trajectory they saw in the 1970s, according to Paul Wong, managing partner and market strategist at Sprott Inc. “I think the overall story is liquidity is being squeezed out of markets in general, period,” he said. “The fact that you have these wild up and down days… during the big down leg, dealer gamma went to negative. When you&#x27;re negative gamma, you have to sell when the market goes down, you have to buy when the market goes up. So that acts as an amplifying force to the overall market direction. You had a lot of leveraged ETF flows; I saw some numbers like $30 billion swings both ways, down on Friday, up on Monday. The swings are so wild that you have to sell your options, you have to flatten your position, or else your puts become worthless in a matter of seconds.” The key problem, Wong said, is where all the liquidity that is deserting the market is going. “Let&#x27;s look at the U.S. dollar,” he said. “It&#x27;s been going higher and higher. Yields generally are heading higher – despite the recent intraday swings, directionally the last three to six months, they&#x27;re a lot higher. The Fed is signaling they&#x27;re going to be raising rates. Sovereign debt levels are near breaking. The stuff in France is just a visual expression of the sovereign bond markets breaking. It&#x27;s the inability to finance those massive levels of entitlements. They&#x27;re funded by debt, and they&#x27;re forced to cut back, and they can&#x27;t. You have a population that&#x27;s literally rioting on the back of that.”",
       "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/01/nasdaq-rises-1-3-as-nvidia-leads-ai-stocks-higher-in-december/",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-02/gold-slides-market-liquidity-evaporates-us-and-china-currency-debasement",
       "published": null
     },
     {
-      "id": "stockanalysis:479fb35001569c9e",
-      "titleEn": "Why is AMD stock gaining 8% today?",
-      "summaryEn": "Buy NASDAQ:AMD. Waymo choosing AMD embedded x86 chips is a credible “physical AI” win tied to real fleet scaling (4,000→8,000 vehicles by end-2026). This is not just a lab demo—Waymo needs reliable onboard compute for sensor processing, routing, and vehicle control, which should support sustained embedded demand and improve AMD’s narrative with autonomous-driving customers. Key Risk: Waymo’s robotaxi rollout slips or the program switches to another compute platform, cutting embedded orders faster than AMD expects. Buy Hyundai Motor (KRX:005380) and/or Zeekr parent Geely (HK:0175). The article links Waymo’s fleet growth to Hyundai supplying ~50,000 Ioniq 5 autonomous vehicles and Zeekr providing ~5,100 vehicles by end-2026. If Waymo scales as planned, vehicle supply volumes and related revenue should rise, and AMD’s win reinforces that the autonomy stack is progressing.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/01/why-is-amd-stock-gaining-8-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:79697ab833e13302",
-      "titleEn": "DAVE Investors Have Opportunity to Join Dave Inc. Fraud Investigation with SBS Law",
-      "summaryEn": null,
+      "id": "stockanalysis:b39e9f070a9bb6fe",
+      "titleEn": "UPS CEO Says Holiday Package Volume Meets or Beats Retailers' Expectations",
+      "summaryEn": "Holiday package volume so far is meeting or exceeding retailers’ expectations, UPS CEO Carol Tome told Reuters in a Wednesday (Dec. 2) report. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); UPS’s retailer customers “gave us forecasts before the midterm election, and actually their forecasts are holding, if not a little better,” Tome said, according to the report.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261201896772/en/DAVE-Investors-Have-Opportunity-to-Join-Dave-Inc.-Fraud-Investigation-with-SBS-Law/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7549b5f932b3c1cf",
-      "titleEn": "Carlisle Companies Elects Mark Rourke to its Board of Directors",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.businesswire.com/news/home/20261201948576/en/Carlisle-Companies-Elects-Mark-Rourke-to-its-Board-of-Directors/",
+      "link": "https://www.pymnts.com/news/delivery/2026/ups-ceo-says-holiday-package-volume-meets-beats-retailers-expectations/",
       "published": null
     }
   ]
