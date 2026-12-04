@@ -1,8 +1,143 @@
 {
-  "generatedAt": "2026-12-04T07:00:06.434446Z",
+  "generatedAt": "2026-12-04T15:43:38.458685Z",
   "sourceCount": 1,
-  "count": 7,
+  "count": 17,
   "items": [
+    {
+      "id": "stockanalysis:a925e7e5e9193e47",
+      "titleEn": "Gold price bounce from near session lows after U.S. economy lost 6k jobs in November",
+      "summaryEn": "(Kitco News) - The gold market is testing resistance just below $3,700 an ounce, attracting renewed safe-haven demand as the U.S. economy unexpectedly shed jobs last month, significantly underperforming economists’ expectations. U.S. nonfarm payrolls fell by 6,000 in November, the Bureau of Labor Statistics reported Friday, marking the first contraction in the labor market since August. The employment data significantly missed consensus forecasts, as economists had anticipated job gains of around 92,000. However, the unemployment rate dropped to 4.0%, down from October’s reading of 4.1%. Economists were expecting to see an unchanged reading.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-04/gold-price-bounce-near-session-lows-after-us-economy-lost-6k-jobs-november",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ce4ccbcd95762aea",
+      "titleEn": "Oracle stock is going down today: here's why OpenAI is to blame",
+      "summaryEn": "Buy Broadcom (AVGO). If OpenAI slows, the market may fear AI capex cuts, but the second-order effect is that hyperscalers push harder on efficiency and faster deployment—favoring companies that sell the infrastructure “plumbing” (networking/accelerators/software) rather than pure build-out. AVGO tends to benefit when customers optimize spend and still need compute and connectivity. Thesis breaks if hyperscalers truly slash AI infrastructure budgets across the board. Key Risk: Hyperscalers cut AI infrastructure spending materially, not just shift vendors or optimize costs. Sell ORCL. The news ties OpenAI’s slowdown to Oracle’s AI data-center demand, and the market is already pricing more downside: ORCL is below key moving averages, broke $115.20 support, and RSI is weak. If OpenAI growth decelerates further, Oracle’s AI backlog skepticism returns and investors keep de-risking the stock. Target $100 then $90; thesis breaks on a sustained reclaim above $115.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/oracle-stock-is-going-down-today-heres-why-openai-is-to-blame/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e7e001569dadf0aa",
+      "titleEn": "DRAM ETF jumps as a key constituent launches a $14 billion buyback",
+      "summaryEn": "Buy Kioxia. The $14B buyback plus accelerating fundamentals (revenue +40% QoQ, operating profit +57% QoQ) signals management is confident the selloff was overdone. At ~5.9 forward P/E versus ~15 for the Nikkei, the stock has room to re-rate as capital returns shrink share count. Key Risk: AI-driven memory demand slows fast and Kioxia’s revenue growth rolls over, making the buyback look like a value trap. Buy DRAM for basket upside. Multiple mega buybacks (Kioxia, Micron, Samsung, SK Hynix) are a direct support mechanism, and the ETF already rebounded ~40% off the November low—often a sign the market is starting to price in the bottom. You get exposure to the whole memory complex without betting on one name.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/dram-etf-jumps-as-a-key-constituent-launches-a-14-billion-buyback/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f66d5bb23dc8dfcc",
+      "titleEn": "Why Broadcom shares are down over 4% in premarket on Friday?",
+      "summaryEn": "Buy Broadcom (AVGO) into the pre-earnings dip. The OpenAI revenue miss is a demand scare for AI buildouts, but Broadcom’s thesis is tied to long customer ramps and custom silicon/TPU programs that typically lag end-customer headlines. Price-target cuts look mostly like valuation-multiple compression, not a collapse in Broadcom’s order book. Catalyst: Dec 9 outlook on AI semiconductor revenue and continued ramps. Key Risk: Management guides to a real slowdown in AI chip/network demand (not just valuation), with weaker-than-expected 2025–2027 ramp visibility. Sell Nvidia (NVDA) short or reduce exposure. If OpenAI monetization is stalling, the market will punish the most “AI growth” beta names first, and NVDA’s near-term sentiment is more tightly linked to AI capex expectations. Broadcom’s custom-chip/network positioning can hold up better than pure GPU demand if spending growth decelerates.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/why-broadcom-shares-are-down-over-4-in-premarket-on-friday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:863aa7a01f725ee8",
+      "titleEn": "Why Micron stock is falling even as memory shortage threatens to get worse",
+      "summaryEn": "Buy MU. The news is bearish on the stock, but the fundamentals are still tight-memory through 2027–2028, with AI data-center demand pulling DRAM/advanced server DRAM ahead of consumer electronics. Goldman’s upgrade plus management’s guidance that supply stays constrained longer supports sustained pricing power and margins. Key catalyst is 17 Dec earnings: watch for confirmation that pricing expectations and customer commitments hold, not just another record quarter. Key Risk: Micron’s DRAM/NAND pricing normalizes earlier than expected because supply ramps faster or AI demand slows, crushing margins despite strong volumes. Buy NVDA. Second-order: if MU stays supply-constrained, AI server build-outs still happen, but the bottleneck shifts to compute. That concentrates incremental AI infrastructure spend on GPUs and networking, supporting NVDA even while memory makers wobble on sentiment. MU weakness driven by AI spending worries is exactly when investors should rotate toward the highest-demand AI component that is less constrained by memory supply.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/why-micron-stock-is-falling-despite-memory-chip-shortage/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0fab5bfd6e5d51c3",
+      "titleEn": "IBM stock has jumped on quantum computing rotation: will these gains hold?",
+      "summaryEn": "Buy IBM if it retests $259–$260 after the $277 spike. The move is backed by real catalysts: NSA post-quantum push, IBM’s Nighthawk r2 progress, and improving free cash flow (+8% YTD). The chart setup also supports continuation: it broke above $260 resistance and is above the 50/100-day EMAs, suggesting the “bull trap” risk is lower if price holds the retest zone. Key risk: IBM’s quantum/security narrative stays hype while margins keep slipping, forcing the stock to de-rate from its 25x forward P/E. Key Risk: Margins keep deteriorating and the quantum/security excitement fades, causing IBM to de-rate despite the spike. Sell short D-Wave (or sell/avoid IonQ) after the double-digit quantum pop. These names often overshoot on headlines (NSA/AI hacking/vulnerability chatter) and then mean-revert fast because revenue is still small and timing is uncertain. The second-order effect is that capital rotates from “pure quantum plays” back to cash-generating platforms once the initial news shock cools. Key risk: a sudden, credible government/enterprise quantum contract or major technical milestone triggers a sustained re-rating.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/ibm-stock-has-jumped-on-quantum-computing-rotation-will-these-gains-hold/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:9caffa0713afb560",
+      "titleEn": "Why are CoreWeave, Nebius and IREN stocks falling today?",
+      "summaryEn": "Buy CoreWeave. The OpenAI revenue scare is a sector-wide valuation hit, but CoreWeave just locked a ~$4.3B investment-grade financing facility tied to Meta-deployed GPUs with demand >$10B. That directly reduces the “can they fund expansion?” risk and supports the bull case for scaling cash generation (positive adjusted net income H1’28; FCF positive as growth moderates). Key Risk: Meta/AI demand weakens so the GPU-backed cash flows don’t scale, making the financing economics less supportive. Buy Nebius on the dip. The news flow is mostly about AI valuation fears, but Nebius has company-specific catalysts: site delays tied to Bloom fuel-cell transition look temporary, Microsoft remains the expected customer, and management still guides to ~150MW through Bloom by end-2026 and full 300MW scale in Q2’27 with prepayments $17B–$20B for 2027. The market is overpricing construction uncertainty.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/why-are-coreweave-nebius-and-iren-stocks-falling-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a481d2740c876c9f",
+      "titleEn": "Tesla gets major China win hours after Musk 'crossed fingers' for FSD rollout",
+      "summaryEn": "Buy Tesla (TSLA). Partial China approval plus batch rollout of “Tesla Assisted Driving” at a higher price signals real monetization of autonomy in the world’s biggest EV market. The HW4-only constraint is a near-term limiter, but it also creates a clear upgrade path and supports higher ARPU versus the removed Enhanced Autopilot tier. Key catalyst is faster subscriber growth as activation windows normalize. Key Risk: China regulators delay or narrow approvals, forcing Tesla to pull back advanced features or slow rollout materially. Sell BYD (BYDDY) and/or NIO (NIO). Tesla’s China autonomy step raises the bar on driver-assistance value, pressuring Chinese peers that compete on increasingly similar features and price. If Tesla can sell a more premium assisted-driving package, it can steal share from brands relying on feature-led differentiation.",
+      "source": "Stock Analysis",
+      "topic": "EV",
+      "link": "https://invezz.com/news/2026/12/04/tesla-gets-major-china-win-hours-after-musk-crossed-fingers-for-fsd-rollout/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:4dae31e253505383",
+      "titleEn": "Why Nvidia, AMD and Intel stocks are tumbling in premarket trading on Friday",
+      "summaryEn": "Buy AMD. OpenAI’s revenue slowdown hits the whole AI complex, but AMD’s setup is more optionality than single-customer risk: it has a six-gigawatt OpenAI deal with warrants to buy up to 160M AMD shares, and it also has AI compute partnerships with Meta and Anthropic. If the market is selling “AI spend is breaking,” AMD’s multiple AI paths should cushion the downside and let the stock rebound faster than more single-threaded names. Key Risk: OpenAI cuts AMD’s deployment milestones so the warrants never become valuable and AMD loses share to other chip suppliers. Sell Intel. The news wave is about AI infrastructure, but Intel’s recovery still depends on conventional processor demand and its manufacturing turnaround, and its own guidance implies a sequential decline (~6% midpoint). When rates and financing costs rise, weaker near-term cash flow and slower turnaround get punished hardest, even if AI demand stays intact.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/why-nvidia-amd-intel-stocks-are-falling-premarket-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:034d811cfb1a3eab",
+      "titleEn": "Nvidia's Huang looks set to survive, but risks mount",
+      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Jensen Huang appears likely to remain Nvidia’s CEO despite bipartisan scrutiny over national security concerns and his handling of disclosures. White House and investor support bolster his position, but shareholder lawsuits, state investigations, and potential export restrictions pose risks. Nvidia chief Jensen Huang emerged from a brutal week on Capitol Hill facing near-unanimous criticism over his handling of national security, but with the White House and investors still behind him, he looks set to keep his job.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://techxplore.com/news/2026-12-nvidia-huang-survive-mount.html",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:5b37ea202a39bd56",
+      "titleEn": "Why Anthropic shares are falling in premarket today?",
+      "summaryEn": "Buy ANT. The stock is being sold off on competitor (OpenAI) revenue fears that are real but not immediately fatal to Anthropic’s demand. The Nasdaq-100 inclusion is a concrete, date-driven catalyst that forces passive buying (JPM estimates ~$12.7B of shares needed). Near-term dip looks like profit-taking after a 46% five-day rebound, not a broken business model. Key Risk: Index inclusion fails to translate into sustained demand because AI revenue skepticism keeps compressing all high-multiple AI stocks, overwhelming passive flows. Sell NVDA. The news is a direct hit to the “AI spend converts to revenue” narrative: OpenAI’s revenue is flat while cash burn is huge. That typically pressures the whole AI capex complex, and the market will start questioning whether GPU demand is durable versus a temporary buildout. If AI monetization fears spread, NVDA’s multiple is the first to get cut.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/why-anthropic-shares-are-falling-in-premarket-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:3f862d9df626b575",
+      "titleEn": "Anthropic to set up applied frontier AI lab in India",
+      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: A planned AI lab in India will pair local engineers with public agencies and nonprofits to address problems these partners identify. Potential applications include improving access to public services, strengthening cyber defenses, and providing local-language tools for health workers, farmers, and teachers. Anthropic will open an artificial intelligence lab in India, the U.S. tech giant announced Thursday, expanding its presence in the world's most populous country and a major market for its Claude models.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://techxplore.com/news/2026-12-anthropic-frontier-ai-lab-india.html",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:bf3b2385b35bd6d3",
+      "titleEn": "Why SentinelOne stock's 14% surge is about more than the quantum scare",
+      "summaryEn": "Buy S. The earnings beat plus a $300m buyback and a raised EPS outlook signal improving fundamentals, not just hype. Net new ARR hit a record $58m and remaining performance obligations jumped 68%, supporting durable demand. Operating margin expansion (14.4% vs 6.8%) and lower sales/marketing as a % of revenue back the “efficiency + commitments” story. Key Risk: ARR growth slows sharply or customer commitments roll over, making the margin and buyback support look temporary. Buy CrowdStrike (NASDAQ: CRWD). If quantum-resistant crypto upgrades drive a multiyear security refresh, endpoint and threat-detection platforms are natural beneficiaries because customers need continuous monitoring while they reconfigure systems. CRWD also tends to capture share during security budget expansions, aligning with the “monitoring becomes more important than packet inspection” angle.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/04/why-sentinelone-stock-surged-earnings-quantum-scare/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:21ffd5525150a644",
+      "titleEn": "OpenAI's revenue miss exposes a $750 billion leap of faith",
+      "summaryEn": "Buy MSFT. OpenAI monetisation pressure is real, but MSFT’s exposure is already “paid for” via commercial arrangements (about $10B revenue in the Sept quarter) and it benefits from any continued enterprise rollout even if growth slows. If OpenAI needs more time to hit targets, MSFT’s stickier enterprise distribution and cloud leverage should cushion the hit versus pure-play AI vendors. Key Risk: OpenAI materially reduces or renegotiates its commercial spend with Microsoft, cutting MSFT’s OpenAI-linked revenue and slowing Azure demand. Sell SOXX (iShares Semiconductor ETF). The news is a direct reality check on the $750B “leap of faith” in AI computing: higher cash burn, weaker GPT commercial response, and funding scaled down. That combination usually leads to delayed orders, tighter budgets, and multiple compression across semis tied to AI capex cycles.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/openais-revenue-miss-exposes-a-750-billion-leap-of-faith/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:04ddcab468ad5a92",
+      "titleEn": "FTSE 100 Index is at a record high: Here are its top shares this year",
+      "summaryEn": "Buy Computacenter. The article cites +57.6% H1 revenue growth to £8.9bn and +87% adjusted PBT to £152m, plus boosted forward guidance. That’s a clean “fundamentals + guidance” setup, and it’s already a top FTSE 100 mover, so momentum is aligned with earnings power. Key Risk: Guidance gets cut—revenue growth slows sharply or margins compress, proving the current surge was temporary. Sell FTSE 100 exposure (e.g., iShares Core FTSE 100 UCITS ETF, ticker: ISF). The index is at an all-time high and has repeatedly failed to break above it; it’s also near a clear resistance zone around 10,990 with only a marginal push. That sets up a high chance of a pullback even if the long-term trend is up.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/04/ftse-100-index-is-at-a-record-high-here-are-its-top-shares-this-year/",
+      "published": null
+    },
     {
       "id": "stockanalysis:739dd6fc4f440698",
       "titleEn": "Why the Nikkei 225 gave up its early gains after six straight advances",
@@ -19,51 +154,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/04/why-berkshire-hathaway-is-on-josh-browns-best-stocks-list/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0ed991f07a745349",
-      "titleEn": "Senators Urge Justice Department to Review DoorDash Acquisition of Instacart",
-      "summaryEn": "Four U.S. senators are asking the Department of Justice to review DoorDash ’s proposed acquisition of Instacart , Reuters reported Thursday (Dec. 3), citing a letter sent to the DOJ by the lawmakers. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The letter was signed by Sens. Cory Booker , D-N.J., Amy Klobuchar , D-Minn., Peter Welch , D-Vt., and Richard Blumenthal , D-Conn., according to the report.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/delivery/2026/senators-urge-justice-department-to-review-doordash-acquisition-of-instacart/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:83f3977240d43f7f",
-      "titleEn": "Amazon Enters the Open Model Race With Ergo",
-      "summaryEn": "Amazon’s Ergo is a 1.1-trillion-parameter open-weight model priced at $1 per million input tokens on Bedrock. Nvidia’s Nemotron 4 Super arrives early next year and is built to cut the cost of running agents that work with long documents. Google’s Gemini 4 Live responds in 0.39 seconds, more than three times faster than its predecessor.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-enters-the-open-model-race-with-ergo/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:2b0403a78219c20e",
-      "titleEn": "Gold and silver rally as weak services hiring offsets resilient U.S. growth - Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were sharply higher in late U.S. trading Thursday, extending their recovery from November&#x27;s losses as renewed investment demand, persistent Middle East shipping risks and mixed U.S. employment indicators supported precious metals ahead of Friday&#x27;s November jobs report. Gold climbed above $3,700.00 an ounce, while silver outperformed as buying interest strengthened across the precious metals complex. The advance came despite expectations for another Federal Reserve interest rate increase next week and elevated Treasury yields. Spot gold was trading near $3,732.70 an ounce, up $73.00, or 1.99%, while silver was trading near $45.810 an ounce, up $1.410, or 3.18%. The gold price in Canadian dollars was trading near C$5,326.61 an ounce and the silver price in Canadian dollars was trading near C$65.380 as of 5:10 p.m. ET. Thursday&#x27;s U.S. economic releases showed faster service.s-sector growth but weaker hiring, reinforcing the mixed signals confronting Federal Reserve policymakers ahead of their December meeting. The Institute for Supply Management&#x27;s November services purchasing managers&#x27; index increased to 55.8 from 54.5 in October, exceeding expectations near 54.6 . The business activity index climbed to 59.4 from 53.8, while new orders increased sharply to 61.9 from 55.9. However, the employment index declined to 48.9 from 51.4, returning to contraction territory after two months of expansion. The prices paid index eased to 68.5 from 73.0, indicating some moderation in input inflation, although price pressures remained elevated. Separately, initial unemployment claims declined by 10,000 to 181,000 during the week ended Nov. 28, below expectations near 192,000. The previous week&#x27;s figure was revised to 191,000. Continuing claims increased by 44,000 to 1.730 million, while the four-week average of initial claims fell to 194,000. The combination of subdued layoffs, softer services employment and accelerating business activity suggested that economic growth remained resilient even as employers exercised greater caution in hiring.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e607b780c7d11c73",
-      "titleEn": "‘Gold is a financial asset, not a monetary talisman' for central bank reserves – IMF",
-      "summaryEn": "(Kitco News) – While gold can shield central banks from some of today’s economic risks, there are a number of misconceptions about bullion reserves gaining currency in the sovereign sphere, and the price of belief could prove very costly, according to a new analysis from the International Monetary Fund (IMF). “Since 2018, the value of central banks’ bullion has nearly quadrupled, mostly thanks to the metal’s rising price,” wrote Dmytro Solohub, Istvan Mak and Etienne Vaccarogrange of the IMF’s Monetary and Capital Markets Department. “There are only 8.5 percent more bars in vaults, so talk of a buying spree is an overstatement. But as the price has risen, so has central bankers’ interest—as have their misconceptions.” The authors said renewed sovereign interest in bullion is easy to understand. “Gold carries no credit risk. It is not a liability subject to default by another government. If held domestically, it cannot be seized,” they said. “If held in a global trading center, primarily London, it can usually be sold or bought in large quantities because of the metal’s deep global market and substantial daily turnover. These attributes gain value in times of war, sanctions, and concerns about fragmentation of the global financial system. It is also considered a hedge against inflation and broader geopolitical disturbances.”",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-03/gold-financial-asset-not-monetary-talisman-central-bank-reserves-imf",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:866ea459d61c3a72",
-      "titleEn": "Cognition Reaches $78 Billion Valuation in Third Funding Round This Year",
-      "summaryEn": "Artificial intelligence coding startup Cognition raised over $3 billion at a $78 billion valuation in a new funding round, the company said in a Thursday (Dec. 3) blog post . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); That valuation is up from the $48 billion valuation Cognition achieved about three months ago, when it raised over $2 billion in a Series E funding round, as PYMNTS reported at the time. It’s also up from the $26 billion valuation Cognition secured in a May Series D round in which the company raised more than $1 billion.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/investment-tracker/2026/cognition-reaches-78-billion-valuation-in-third-funding-round-this-year/",
       "published": null
     }
   ]
