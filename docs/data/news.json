@@ -1,8 +1,53 @@
 {
-  "generatedAt": "2026-12-05T12:45:37.937201Z",
+  "generatedAt": "2026-12-05T20:59:51.132337Z",
   "sourceCount": 1,
-  "count": 7,
+  "count": 9,
   "items": [
+    {
+      "id": "stockanalysis:eef5851f4ed61447",
+      "titleEn": "Amazon bets on trust to get businesses using AI agents",
+      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Security and cost concerns are slowing large-scale deployment of AI agents. AWS introduced software that checks agent actions against company rules and an open model it says can perform some tasks at one-tenth the cost of Anthropic’s flagship model. AWS remains the largest cloud provider, but Microsoft and Google are growing faster. Tech companies are promising that AI agents can now handle almost any task, but security worries are keeping many businesses from trusting them with real responsibility.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a6459783f57746ec",
+      "titleEn": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
+      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Bitcoin and other cryptocurrencies fell after warnings that sufficiently powerful quantum computers could undermine widely used cryptography. No immediate threat to Bitcoin's signatures was identified, but a future attack could enable unauthorized transfers. Adopting quantum-resistant signatures would require a coordinated network upgrade. Bitcoin and other cryptocurrencies fell sharply this week after U.S. officials warned the math keeping them secure may not hold up forever.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://techxplore.com/news/2026-12-cybersecurity-bitcoin-cryptocurrencies-sharply.html",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:686c1226e061a9f7",
+      "titleEn": "OpenAI finances under pressure ahead of planned IPO: Reports",
+      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: OpenAI reportedly shifted its focus from user growth to near-term revenue ahead of a planned IPO. Annualized revenue reached about $50 billion in November, nearly 20% below its internal target, while projected cash burn rose to $45 billion for the year. The company reportedly raised $11 billion of its $20 billion funding goal. OpenAI has told employees to prioritize projects that bring in revenue in the near term rather than grow its user base, as the ChatGPT maker faces financial challenges ahead of a planned initial public offering next year, U.S. media reported.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://techxplore.com/news/2026-12-openai-pressure-ipo.html",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c9b2b50343b2fd5e",
+      "titleEn": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
+      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Nvidia reported material weaknesses in its financial controls related to undisclosed personal relationships involving CEO Jensen Huang and a former sales executive. Findings from earlier hotline complaints were not escalated to appropriate senior staff. Nvidia said it would miss its quarterly filing deadline but expected to file within the SEC’s five-day extension. Nvidia said Friday it had found \"material weaknesses\" in its internal financial controls linked to undisclosed relationships involving chief executive Jensen Huang and a former top sales executive.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://techxplore.com/news/2026-12-nvidia-failures-huang-probe-delays.html",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:00cff53bee242512",
+      "titleEn": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Bitcoin fell below $50,000 amid concerns that advances in AI and quantum computing could eventually compromise some cryptographic systems. No attack compromising Bitcoin has been demonstrated, but the concerns have increased the urgency of preparing for quantum-resistant signatures. A sustained sell-off of cryptocurrencies continued Friday, and bitcoin dropped below $50,000 for the first time in three years as advances in artificial intelligence spread anxiety about digital security and cryptocurrency assets.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://techxplore.com/news/2026-12-bitcoin-ai-advances-anxiety-cryptocurrencies.html",
+      "published": null
+    },
     {
       "id": "stockanalysis:b42132c86f0728af",
       "titleEn": "Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief ahead of the Fed",
@@ -37,33 +82,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e461c7ce8b4a0027",
-      "titleEn": "Nasdaq falls 2.4% as Nvidia plunges 8% on delayed filing report",
-      "summaryEn": "Buy iShares Semiconductor ETF (SOXX) puts. The article shows broad chip weakness (SOXX down ~5%) tied to AI revenue/disclosure worries, not just one company. If filing delays and AI spending skepticism spread, semis and equipment/data-center supply chains typically underperform first and hardest. Key Risk: AI-related earnings guidance stabilizes fast (especially from major AI platforms), and the selloff reverses into a broad risk-on move that crushes put values. Sell Nvidia (NVDA). The news points to a likely SEC 10‑Q delay, breaking its usual “file on results day” pattern and signaling internal process stress right when investors demand clean, timely updates. The stock already sold off ~8%, and the filing uncertainty can keep a bid-off mood in place across AI semis (AVGO, AMD, MU) and data-center names.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/04/nasdaq-falls-2-4-as-nvidia-plunges-8-on-delayed-filing-report/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ad0534691d33c6dc",
-      "titleEn": "Strategy stock (MSTR) falls 9% as Bitcoin sell-off deepens on quantum fears",
-      "summaryEn": "Buy MSTR. The stock is being punished mainly for Bitcoin drawdowns and quantum fear, but the research note argues Bitcoin may be nearing a bottom and MSTR is already ~20% above fair value—meaning the market has priced in a lot of bad news. If Bitcoin stabilizes around the ~$50k area, MSTR should rebound faster than BTC because it’s a leveraged proxy to BTC sentiment and flows. Key Risk: Bitcoin breaks down further toward the ~$37k scenario, widening MSTR’s unrealized loss and forcing more de-risking. Buy Coinbase (COIN). It’s also a high-beta crypto sentiment play, and the note highlights COIN is ~8% above fair value after a ~39% drop. If post-quantum headlines stop worsening and BTC stops falling, trading volumes and risk appetite should improve, lifting COIN even before a full BTC recovery.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/04/strategy-stock-mstr-falls-9-as-bitcoin-sell-off-deepens-on-quantum-fears/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c239ff152e84730f",
-      "titleEn": "Home Depot Expands AI Planning Tool to Lock In Pro Loyalty",
-      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); With the new capabilities, Material List Builder AI can analyze handwritten notes, spreadsheets, jobsite photos and mood boards uploaded by the user to recommend the materials needed for the job; ask the user targeted follow-up questions about things like room dimensions and fixture preferences to refine project requirements; and calculate required quantities for each item, taking into account waste and overages, according to the release. Material List Builder AI is available at no cost to U.S.-based members of Home Depot’s loyalty program for professions, Pro Xtra . The tool can be accessed within the Pro workspace online and in The Home Depot mobile app, per the release.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/retail/2026/home-depot-expands-ai-planning-tool-to-lock-in-pro-loyalty/",
       "published": null
     }
   ]
