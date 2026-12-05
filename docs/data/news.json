@@ -1,96 +1,69 @@
 {
-  "generatedAt": "2026-12-04T22:44:35.611150Z",
+  "generatedAt": "2026-12-05T03:50:40.163938Z",
   "sourceCount": 1,
-  "count": 10,
+  "count": 7,
   "items": [
     {
-      "id": "stockanalysis:278c7c1792850f09",
-      "titleEn": "Ford stock is gaining 4% today, why Morgan Stanley upgraded the stock",
-      "summaryEn": "Buy Ford (F). Morgan Stanley’s upgrade plus a sum-of-the-parts view values core autos at $13 and Energy Storage Systems at $2, implying ~33% upside to $15. The catalyst is not just sentiment: improving commodity costs/product mix and potential Super Duty mix tailwinds can lift 2027 earnings, while Ford Energy backlog visibility and possible capacity expansion in 2H’27 can justify a higher ESS multiple. Key Risk: Ford Energy fails to win enough contracts/backlog to prove the $2/share valuation, so the stock reverts to “struggling auto” expectations. Buy Ford (F) specifically for the ESS option value: Morgan Stanley assigns ESS at 15x run-rate earnings and flags capacity expansion beyond 20 GWh plus contract wins. If utilities/data centers/industrial customers accelerate deployments, the market will pay up for growth visibility before 2028 production ramps.",
+      "id": "stockanalysis:b42132c86f0728af",
+      "titleEn": "Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief ahead of the Fed",
+      "summaryEn": "(Kitco News) – Gold prices saw a volatile recovery this week as stronger U.S. economic data and expectations for another Federal Reserve rate hike initially pressured the precious metal before softer employment figures, renewed bargain-hunting, and safe-haven demand helped prices rebound sharply ahead of next week&#x27;s Fed rate decision. Spot gold kicked off the week trading at $3,653.71 per ounce on Sunday evening, and the yellow metal briefly rallied above $3,700 before sellers regained control Monday as a stronger U.S. dollar and elevated Treasury yields weighed on bullion. The selling continued Tuesday after November&#x27;s ISM Manufacturing PMI came in above expectations at 55.4 and October job openings rose more than forecast, reinforcing expectations for additional Fed tightening. Gold retreated below $3,600 and ultimately set its weekly low at $3,570.58 per ounce late Tuesday evening before buyers returned. The recovery gained momentum Wednesday after ADP reported that private employers added only 76,000 jobs in November, missing expectations, while October&#x27;s hiring figures were revised lower, pushing gold back above $3,650 as traders reassessed the outlook for further rate hikes.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/04/ford-stock-is-gaining-4-today-why-morgan-stanley-upgraded-the-stock/",
+      "link": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
       "published": null
     },
     {
-      "id": "stockanalysis:52f50ab482ea0318",
-      "titleEn": "Why Tesla stock is down today? Elon Musk's silence could be a reason",
-      "summaryEn": "Buy Tesla (TSLA). The stock sold off mainly on Musk’s silence and “no agreement” language, but that’s not a denial—just timing/valuation uncertainty. Morgan Stanley lifted the price target and Tesla still delivered a China assisted-driving rollout, which supports the core business while merger talks remain an upside catalyst. Key Risk: The Tesla–SpaceX deal collapses or is priced so poorly that shareholders get no meaningful benefit. Sell SpaceX exposure via Tesla (TSLA) rather than chase SpaceX directly: SpaceX shares fell ~5% the same day, signaling investors are treating the merger as less likely/less imminent. If the market is repricing SpaceX downside, TSLA will likely lag on any renewed “no agreement” headlines.",
-      "source": "Stock Analysis",
-      "topic": "EV",
-      "link": "https://invezz.com/news/2026/12/04/why-tesla-stock-is-down-today-elon-musks-silence-could-be-a-reason/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:91eb8b67ca9a7b25",
-      "titleEn": "Why SpaceX stock is falling 5% despite fresh Bernstein backing?",
-      "summaryEn": "Buy SPCX. The stock is down on merger headline risk and a lockup-fear selloff, but Bernstein’s $248 target and the market’s focus on orbital data centers/Starlink are intact. The move below the $135 IPO level looks like forced selling ahead of Dec 8, not a fundamental break in demand for space-based connectivity and data-center capacity. Key Risk: The Tesla merger is permanently dead and SpaceX’s data-center/Starlink growth narrative loses investor support, causing a sustained re-rating lower. Sell NVDA and/or AMD. The OpenAI revenue miss (flat ~$50B annualized, ~20% below outlook) is a direct hit to the “AI spend keeps accelerating” trade. SpaceX is being valued partly on capturing data-center demand, so a broader AI capex slowdown will pressure the whole theme and drag SPCX sentiment too.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/04/why-spacex-stock-is-falling-5-despite-fresh-bernstein-backing/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:2b7c4c17a6b7c524",
-      "titleEn": "YouTube just sent Trade Desk stock soaring: find out more",
-      "summaryEn": "Buy TTD. YouTube is discussing letting third-party ad platforms buy/manage its inventory as early as 1Q27. If Trade Desk gets access, it expands its streaming/CTV addressable market and makes its “independent alternative” pitch stronger, likely pulling more ad spend onto its platform and improving retention. The stock also reclaimed the 20-day moving average, signaling near-term momentum. Key Risk: YouTube never opens inventory to independent platforms (or only does it in a way that excludes Trade Desk), turning this into a short-lived rumor. Sell GOOGL. If YouTube inventory becomes accessible to independent demand-side platforms, it weakens Google’s control of ad buying on YouTube and pressures Google’s ad-tech take-rate. That’s a direct hit to the “walled garden” advantage that supports Alphabet’s ad dominance, even if overall ad demand stays strong.",
+      "id": "stockanalysis:4029f16ab12937fd",
+      "titleEn": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were higher in late U.S. trading Friday, recovering from sharp overnight losses as unexpectedly weak U.S. employment data pressured Treasury yields and the dollar, encouraging renewed buying in precious metals. Gold approached $3,800.00 an ounce after falling below $3,650.00 earlier in the session, while silver recovered above $46.000 as the weaker employment figures reinforced concerns about the sustainability of additional Federal Reserve tightening beyond December. The advance came despite a sharp technology-led selloff on Wall Street, with renewed demand for precious metals providing some support amid broader financial-market volatility. Spot gold was trading near $3,793.40 an ounce, up $60.70, or 1.63%, while silver was trading near $46.240 an ounce, up $0.440, or 0.95%, on the session. The gold price in Canadian dollars was trading near C$5,399.95 an ounce and the silver price in Canadian dollars was trading near C$65.670 as of 5:08 p.m. ET. Friday&#x27;s U.S. employment report showed an unexpected decline in hiring during November, raising concerns about the strength of the labor market ahead of next week&#x27;s Federal Reserve monetary policy meeting. Nonfarm payroll employment declined by 6,000, compared with expectations for an increase of approximately 90,000, while the unemployment rate edged down to 4.0%. The Bureau of Labor Statistics revised September&#x27;s payroll gain to 3,000 from 60,000 and October&#x27;s increase to 144,000 from 165,000, reducing previously reported employment by a combined 78,000. Average hourly earnings increased 0.2% during November and 3.0% from a year earlier, indicating some moderation in wage pressure. Health care employment increased by 17,000 and manufacturing added 13,000 positions, while transportation and warehousing lost 13,000 jobs. The report followed Thursday&#x27;s mixed economic releases, when the November ISM services index increased to 55.8 from 54.5, while its employment component declined to 48.9 from 51.4, signaling renewed contraction in services hiring . Initial unemployment claims also declined to 181,000, highlighting the contrast between relatively limited layoffs and subdued employment growth. The combination of weak payrolls, downward revisions and moderating wage inflation raised questions about the ability of the labor market to withstand further monetary tightening.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/04/youtube-just-sent-trade-desk-stock-soaring-find-out-more/",
+      "link": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
       "published": null
     },
     {
-      "id": "stockanalysis:84446c3bc85d14dc",
-      "titleEn": "Microsoft stock falls 2%: here's why",
-      "summaryEn": "Buy Microsoft (MSFT). The stock is down on fears that OpenAI-driven data-center spending will crush free cash flow, but Burry still ranks MSFT best among hyperscalers. If AI demand keeps filling capacity, the “unfinished projects” risk is mostly timing, not permanent impairment. MSFT also has the strongest relative positioning versus peers in his framework, so the selloff looks like fear of capex rather than a broken business. Key Risk: AI infrastructure demand slows so hard that Microsoft can’t utilize the new data centers, forcing long-term margin and free-cash-flow damage. Sell Oracle (ORCL). Burry’s intrinsic value math implies no positive entry price under his 15%/15-year assumptions, and he explicitly compares Oracle’s AI capex/commitments to WorldCom-style accounting risk. Oracle also carries massive additional lease commitments ($288B) tied to long-duration data centers that may not be monetized fast enough, making the equity vulnerable if utilization or pricing disappoints.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/04/microsoft-stock-falls-2-heres-why/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c45b4a9cdbd4cc7b",
-      "titleEn": "Gold price trades near $3,720/oz after preliminary Consumer Sentiment rises to 55.7, inflation expectations drop",
-      "summaryEn": "(Kitco News) - The gold market is recovering after the latest data showed consumer sentiment in the U.S. improving more than expected, while inflation expectations ticked lower. The University of Michigan announced on Friday that the preliminary reading of its Consumer Sentiment survey for December was 55.7. The data was better than expectations, as the consensus forecast of economists called for a reading of 53. November’s final reading was 51.5. “Consumer sentiment lifted modestly for the second consecutive month, rising about four index points from November with increases seen across groups by income, education, wealth, and geographic region,” said Surveys of Consumers Director Joanne Hsu in the report. “﻿Overall sentiment is still muted, remaining below January and February 2026 readings just prior to the Iran conflict. While current personal finances edged down amid continued dissatisfaction over the cost of living, expectations improved this month over multiple dimensions of the economy.”",
+      "id": "stockanalysis:7dd10b29b8f6a256",
+      "titleEn": "Gold's recovery faces a critical test as the Fed and inflation take center stage",
+      "summaryEn": "(Kitco News) - Precious metals investors are breathing a deeper sigh of relief ahead of the weekend as both gold and silver have added to last week’s gains, moving further away from their recent 15-month lows. While some analysts are optimistic that the precious metals have established long-term lows, there is still plenty of caution in the marketplace, as next week could set the tone for the rest of 2026 and into the new year. Spot gold is looking to end the week testing resistance just below $3,800 an ounce. Spot gold last traded at $3,782 an ounce, up 3.5% this week. Meanwhile, the precious metal is up nearly 10.5% from last week’s lows near $3,426 an ounce. Spot silver last traded at $46.31 an ounce, up more than 6% this week and more than 21% from last week’s low near $38 an ounce.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-04/gold-price-trades-near-3720oz-after-preliminary-consumer-sentiment-rises",
+      "link": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
       "published": null
     },
     {
-      "id": "stockanalysis:0d354ca816c30bf9",
-      "titleEn": "Nasdaq falls 1% as OpenAI revenue concerns hit AI stocks",
-      "summaryEn": "Buy SentinelOne (S). While AI infrastructure sold off, S jumped 16% on better-than-expected revenue and raised full-year guidance—clear evidence of earnings resilience. In a risk-off tape, investors rotate to companies with visible growth and guidance, not “AI spend optionality.” Key Risk: Guidance or margins disappoint next quarter and the stock gives back the earnings-driven move. Short iShares Semiconductor ETF (SOXX) or sell NVDA/AMD. OpenAI’s weaker revenue targets signal demand risk for AI infrastructure spend, and the article shows broad, synchronized drops across chips, data centers, and cloud. This is a fundamentals reset, not a one-day sentiment dip.",
+      "id": "stockanalysis:ccd9d25af2afc952",
+      "titleEn": "DoorDash, Perplexity and Okta Sound the Alarm on AI Hackers",
+      "summaryEn": "DoorDash disclosed an AI-driven breach exposing customer names, email addresses, phone numbers and delivery addresses across four countries. Perplexity blocked 48,000 probing requests in 13 minutes, while Okta documented the theft of 57,000 customer records in 42 minutes. PYMNTS Intelligence found that 21% of U.S. consumers had been scam victims in the past five years, and 17% of these victims switched financial providers as a result.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/04/nasdaq-falls-1-as-openai-revenue-concerns-hit-ai-stocks/",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/",
       "published": null
     },
     {
-      "id": "stockanalysis:97a6a5806c212bb8",
-      "titleEn": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were lower in early U.S. trading Friday, reversing much of Thursday&#x27;s advance as a firm U.S. dollar, elevated Treasury yields and renewed volatility across global financial markets pressured precious metals. Gold retreated below $3,700.00 an ounce, while silver recorded a steeper percentage decline following its recent rally. The selling persisted despite the November U.S. employment report showing an unexpected decline of 6,000 nonfarm payroll jobs, raising questions about the outlook for further Federal Reserve tightening. Spot gold was trading near $3,718.94 an ounce, down 0.43%, while silver was trading near $45.363 an ounce, down 1.20%. The gold price in Canadian dollars was trading near C$5,293.66 an ounce, while the silver price in Canadian dollars was trading near C$64.491 as of 9:12 am ET. Friday&#x27;s U.S. employment report showed an unexpected decline in hiring during November, raising fresh questions about the underlying strength of the labor market ahead of next week&#x27;s Federal Reserve policy meeting. Nonfarm payroll employment fell by 6,000, compared with market expectations for an increase of approximately 90,000, while the unemployment rate edged down to 4.0%. The Bureau of Labor Statistics also revised September&#x27;s payroll gain to 3,000 from 60,000 and October&#x27;s increase to 144,000 from 165,000, reducing previously reported employment by a combined 78,000. Average hourly earnings increased 0.2% on the month and 3.0% from a year earlier, indicating some moderation in wage pressure. Health care employment increased by 17,000 and manufacturing added 13,000 jobs, while transportation and warehousing lost 13,000. The labor force participation rate held at 61.8%. The report followed Thursday&#x27;s mixed economic releases, when the ISM services index increased to 55.8 from 54.5, but its employment component fell to 48.9, signaling contraction . Initial jobless claims declined to 181,000, underscoring the contrast between relatively limited layoffs and softer hiring.",
+      "id": "stockanalysis:e461c7ce8b4a0027",
+      "titleEn": "Nasdaq falls 2.4% as Nvidia plunges 8% on delayed filing report",
+      "summaryEn": "Buy iShares Semiconductor ETF (SOXX) puts. The article shows broad chip weakness (SOXX down ~5%) tied to AI revenue/disclosure worries, not just one company. If filing delays and AI spending skepticism spread, semis and equipment/data-center supply chains typically underperform first and hardest. Key Risk: AI-related earnings guidance stabilizes fast (especially from major AI platforms), and the selloff reverses into a broad risk-on move that crushes put values. Sell Nvidia (NVDA). The news points to a likely SEC 10‑Q delay, breaking its usual “file on results day” pattern and signaling internal process stress right when investors demand clean, timely updates. The stock already sold off ~8%, and the filing uncertainty can keep a bid-off mood in place across AI semis (AVGO, AMD, MU) and data-center names.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/04/nasdaq-falls-2-4-as-nvidia-plunges-8-on-delayed-filing-report/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ad0534691d33c6dc",
+      "titleEn": "Strategy stock (MSTR) falls 9% as Bitcoin sell-off deepens on quantum fears",
+      "summaryEn": "Buy MSTR. The stock is being punished mainly for Bitcoin drawdowns and quantum fear, but the research note argues Bitcoin may be nearing a bottom and MSTR is already ~20% above fair value—meaning the market has priced in a lot of bad news. If Bitcoin stabilizes around the ~$50k area, MSTR should rebound faster than BTC because it’s a leveraged proxy to BTC sentiment and flows. Key Risk: Bitcoin breaks down further toward the ~$37k scenario, widening MSTR’s unrealized loss and forcing more de-risking. Buy Coinbase (COIN). It’s also a high-beta crypto sentiment play, and the note highlights COIN is ~8% above fair value after a ~39% drop. If post-quantum headlines stop worsening and BTC stops falling, trading volumes and risk appetite should improve, lifting COIN even before a full BTC recovery.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report",
+      "link": "https://invezz.com/news/2026/12/04/strategy-stock-mstr-falls-9-as-bitcoin-sell-off-deepens-on-quantum-fears/",
       "published": null
     },
     {
-      "id": "stockanalysis:c9cc6e37d47cdb7a",
-      "titleEn": "Why Arm Holdings shares are down on Friday?",
-      "summaryEn": "Buy Invesco QQQ Trust (QQQ) puts or short the Nasdaq-100 (e.g., ProShares UltraPro Short QQQ, SQQQ). The article ties ARM weakness to broader AI trade risk from OpenAI’s revenue slowdown. If AI developers can’t monetize new models, the market will cut spending expectations across chips, data centers, and software—QQQ is the cleanest expression. Key Risk: AI revenue momentum stabilizes (or the market decides the slowdown is temporary), and Nasdaq rebounds, crushing put/short positions. Sell Arm Holdings (ARM). The stock is being hit by two catalysts: AI spending sentiment is weakening after OpenAI’s revenue growth stalled, and a credible-sounding report is raising doubts about the quality of Arm’s revenue via SoftBank-related transactions. That combination can keep multiple compression going even if the company disputes details—investors will demand cleaner, more independent growth.",
+      "id": "stockanalysis:c239ff152e84730f",
+      "titleEn": "Home Depot Expands AI Planning Tool to Lock In Pro Loyalty",
+      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); With the new capabilities, Material List Builder AI can analyze handwritten notes, spreadsheets, jobsite photos and mood boards uploaded by the user to recommend the materials needed for the job; ask the user targeted follow-up questions about things like room dimensions and fixture preferences to refine project requirements; and calculate required quantities for each item, taking into account waste and overages, according to the release. Material List Builder AI is available at no cost to U.S.-based members of Home Depot’s loyalty program for professions, Pro Xtra . The tool can be accessed within the Pro workspace online and in The Home Depot mobile app, per the release.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/04/why-arm-holdings-shares-are-down-on-friday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:24a5665bb97c3983",
-      "titleEn": "Cisco Systems stock has fallen amid AI jitters: will it bounce back soon?",
-      "summaryEn": "Buy Cisco Systems (CSCO). The news shows real fundamentals: Q1 revenue +24% and EPS +58%, plus management guidance that AI revenue growth can keep running toward ~$9B. The chart setup supports a continuation bounce: it’s holding above the 50/100-day averages and looks like a bullish flag/ascending channel after a dip. Key Risk: AI spending slows faster than Cisco’s guidance, causing AI-related revenue growth to roll over and the stock to break below ~$90 support. Buy the “picks-and-shovels” basket via Invesco QQQ (QQQ) or iShares Semiconductor ETF (SOXX) with a tilt toward networking/infra exposure. The second-order read: if OpenAI struggles to hit targets, the market may fear broad AI capex cuts—but Cisco’s results and guidance suggest spending is shifting to infrastructure that still gets deployed (switches/optics/silicon) even when specific AI model launches disappoint.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/04/cisco-systems-stock-has-fallen-amid-ai-jitters-will-it-bounce-back-soon/",
+      "link": "https://www.pymnts.com/news/retail/2026/home-depot-expands-ai-planning-tool-to-lock-in-pro-loyalty/",
       "published": null
     }
   ]
