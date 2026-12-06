@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T20:59:51.132337Z",
+  "generatedAt": "2026-12-06T02:07:17.047025Z",
   "sourceCount": 1,
-  "count": 9,
+  "count": 8,
   "items": [
     {
       "id": "stockanalysis:eef5851f4ed61447",
@@ -73,15 +73,6 @@
       "source": "Stock Analysis",
       "topic": "CRYPTO",
       "link": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ccd9d25af2afc952",
-      "titleEn": "DoorDash, Perplexity and Okta Sound the Alarm on AI Hackers",
-      "summaryEn": "DoorDash disclosed an AI-driven breach exposing customer names, email addresses, phone numbers and delivery addresses across four countries. Perplexity blocked 48,000 probing requests in 13 minutes, while Okta documented the theft of 57,000 customer records in 42 minutes. PYMNTS Intelligence found that 21% of U.S. consumers had been scam victims in the past five years, and 17% of these victims switched financial providers as a result.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/doordash-perplexity-okta-sound-alarm-ai-hackers/",
       "published": null
     }
   ]
