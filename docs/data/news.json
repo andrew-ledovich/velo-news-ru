@@ -1,51 +1,15 @@
 {
-  "generatedAt": "2026-12-06T10:16:12.385584Z",
+  "generatedAt": "2026-12-06T18:47:24.660421Z",
   "sourceCount": 1,
-  "count": 7,
+  "count": 3,
   "items": [
     {
-      "id": "stockanalysis:eef5851f4ed61447",
-      "titleEn": "Amazon bets on trust to get businesses using AI agents",
-      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Security and cost concerns are slowing large-scale deployment of AI agents. AWS introduced software that checks agent actions against company rules and an open model it says can perform some tasks at one-tenth the cost of Anthropic’s flagship model. AWS remains the largest cloud provider, but Microsoft and Google are growing faster. Tech companies are promising that AI agents can now handle almost any task, but security worries are keeping many businesses from trusting them with real responsibility.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://techxplore.com/news/2026-12-amazon-businesses-ai-agents.html",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a6459783f57746ec",
-      "titleEn": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
-      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Bitcoin and other cryptocurrencies fell after warnings that sufficiently powerful quantum computers could undermine widely used cryptography. No immediate threat to Bitcoin's signatures was identified, but a future attack could enable unauthorized transfers. Adopting quantum-resistant signatures would require a coordinated network upgrade. Bitcoin and other cryptocurrencies fell sharply this week after U.S. officials warned the math keeping them secure may not hold up forever.",
+      "id": "stockanalysis:7facd14cb573044f",
+      "titleEn": "Why South Korea is turning to its banks to steady the KOSPI after a 40% plunge",
+      "summaryEn": "Buy iShares MSCI South Korea ETF (EWY) or a KOSPI index-tracker. The stabilisation fund is likely to start buying broad equity index instruments once the committee decides—this creates a near-term bid for the whole market, not just semis. Foreign investors already returned during the rally; the fund’s expanded size (potentially up to 20–40T won) increases the odds of a smoother, longer rebound. Key Risk: The fund delays or never starts buying equities, so the market sells off again before any index-tracking support hits. Buy KB Financial Group (105560.KS) and/or Shinhan Financial Group (055550.KS). Banks are being asked to provide capital commitments, but the article suggests the capital hit is small (e.g., doubling a major bank’s commitment trims CET1 by only ~5 bps). If the KOSPI stabilizes, trading/underwriting and capital markets activity should improve, and the market will re-rate bank risk as “policy-supported.”",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://techxplore.com/news/2026-12-cybersecurity-bitcoin-cryptocurrencies-sharply.html",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:686c1226e061a9f7",
-      "titleEn": "OpenAI finances under pressure ahead of planned IPO: Reports",
-      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: OpenAI reportedly shifted its focus from user growth to near-term revenue ahead of a planned IPO. Annualized revenue reached about $50 billion in November, nearly 20% below its internal target, while projected cash burn rose to $45 billion for the year. The company reportedly raised $11 billion of its $20 billion funding goal. OpenAI has told employees to prioritize projects that bring in revenue in the near term rather than grow its user base, as the ChatGPT maker faces financial challenges ahead of a planned initial public offering next year, U.S. media reported.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://techxplore.com/news/2026-12-openai-pressure-ipo.html",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c9b2b50343b2fd5e",
-      "titleEn": "Nvidia finds control failures tied to Huang probe, delays quarterly report",
-      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Nvidia reported material weaknesses in its financial controls related to undisclosed personal relationships involving CEO Jensen Huang and a former sales executive. Findings from earlier hotline complaints were not escalated to appropriate senior staff. Nvidia said it would miss its quarterly filing deadline but expected to file within the SEC’s five-day extension. Nvidia said Friday it had found \"material weaknesses\" in its internal financial controls linked to undisclosed relationships involving chief executive Jensen Huang and a former top sales executive.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://techxplore.com/news/2026-12-nvidia-failures-huang-probe-delays.html",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:00cff53bee242512",
-      "titleEn": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
-      "summaryEn": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Bitcoin fell below $50,000 amid concerns that advances in AI and quantum computing could eventually compromise some cryptographic systems. No attack compromising Bitcoin has been demonstrated, but the concerns have increased the urgency of preparing for quantum-resistant signatures. A sustained sell-off of cryptocurrencies continued Friday, and bitcoin dropped below $50,000 for the first time in three years as advances in artificial intelligence spread anxiety about digital security and cryptocurrency assets.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://techxplore.com/news/2026-12-bitcoin-ai-advances-anxiety-cryptocurrencies.html",
+      "link": "https://invezz.com/news/2026/12/05/why-south-korea-banks-are-rescuing-kospi-stock-market/",
       "published": null
     },
     {
