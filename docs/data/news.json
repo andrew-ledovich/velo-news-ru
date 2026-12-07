@@ -1,8 +1,53 @@
 {
-  "generatedAt": "2026-12-07T00:45:41.447863Z",
+  "generatedAt": "2026-12-07T09:11:13.806433Z",
   "sourceCount": 1,
-  "count": 3,
+  "count": 8,
   "items": [
+    {
+      "id": "stockanalysis:d83d7f8b80f80113",
+      "titleEn": "Nvidia stock has crashed 42%: is this buying opportunity of a lifetime?",
+      "summaryEn": "Buy NASDAQ:NVDA. The stock is at ~8.9x forward earnings versus ~18–19x for peers, while revenue is still up 103% and EPS more than doubled. The market is pricing a profit reset plus regulatory risk; the earnings sensitivity says NVDA would need ~51% earnings damage just to lose its valuation edge versus Meta. If the delayed filing and controls review don’t lead to restatements, the multiple can re-rate quickly. Key catalyst window: report submission by Wednesday. Key Risk: A filing/control outcome that forces a restatement or credible evidence of material misstatements, triggering a sustained earnings and multiple reset. Buy NASDAQ:AVGO. Second-order effect: if NVDA’s regulatory/filing noise delays AI capex timing, hyperscalers often shift near-term spend to proven networking/AI infrastructure vendors. AVGO is a direct beneficiary of any “AI build-out continues, but procurement timing shifts” scenario, and it also has its own earnings catalyst this week.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/07/nvidia-stock-crash-43-percent-valuation-buying-opportunity/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:91807260689b0a19",
+      "titleEn": "Free SpaceX stock for kids come with a five-year rule: what happens at 18?",
+      "summaryEn": "Elon Musk said on Sunday that SpaceX could begin distributing free shares to American children within about a week, offering the clearest timeline for the aerospace company's stock giveaway. “Hoping to be able to distribute the first SpaceX shares within a week or so,” Musk wrote on X, urging parents to claim their children's Trump Accounts. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/07/free-spacex-stock-kids-trump-accounts-five-year-tax-rule/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c03763dcf59b7594",
+      "titleEn": "Anthropic stock falls as CEO Amodei pushes for laws that could slow its own growth",
+      "summaryEn": "If frontier model development slows, demand shifts toward deployment, tooling, and distribution—exactly where Microsoft benefits via Azure AI, Copilot ecosystem, and enterprise adoption. Regulation-driven pacing increases the value of reliable, scalable infrastructure and integration rather than raw model speed. Buy MSFT for steadier monetization of AI spend through the policy transition. Key Risk: Regulation materially reduces enterprise AI usage or forces major model/provider changes that cut into Microsoft’s Azure AI and Copilot attach rates. Amodei’s push for 60–90 day “waiting periods” and mandatory safety testing directly threatens Anthropic’s release cadence, which is the core driver of near-term revenue growth (80% from models introduced in the prior six months). With limited upside already (Baird $125 target vs ~$122), the stock is priced for execution while policy risk rises. Sell ANT and rotate into faster-release peers.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/07/anthropic-stock-falls-as-ceo-amodei-pushes-for-laws-that-could-slow-its-own-growth/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b0d2392c96e0d4e2",
+      "titleEn": "Why Taiwan stocks are crashing 5% as Nvidia's crisis takes a dangerous turn",
+      "summaryEn": "Buy Taiwan semiconductor exposure selectively via iShares MSCI Taiwan ETF (EWT) after the initial panic. The sell-off is driven by headline risk, but the longer-term demand engine is still intact: cloud capex is projected to jump ~55% next year and AI accelerators can shift demand to compliant channels. This is a mean-reversion setup after a compliance shock hits the whole complex at once. Key Risk: Export restrictions tighten further and AI server growth materially slows for multiple quarters, forcing sustained earnings downgrades across Taiwan. Sell TSMC. The news is not just Nvidia accounting trouble—it’s a live US export-compliance review tied to Taiwan shipments, which can delay deliveries and push revenue recognition out across the supply chain. TSMC is the highest-beta Taiwan semiconductor bellwether and already down >4% with broad supplier damage (PCBs down ~9%+).",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/07/why-taiwan-stocks-crashed-nvidia-chip-export-crisis/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7bc92ac0fee15099",
+      "titleEn": "SK Hynix stock pulls back as Nvidia turns from tailwind to risk",
+      "summaryEn": "Buy SK Hynix. The article flags a near-term Nvidia shipment review, but SK Hynix is still priced like bad news: forward P/E ~5 vs sector ~26, with recent revenue/profit surging (operating profit KRW 83.3T; net margin ~38%). If Nvidia’s slowdown is modest, SK Hynix’s valuation offers a big upside cushion. Technicals also suggest oversold momentum risk is already priced (below 50/100-day; downtrend), setting up a mean-reversion bounce toward the 1.43M prior high. Key Risk: Nvidia’s demand actually slows enough to force SK Hynix earnings down for multiple quarters, making the “cheap” valuation stay cheap. Sell Micron Technology. The same Nvidia-linked memory demand risk hits the whole HBM/DRAM complex, and the article highlights Nvidia stopping some shipments tied to compliance. Micron has less direct “valuation floor” support than SK Hynix in this setup, so it’s more likely to underperform if investors keep de-risking memory exposure while Nvidia reviews shipments and accounting.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/07/sk-hynix-stock-pulls-back-as-nvidia-turns-from-tailwind-to-risk/",
+      "published": null
+    },
     {
       "id": "stockanalysis:719d16154aa83b86",
       "titleEn": "Santander Looks to Expand US Retail Banking Footprint",
@@ -13,21 +58,21 @@
       "published": null
     },
     {
+      "id": "stockanalysis:1db1f62cdf38d690",
+      "titleEn": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
+      "summaryEn": "OpenAI reportedly wants its employees focusing on ways to increase short-term revenue instead of expanding its user base. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); That’s according to a report Friday (Dec. 4) by Bloomberg News, citing a company memo viewed by the news outlet which covers a plan to strengthen OpenAI’s finances before it goes public next year.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
+      "published": null
+    },
+    {
       "id": "stockanalysis:7facd14cb573044f",
       "titleEn": "Why South Korea is turning to its banks to steady the KOSPI after a 40% plunge",
       "summaryEn": "Buy iShares MSCI South Korea ETF (EWY) or a KOSPI index-tracker. The stabilisation fund is likely to start buying broad equity index instruments once the committee decides—this creates a near-term bid for the whole market, not just semis. Foreign investors already returned during the rally; the fund’s expanded size (potentially up to 20–40T won) increases the odds of a smoother, longer rebound. Key Risk: The fund delays or never starts buying equities, so the market sells off again before any index-tracking support hits. Buy KB Financial Group (105560.KS) and/or Shinhan Financial Group (055550.KS). Banks are being asked to provide capital commitments, but the article suggests the capital hit is small (e.g., doubling a major bank’s commitment trims CET1 by only ~5 bps). If the KOSPI stabilizes, trading/underwriting and capital markets activity should improve, and the market will re-rate bank risk as “policy-supported.”",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
       "link": "https://invezz.com/news/2026/12/05/why-south-korea-banks-are-rescuing-kospi-stock-market/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b42132c86f0728af",
-      "titleEn": "Wall Street abandons bearish bias after gold flirts with $3,800, Main Street reclaims bullish belief ahead of the Fed",
-      "summaryEn": "(Kitco News) – Gold prices saw a volatile recovery this week as stronger U.S. economic data and expectations for another Federal Reserve rate hike initially pressured the precious metal before softer employment figures, renewed bargain-hunting, and safe-haven demand helped prices rebound sharply ahead of next week&#x27;s Fed rate decision. Spot gold kicked off the week trading at $3,653.71 per ounce on Sunday evening, and the yellow metal briefly rallied above $3,700 before sellers regained control Monday as a stronger U.S. dollar and elevated Treasury yields weighed on bullion. The selling continued Tuesday after November&#x27;s ISM Manufacturing PMI came in above expectations at 55.4 and October job openings rose more than forecast, reinforcing expectations for additional Fed tightening. Gold retreated below $3,600 and ultimately set its weekly low at $3,570.58 per ounce late Tuesday evening before buyers returned. The recovery gained momentum Wednesday after ADP reported that private employers added only 76,000 jobs in November, missing expectations, while October&#x27;s hiring figures were revised lower, pushing gold back above $3,650 as traders reassessed the outlook for further rate hikes.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
       "published": null
     }
   ]
