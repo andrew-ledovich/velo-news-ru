@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-06T18:47:24.660421Z",
+  "generatedAt": "2026-12-07T00:45:41.447863Z",
   "sourceCount": 1,
   "count": 3,
   "items": [
+    {
+      "id": "stockanalysis:719d16154aa83b86",
+      "titleEn": "Santander Looks to Expand US Retail Banking Footprint",
+      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The Spanish bank expects the U.S. to become its second-largest market in terms of profit, Bloomberg News reported Friday (Dec. 4). “The center of gravity of Santander has gradually pivoted towards the United States,” Santander Chief Financial Officer Jose Garcia Cantera told the news outlet. “It’s a market that lets banks and companies operate freely, and if you’re a good competitor, you make money.”",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/banking/2026/santander-looks-to-expand-us-retail-banking-footprint/",
+      "published": null
+    },
     {
       "id": "stockanalysis:7facd14cb573044f",
       "titleEn": "Why South Korea is turning to its banks to steady the KOSPI after a 40% plunge",
@@ -19,15 +28,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-04/wall-street-abandons-bearish-bias-after-gold-flirts-3800-main-street",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:4029f16ab12937fd",
-      "titleEn": "Gold climbs toward $3,800, silver gains as weak U.S. jobs data lifts metals - Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were higher in late U.S. trading Friday, recovering from sharp overnight losses as unexpectedly weak U.S. employment data pressured Treasury yields and the dollar, encouraging renewed buying in precious metals. Gold approached $3,800.00 an ounce after falling below $3,650.00 earlier in the session, while silver recovered above $46.000 as the weaker employment figures reinforced concerns about the sustainability of additional Federal Reserve tightening beyond December. The advance came despite a sharp technology-led selloff on Wall Street, with renewed demand for precious metals providing some support amid broader financial-market volatility. Spot gold was trading near $3,793.40 an ounce, up $60.70, or 1.63%, while silver was trading near $46.240 an ounce, up $0.440, or 0.95%, on the session. The gold price in Canadian dollars was trading near C$5,399.95 an ounce and the silver price in Canadian dollars was trading near C$65.670 as of 5:08 p.m. ET. Friday&#x27;s U.S. employment report showed an unexpected decline in hiring during November, raising concerns about the strength of the labor market ahead of next week&#x27;s Federal Reserve monetary policy meeting. Nonfarm payroll employment declined by 6,000, compared with expectations for an increase of approximately 90,000, while the unemployment rate edged down to 4.0%. The Bureau of Labor Statistics revised September&#x27;s payroll gain to 3,000 from 60,000 and October&#x27;s increase to 144,000 from 165,000, reducing previously reported employment by a combined 78,000. Average hourly earnings increased 0.2% during November and 3.0% from a year earlier, indicating some moderation in wage pressure. Health care employment increased by 17,000 and manufacturing added 13,000 positions, while transportation and warehousing lost 13,000 jobs. The report followed Thursday&#x27;s mixed economic releases, when the November ISM services index increased to 55.8 from 54.5, while its employment component declined to 48.9 from 51.4, signaling renewed contraction in services hiring . Initial unemployment claims also declined to 181,000, highlighting the contrast between relatively limited layoffs and subdued employment growth. The combination of weak payrolls, downward revisions and moderating wage inflation raised questions about the ability of the labor market to withstand further monetary tightening.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco",
       "published": null
     }
   ]
