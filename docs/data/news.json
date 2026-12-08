@@ -1,60 +1,123 @@
 {
-  "generatedAt": "2026-12-08T07:56:37.714351Z",
+  "generatedAt": "2026-12-08T19:56:42.796774Z",
   "sourceCount": 1,
-  "count": 6,
+  "count": 13,
   "items": [
     {
-      "id": "stockanalysis:b5e239aae7aa282a",
-      "titleEn": "Cathie Wood bets millions on SpaceX stock ahead of its $100 billion reckoning",
-      "summaryEn": "Buy SpaceX stock (NASDAQ: SPCX). ARK added ahead of the lock-up expiration, signaling they expect the “extra supply” scare to be temporary. The lock-up release changes supply, not fundamentals, and most prior releases already happened with mixed but not fatal outcomes. Fundamentals are improving: Q3 revenue +161% and operating income positive, with terrestrial connectivity still driving profits while AI ramps capex. Key Risk: A real demand break—SPCX keeps falling after lock-up as buyers refuse the stock at any price, forcing valuation down despite strong results. Buy SPCX on the thesis that the huge equipment financing (up to $51.3B) enables faster terrestrial AI buildout without immediate cash strain, supporting revenue growth and margins over time. The second-order angle: if AI capex ramps smoothly, connectivity cash flow funds the build, reducing the chance of dilutive financing later.",
+      "id": "stockanalysis:4ef33689ee05fdd9",
+      "titleEn": "SailPoint stock rises as AI security revenue surpasses $120 million target",
+      "summaryEn": "Buy SailPoint (SAIL). The AI security ARR is already >$120M, beating the $100M target by three months, and total ARR is up 25% to $1.3B with cloud ARR up 37%. This is a clear “execution beats plan” setup, and the market is paying for the AI-driven identity security growth story now. Key Risk: Free cash flow keeps missing and derived billings slow, forcing the market to re-rate SAIL from growth to “good but not great.” That would crush the multiple. Buy CrowdStrike (CRWD) as a second-order beneficiary. If AI agents are driving demand for non-human identity security, they also expand the attack surface for endpoint and cloud threats. Identity security wins budget, then security platforms like CRWD get broader spend as customers connect identity signals to detection and response.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/08/cathie-wood-spacex-stock-100-billion-share-unlock/",
+      "link": "https://invezz.com/news/2026/12/08/sailpoint-stock-rises-as-ai-security-revenue-surpasses-120-million-target/",
       "published": null
     },
     {
-      "id": "stockanalysis:af4c86dc1f4f3da1",
-      "titleEn": "BofA names 3 stocks worth owning heading into 2027",
-      "summaryEn": "Buy ZOOM. The thesis is a shift from “story stock” to cash-returning software: first quarterly dividend ($0.25) plus ongoing buybacks, and BofA’s raised FY2027 outlook after Q3. The market is still treating it like a turnaround with uncertain growth, but the setup is steady enterprise recurring revenue offsetting online weakness—so upside should come from multiple expansion as investors price in durability. Key Risk: Enterprise growth stalls and the dividend/buybacks become hard to sustain. Buy CIEN. It’s AI infrastructure exposure beyond chips: optical networking that moves data between data centers. The setup is strong demand visibility—FY2027 revenue projected ~ $8.35B (+30% YoY) and backlog ~ $8.5B now expected to exceed $10B if supply constraints ease. The pullback looks sentiment-driven, so the catalyst is backlog-to-revenue conversion as constraints normalize.",
+      "id": "stockanalysis:54eff1002a618eb5",
+      "titleEn": "Amazon Same-Day Fresh Grocery Delivery Reaches 3K Communities",
+      "summaryEn": "Amazon has announced the latest in a series of expansions to its same-day delivery offerings. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Beginning Tuesday (Dec 8), same-day delivery of fresh groceries is available in more than 3,000 U.S. cities and towns, Amazon wrote on its blog .",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/delivery/2026/amazon-same-day-fresh-grocery-delivery-reaches-3k-communities/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7bfa17b17bb7fdc3",
+      "titleEn": "Walmart-Backed PhonePe Targets February 2027 for IPO",
+      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The Walmart -backed company is preparing to update its paperwork for an initial public offering (IPO) as early as this month, Bloomberg News reported Tuesday (Dec. 8), citing sources familiar with the matter. The company’s share sale could raise around $1 billion, the sources said, adding that PhonePe aims to add its latest financial statements to the draft prospectus before launching investor meetings in the first week of the new year. The company is targeting a February launch from its IPO, sources told Bloomberg.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/investment-tracker/ipo/2026/walmart-backed-phonepe-targets-february-2027-for-ipo/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:cafd9fb95cc95a9b",
+      "titleEn": "Megaspeed-linked Chinese CEO charged in alleged $2.5B Nvidia chip diversion scheme",
+      "summaryEn": "Buy NVDA. The DOJ case targets alleged diversion via Megaspeed/Super Micro intermediaries, not NVDA’s core chip design or sales process. Even if lawmakers push for tighter export controls, NVDA’s demand is already global and the company can respond by tightening compliance and documentation—typically a short-term headline hit, then normalization. NVDA also benefits if customers accelerate legitimate purchases ahead of stricter enforcement. Key Risk: Evidence emerges that NVDA knowingly enabled or failed to prevent diversion (not just lawmakers scrutinizing procedures). Sell SMCI. The indictment alleges SMCI-linked executives helped arrange purchases/shipment of Nvidia-equipped servers that were routed to China without export licenses. That creates direct legal overhang, customer trust damage, and higher compliance costs—hurting margins and slowing orders even if the broader AI server market stays strong.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/08/bofa-names-3-stocks-worth-owning-heading-into-2027/",
+      "link": "https://invezz.com/news/2026/12/08/megaspeed-linked-chinese-ceo-charged-in-alleged-2-5b-nvidia-chip-diversion-scheme/",
       "published": null
     },
     {
-      "id": "stockanalysis:154211380b898dbb",
-      "titleEn": "Meta Launches Muse and Local Connectors in EU",
-      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); As of Monday, Muse is available to anyone aged 18 and over in the EU on iOS, Android and muse.ai . Meta plans to expand Muse to the company’s AI glasses within months, according to the release. “In the EU, Muse launches with popular global connectors alongside local connector partners across markets, bringing together the apps people use around the world with the brands and retailers they rely on closer to home,” Meta said in the release.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:94b116e1ff926a80",
-      "titleEn": "Gold retreats below $3,800, silver slides as Wall Street selloff deepens - Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were lower in late U.S. trading Monday, retreating as a broad selloff in technology shares and weakening investor risk appetite pressured precious metals ahead of the Federal Reserve&#x27;s interest rate decision on Wednesday. Gold failed to sustain an overnight advance above $3,800.00 an ounce, while silver posted substantially larger losses as the gold-silver ratio climbed toward 84. The decline came despite lower Treasury yields and a softer U.S. dollar, suggesting that renewed selling pressure across financial markets outweighed the usual support from declining borrowing costs. Spot gold was trading near $3,777.30 an ounce, down $16.80, or 0.44%, while silver was trading near $45.210 an ounce, down $1.030, or 2.22%, on the session. The gold price in Canadian dollars was trading near C$5,382.65 an ounce, while the silver price in Canadian dollars was trading near C$64.470 an ounce as of 4:34 p.m. ET. Monday&#x27;s U.S. economic calendar was relatively light as investors prepared for the Federal Reserve&#x27;s final scheduled monetary policy meeting of the year. The Conference Board&#x27;s November Employment Trends Index increased to 109.12 from 108.10 in October, suggesting some stabilization in employment-related indicators despite Friday&#x27;s unexpectedly weak payroll report. The New York Federal Reserve&#x27;s consumer expectations survey indicated that one-year-ahead inflation expectations declined to approximately 3.5% from 3.9%, offering some evidence that households anticipate slower price increases. The figures followed Friday&#x27;s Labor Department report showing that nonfarm payroll employment declined by 6,000 in November, compared with expectations for an increase of approximately 90,000. The unemployment rate edged down to 4.0%, while September and October payroll figures were revised lower by a combined 78,000. Average hourly earnings increased 0.2% on the month and 3.0% from a year earlier. The combination of slower employment growth, moderating wage pressure and relatively resilient economic activity reinforced uncertainty about the appropriate pace of monetary tightening heading into 2027.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ba990101bd052793",
-      "titleEn": "Here's why Lucid stock has crashed to an all-time low today",
-      "summaryEn": "Buy put spreads on high-burn EV peers as a hedge against broader “funding dries up” stress: e.g., buy Rivian (RIVN) puts and Lucid (LCID) puts (or put spreads) sized to the higher-conviction name (LCID). The news shows the same pattern: revenue growth that doesn’t stop huge losses, plus restructuring/balance-sheet anxiety. If capital markets tighten or Saudi/EV funding sentiment worsens, the whole group reprices lower. Key Risk: A sector-wide risk-on move (rates down / EV demand surprise) that lifts distressed EV stocks despite ongoing losses. Sell short Lucid (LCID). The article flags persistent massive losses, rising dilution (396M shares vs 166M), and explicit bankruptcy fears tied to Saudi funding risk. With Q4 revenue expected to drop ~13% and technicals breaking key support ($2.39) with all moving averages below price, downside momentum is likely to persist toward $2 then $1.50.",
+      "id": "stockanalysis:c598837c3a734d45",
+      "titleEn": "Tesla stock falls for third session: valuation concerns loom over the stock",
+      "summaryEn": "Buy SpaceX exposure (e.g., SpaceX-linked private-market vehicles or listed proxies if available). With Tesla’s merger talks dead, capital should re-focus on the company with the clearer earnings trajectory: SpaceX trades at a much lower earnings multiple and has much faster projected earnings growth (roughly 56% annually 2027–2030). If Tesla’s valuation compresses, investors may rotate toward the higher-growth, lower-multiple story. Key Risk: SpaceX growth or profitability guidance disappoints, or liquidity/valuation constraints in the available investment vehicle prevent you from capturing the upside. Sell TSLA. The news removes the main “story” support (SpaceX merger optionality) and forces investors back to fundamentals: Tesla is still priced for premium earnings growth, but 2027 EPS is expected to be about half of 2022 and competition is rising. BNP Paribas cutting to Sell with a much lower target ($268) signals the market is likely to keep compressing the multiple until Tesla proves cash burn and margins stabilize.",
       "source": "Stock Analysis",
       "topic": "EV",
-      "link": "https://invezz.com/news/2026/12/07/heres-why-lucid-stock-has-crashed-to-an-all-time-low-today/",
+      "link": "https://invezz.com/news/2026/12/08/tesla-stock-falls-for-third-session-valuation-concerns-loom-over-the-stock/",
       "published": null
     },
     {
-      "id": "stockanalysis:914053f80f8a94e4",
-      "titleEn": "Why this analyst sees Amazon as its top pick for 2027?",
-      "summaryEn": "Buy AMZN. TD Cowen’s 2027 thesis is clear: AWS growth re-accelerates into the low-40% range, margins expand via AWS profitability plus ads, and AI capex (Ergo + Trainium) turns into higher-value cloud services. The stock is being underwritten for a cash-flow hit now, with payoff in 2027–28 as AI compute demand lifts AWS and custom chips lower unit costs. Key Risk: AWS growth misses the low-40% path and AI infrastructure spending doesn’t translate into higher cloud profitability (cash burn stays high longer than expected). Buy NVDA. Second-order: if Amazon’s Trainium/Bedrock push succeeds, hyperscalers accelerate AI inference and training workloads, which increases overall GPU/accelerator demand and upgrades across the ecosystem (even if some workloads shift to Trainium, the total AI compute buildout still expands). NVDA benefits from broader AI capex cycles and replacement/scale needs while Amazon’s AI services scale.",
+      "id": "stockanalysis:122e016972a2797d",
+      "titleEn": "Micron shares extend decline: is memory boom approaching its peak?",
+      "summaryEn": "Buy Samsung Electronics. If Micron’s conventional DRAM exposure becomes a headwind while HBM becomes the winner, Samsung’s relative mix should hold up better versus MU. The news points to HBM pricing strength and advanced-memory demand into 2027; Samsung is positioned to benefit from that shift while MU faces margin pressure from conventional DRAM normalization. Key Risk: HBM demand disappoints or Samsung’s memory pricing/margins fall in line with the broader DRAM/NAND downcycle. Sell MU. The article flags a clear timing path: NAND peak in ~6 months, DRAM in ~12 months, with normalization through 2028. It also highlights Micron’s higher exposure to conventional DRAM, where Bernstein expects Micron’s margin advantage to reverse in 2027 as HBM outperforms. With spot prices already softening for 2–3 months and multiple price-target cuts, the stock is priced for a memory boom that may be ending.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/08/micron-shares-extend-decline-is-memory-boom-approaching-its-peak/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:6a8c161fecc1ea4d",
+      "titleEn": "Why is Uber stock falling on Tuesday?",
+      "summaryEn": "Buy Lyft (LYFT) relative to Uber (UBER). If the market is punishing the whole US rideshare complex, the second-order read is that Uber’s supply investments and international constraints may weigh longer, while Lyft’s simpler US exposure can benefit sooner from any easing in driver availability and from competitive share shifts. This pairs with the article’s note that Uber already moved long-Uber/short-DoorDash—so the next adjustment is toward the other US operator. Key risk: Lyft’s own fundamentals deteriorate (pricing pressure, driver shortages, or another earnings miss) and the relative trade breaks. Sell Uber (UBER). The downgrade isn’t about valuation—it’s about momentum: mobility revenue missed, supply/demand is still tight (more demand than supply), and analysts expect rising US rideshare pressure. Freight strength and delivery growth don’t offset the core mobility softness, so the “cheap” setup can stay cheap until estimates inflect. Key risk: driver supply keeps improving fast enough that mobility revenue re-accelerates and the Street starts raising estimates again. Key Risk: Mobility demand/supply balance flips quickly and analysts start lifting earnings estimates.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/08/why-is-uber-stock-falling-on-tuesday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:896985a7b147fbe5",
+      "titleEn": "Michael Oliver: Gold and silver hit a first buy signal, and a stock market break is the spark",
+      "summaryEn": "The Momentum Structural Analysis founder thinks the metals selloff is done, the miners will lead from here, and Treasuries have stopped being a place to hide. (Kitco News) – Michael Oliver has two buy signals for gold and silver . The first one went off on Friday. Whether the second follows, he says, comes down to the stock market. Oliver, who founded Momentum Structural Analysis, told Kitco News on Monday that the slide in precious metals since January is finished. What gets them moving again, in his view, is money walking out of U.S. stocks, and the number he&#x27;s watching is 7,000 on the S&P 500. The index closed Monday at 7,222.54, down 1.02%. It closed at 6,910.39 on Nov. 20.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-08/michael-oliver-gold-and-silver-hit-first-buy-signal-and-stock-market-break",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0508f486670e2fc9",
+      "titleEn": "Why Toll Brothers earnings are significant for the FOMC",
+      "summaryEn": "Sell TOL. The report shows clear demand deterioration: net signed contract value down (2.11B vs 2.53B), contracts down (2,217 vs 2,598), and backlog value down (4.81B vs 5.49B). Even affluent buyers aren’t immune to higher mortgage rates, so the “resilient luxury” narrative is breaking. Expect more downside as cancellations/slow starts hit future deliveries and margins. Key Risk: Mortgage rates fall fast enough to restart buyer affordability and stabilize new orders/backlog. Short the homebuilder group via an ETF like iShares U.S. Home Construction ETF (ITB). TOL is a real-world stress test of restrictive policy hitting housing demand. If one builder’s affluent segment is cooling, the whole sector likely faces weaker starts, pricing pressure, and margin compression as financing costs stay high.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/08/why-toll-brothers-earnings-are-significant-for-the-fomc/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:41674fb27a6e630f",
+      "titleEn": "Hunting season starts soon: Gold's strongest buying window opens next week, says SocGen",
+      "summaryEn": "(Kitco News) - Gold ’s recent rally back above $3,700 an ounce highlights the strong seasonal forces supporting prices into the new year, and one bank expects that next week could be the optimal time to buy for short-term profits. In their latest commodity report published Tuesday, commodity strategists at Société Générale explained that gold has generated positive returns between mid-December and mid-to-late January for 10 consecutive years. The analysts added that their year-end trading strategy involves buying gold at the close of the 12th trading day before the end of the year and selling at the close of the 12th trading day after the start of the new year. Based on their methodology, this year’s seasonal buying window opens around Dec. 15-16, with investors holding their positions until around Jan. 19-20.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-08/hunting-season-starts-soon-golds-strongest-buying-window-opens-next-week",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c3b4e630b71d9f44",
+      "titleEn": "AT&amp;T stock sinks despite improved outlook and shareholder return plan",
+      "summaryEn": "Buy a beneficiary of weaker pricing power at incumbents: Charter Communications (CHTR). If AT&T’s fiber monetization is pressured by competition and incentives, customers and pricing discipline tend to shift toward operators with stronger regional pricing power and better cost structure. CHTR should see less competitive “race-to-the-bottom” pressure than AT&T’s fiber push, supporting steadier revenue per customer and cash flow that can fund buybacks. Key Risk: Broadband competition intensifies and forces CHTR to match AT&T-style promotions, compressing its revenue per user and margins. Sell AT&T (T). The stock is falling despite higher EBITDA guidance because fiber ARPU keeps sliding (~4.3% YoY) and investors fear customer growth is being bought with promotions, hurting long-term profitability. The deleveraging target pushed to 2029 also signals weaker near-term balance-sheet improvement, which matters in a higher-rate world. The $45B return plan can’t offset deteriorating unit economics if revenue per user keeps declining.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/08/att-stock-sinks-despite-improved-outlook-and-shareholder-return-plan/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:d9de55693f6cec7c",
+      "titleEn": "Why Anthropic stock is down on Tuesday even as other tech names rebound",
+      "summaryEn": "Buy Anthropic (ANT). The selloff is driven by political pressure to delay index inclusion, but the company is still scheduled for Russell US indexes (Dec 11) and Nasdaq-100 (Dec 21). If the delay talk fades, the $12.7B passive-buy estimate becomes a near-term catalyst and can trigger a fast rebound from recent profit-taking levels. Key Risk: Index providers actually delay inclusion materially (or change the effective dates), removing the passive-fund buying window. Buy QQQ put spreads (e.g., QQQ 12/20 puts) as a hedge-and-trade on the broader “new index member volatility” narrative. If officials succeed in slowing/complicating index additions, the market will reprice “fast-track” index inclusion risk, hitting AI/tech momentum names that investors treat as index-driven.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/07/why-this-analyst-sees-amazon-as-its-top-pick-for-2027/",
+      "link": "https://invezz.com/news/2026/12/08/why-anthropic-stock-is-down-on-tuesday-even-as-other-tech-names-rebound/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a82fa1e06098a870",
+      "titleEn": "Meta stock gains for second consecutive session: what is driving the surge?",
+      "summaryEn": "Buy Meta Platforms (META). Two catalysts: (1) analyst coverage framing Meta as a “top pick” for the agentic AI era, and (2) Muse shopping assistant traction—downloads and daily active users growing faster than ChatGPT did, with revenue expected mainly from ads. This sets up a rerating if ad performance improves and Muse monetizes without heavy subscription costs. Key Risk: Muse fails to convert user growth into meaningful ad revenue, forcing investors to question the ROI of Meta’s AI spend. Buy Meta (META) again, but specifically for WhatsApp engagement and trust. The new on-device Scam Alert feature should reduce fraud friction, lift retention, and protect ad inventory quality across the family of apps—supporting core advertising growth while AI products ramp.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/08/meta-stock-gains-for-second-consecutive-session-what-is-driving-the-surge/",
       "published": null
     }
   ]
