@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-07T22:47:40.346081Z",
+  "generatedAt": "2026-12-08T07:56:37.714351Z",
   "sourceCount": 1,
-  "count": 14,
+  "count": 6,
   "items": [
+    {
+      "id": "stockanalysis:b5e239aae7aa282a",
+      "titleEn": "Cathie Wood bets millions on SpaceX stock ahead of its $100 billion reckoning",
+      "summaryEn": "Buy SpaceX stock (NASDAQ: SPCX). ARK added ahead of the lock-up expiration, signaling they expect the “extra supply” scare to be temporary. The lock-up release changes supply, not fundamentals, and most prior releases already happened with mixed but not fatal outcomes. Fundamentals are improving: Q3 revenue +161% and operating income positive, with terrestrial connectivity still driving profits while AI ramps capex. Key Risk: A real demand break—SPCX keeps falling after lock-up as buyers refuse the stock at any price, forcing valuation down despite strong results. Buy SPCX on the thesis that the huge equipment financing (up to $51.3B) enables faster terrestrial AI buildout without immediate cash strain, supporting revenue growth and margins over time. The second-order angle: if AI capex ramps smoothly, connectivity cash flow funds the build, reducing the chance of dilutive financing later.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/08/cathie-wood-spacex-stock-100-billion-share-unlock/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:af4c86dc1f4f3da1",
+      "titleEn": "BofA names 3 stocks worth owning heading into 2027",
+      "summaryEn": "Buy ZOOM. The thesis is a shift from “story stock” to cash-returning software: first quarterly dividend ($0.25) plus ongoing buybacks, and BofA’s raised FY2027 outlook after Q3. The market is still treating it like a turnaround with uncertain growth, but the setup is steady enterprise recurring revenue offsetting online weakness—so upside should come from multiple expansion as investors price in durability. Key Risk: Enterprise growth stalls and the dividend/buybacks become hard to sustain. Buy CIEN. It’s AI infrastructure exposure beyond chips: optical networking that moves data between data centers. The setup is strong demand visibility—FY2027 revenue projected ~ $8.35B (+30% YoY) and backlog ~ $8.5B now expected to exceed $10B if supply constraints ease. The pullback looks sentiment-driven, so the catalyst is backlog-to-revenue conversion as constraints normalize.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/08/bofa-names-3-stocks-worth-owning-heading-into-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:154211380b898dbb",
+      "titleEn": "Meta Launches Muse and Local Connectors in EU",
+      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); As of Monday, Muse is available to anyone aged 18 and over in the EU on iOS, Android and muse.ai . Meta plans to expand Muse to the company’s AI glasses within months, according to the release. “In the EU, Muse launches with popular global connectors alongside local connector partners across markets, bringing together the apps people use around the world with the brands and retailers they rely on closer to home,” Meta said in the release.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/",
+      "published": null
+    },
     {
       "id": "stockanalysis:94b116e1ff926a80",
       "titleEn": "Gold retreats below $3,800, silver slides as Wall Street selloff deepens - Kitco PM Report",
@@ -28,105 +55,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/07/why-this-analyst-sees-amazon-as-its-top-pick-for-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c7c8f418e6fed7fb",
-      "titleEn": "Why is Circle stock gaining today?",
-      "summaryEn": "Buy CRCL. ICE accepting USDC as futures margin is a direct step toward USDC becoming “real collateral” in regulated markets, which should lift demand for USDC and improve Circle’s balance-sheet economics. The 2% haircut and 24/7 settlement reduce operational friction versus fiat, supporting incremental usage even during volatile hours. This is a catalyst with a clear path to higher USDC balances and revenue. Key Risk: CFTC review or ICE delays/blocks the change, so USDC collateral usage doesn’t scale. Buy COIN. Coinbase is a core USDC on-ramp/partner; if traders can post USDC margin at ICE, Coinbase should see higher USDC activity (trading, transfers, and custody flows) tied to futures positioning. The near-7% move signals the market already expects ecosystem benefit, and the upside should persist if the ICE rollout proceeds.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/07/why-is-circle-stock-gaining-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:969cc0c304c762a7",
-      "titleEn": "China extends gold-buying streak to 25 months as central bank demand remains strong",
-      "summaryEn": "(Kitco News) - Central bank demand remains a powerful force in the gold market, with China extending its gold-buying streak to 25 consecutive months. Citing updated reserve data from the People’s Bank of China (PBOC), Krishan Gopaul, Senior Analyst for EMEA at the World Gold Council, said that the central bank bought roughly 20 tonnes of gold in November. “This lifts YTD net additions to 149 tonnes, and gold holdings to 2,455 tonnes,” he said.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:dabf390dc8f79b9c",
-      "titleEn": "DoorDash Expands Drone Delivery Partnership With Wing",
-      "summaryEn": "DoorDash is expanding its delivery partnership with Google -owned drone company Wing . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); This expansion will see the companies offer drone delivery from 50 communities next year across 10 major U.S. metropolitan areas, DoorDash announced Monday (Dec. 7).",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/delivery/2026/doordash-expands-drone-delivery-partnership-with-wing/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:64830b6c52de32e0",
-      "titleEn": "CrowdStrike stock falls 7%: why is this analyst bullish on the stock?",
-      "summaryEn": "Buy CRWD. The stock’s 7% drop looks like “AI-security momentum” fading, not a thesis break. Multiple firms lifted targets to ~$300 and kept Outperform/Overweight, citing sustained demand from post-quantum cryptography and AI-driven security risks through 2027. Add the catalyst: the planned Zscaler acquisition is framed as potentially accretive to ARR growth and margins if synergies land. Key Risk: The Zscaler deal fails to deliver promised synergies, and CRWD’s premium valuation compresses. Buy PANW. It’s the other top pick in the same post-quantum/AI security demand narrative, with Wedbush raising its target to $525 and keeping Outperform. PANW is positioned as a direct beneficiary of customers upgrading security architectures for future cryptography threats, which should keep budgets resilient even if broader tech spending slows.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/07/crowdstrike-stock-falls-7-why-is-this-analyst-bullish-on-the-stock/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0c79d23dcc6fcc04",
-      "titleEn": "Nvidia made secret China deal to circumvent US export controls: report",
-      "summaryEn": "Buy ASML. If US pressure forces Nvidia to slow/reshuffle China supply chains and networking-enabled “workarounds,” China’s AI buildout shifts toward incremental capacity and domestic alternatives—but the bottleneck for advanced compute remains semiconductor manufacturing equipment. ASML is the cleanest way to own that structural demand regardless of Nvidia-specific compliance headlines. Key Risk: China demand for leading-edge lithography collapses due to export bans or ASML loses access to key customers/shipments. Sell NVDA. The news adds a concrete, legally binding China commitment tied to Mellanox that reportedly included a condition not to bring critical Mellanox tech into the US—exactly the kind of fact that can trigger US enforcement, tighter export licensing, and forced product/route changes. The stock already dropped 6%, and this is likely the start of a longer compliance overhang as lawmakers and regulators dig into transactions around H800-era workarounds.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/07/nvidia-made-secret-china-deal-to-circumvent-us-export-controls-report/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:faae6d6daa66190a",
-      "titleEn": "Meta stock rises over 4% as this analyst reiterates 'Overweight' rating",
-      "summaryEn": "Buy Meta Platforms (META). The EU launch of Muse expands the addressable user base and creates near-term monetization paths: subscriptions for higher usage, commerce actions (travel/retail/booking), and enterprise/API revenue. Morgan Stanley’s reiteration plus a $720 target signals Wall Street is shifting from “cost blowout” to “ad + AI revenue” upside. Key Risk: Muse adoption in Europe stays low and subscription/commerce monetization doesn’t materialize, forcing investors back to focusing on rising operating costs. Buy META again, but for the second driver: the market is over-penalizing operating expense and infrastructure spend while underestimating ad strength. If ad demand holds while AI features lift engagement, earnings revisions should turn positive and the stock can re-rate even if Nasdaq stays weak.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/07/meta-stock-rises-over-4-as-this-analyst-reiterates-overweight-rating/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:d3d60a40c72dc430",
-      "titleEn": "SMH and SOXX outflows spike as chip stocks drop: opportunity or warning sign?",
-      "summaryEn": "Buy SOXX. The sell-off is broad across mega-cap semis (Nvidia/AMD/Qualcomm/Micron), while forward revenue/margin expectations are still rising. The ETF’s huge 30-day outflows look like forced de-risking, not a single-company break. Upside comes from mean reversion once AI capex fears cool and semis stop bleeding. Key Risk: AI spending cuts or a real earnings recession hits multiple top semis at once, keeping outflows going. Buy DRAM exposure via Roundhill Memory ETF (DRAM). Memory outflows are already severe, and memory tends to bottom when demand expectations stabilize. If AI infrastructure spending remains intact, memory demand catches up after the initial panic, creating a faster rebound than logic-only names.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/07/smh-and-soxx-outflows-spike-as-chip-stocks-drop-opportunity-or-warning-sign/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:d0d901cee5eabcbb",
-      "titleEn": "Is there any further upside left in Modexus stock after today's 36% rally?",
-      "summaryEn": "Buy Modexus (MOD) for a continued squeeze higher if Samsung moves from “advanced talks” to a firm offer. The stock already reflects AI cooling momentum (data-center segment nearly doubled YoY; 60–80% growth guidance through FY2029), so any confirmation should re-rate both the deal probability and the long-term growth multiple. Expect upside from the market closing the gap toward the rumored ~$15B valuation. Key Risk: Samsung walks away or the talks collapse, causing the 36% pop to unwind fast. Sell/avoid MOD for now if you can’t trade the headline risk. After a 36% one-day rally and a price already >2x early-Nov levels, the remaining upside is mostly dependent on deal confirmation timing. If no definitive agreement lands quickly, the stock can bleed as merger excitement fades while the market waits for proof.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/07/is-there-any-further-upside-left-in-modexus-stock-after-todays-36-rally/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:198d67b366290dfc",
-      "titleEn": "Nvidia stock is ‘undervalued' even if China loophole revenue is zeroed out",
-      "summaryEn": "Nvidia NVDA shareholders are wrestling with a growing list of uncertainties, from Washington’s scrutiny of advanced chip exports to questions surrounding CEO Jensen Huang. Yet Yorkville Ives’ star analyst and senior managing director, Dan Ives, argues that the market may be pricing in a far worse outcome than fundamentals justify. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/07/nvidia-stock-is-undervalued-even-if-china-loophole-revenue-is-zeroed-out/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:765e0f0a54884b31",
-      "titleEn": "Gold and silver prices could rally despite a Fed hike if markets see the end in sight – Heraeus",
-      "summaryEn": "(Kitco News) – Precious metals prices are showing signs of a bottom, and even if the Fed hikes rates on Wednesday, gold prices could gain if the market sees the end of the tightening cycle, while silver investors should watch the gold:silver ratio for clues about its price potential, according to precious metals analysts at Heraeus. In their latest update, the analysts explored whether the precious metals complex had finally bottomed, noting that prices were extremely stretched to the downside. “At their January peaks, all four major precious metals were further above their respective 200-day moving averages than at any point since 2000,” they noted. “As of 1 December, gold has lost around one-third of its value, while silver, platinum and palladium have all fallen by more than 50%. All four metals are now trading well below their 200-day moving averages. Between 2000 and 2025, gold and silver traded as far below as they are now relative to their moving averages on fewer than 1% of days, compared with 1.7% for platinum and 3.7% for palladium.”",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-07/gold-and-silver-prices-could-rally-despite-fed-hike-if-markets-see-end",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a1d7a474ae94a626",
-      "titleEn": "Why Anthropic stock is falling over 7% on Monday?",
-      "summaryEn": "Buy Nasdaq-100 downside exposure (e.g., QQQ puts) because the news hits the whole AI complex: investors are already cautious ahead of the Dec 9 Fed decision and tech is weak. If ANT weakness spreads, AI-linked names de-rate together, and rates uncertainty amplifies the move. Key Risk: A broad risk-on rally driven by dovish Fed expectations or a strong AI-sector rebound that makes puts lose quickly. Sell Anthropic (ANT) after the 7% drop as the market reprices regulatory and security risk: Amodei is pushing for tougher AI legislation and a possible global slowdown, while Reuters flags potential NSA restrictions on AI cryptography research and Anthropic already paused related work. Add the near-term operational hit from the Claude service disruption—another reminder that execution risk is rising. Thesis: multiple headline risks stack and cap upside until clarity from regulators and the next product/compute update.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/07/why-anthropic-stock-is-falling-over-7-on-monday/",
       "published": null
     }
   ]
