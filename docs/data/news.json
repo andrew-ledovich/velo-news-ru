@@ -1,105 +1,168 @@
 {
-  "generatedAt": "2026-12-09T04:28:46.479289Z",
+  "generatedAt": "2026-12-09T18:14:29.892268Z",
   "sourceCount": 1,
-  "count": 11,
+  "count": 18,
   "items": [
     {
-      "id": "stockanalysis:496ee663d2b691e5",
-      "titleEn": "Instacart and Kroger Chase the Second Grocery Order",
-      "summaryEn": "Instacart says 1 in 4 active customers orders from multiple retailers in the same week. Kroger cited delivery in 60 minutes or less as a driver of adjusted eCommerce growth. Nearly 4 in 10 millennials reported six or more grocery trips or orders in 30 days.",
+      "id": "stockanalysis:cf4dbf5a92094fbc",
+      "titleEn": "Why AMD shares are surging over 3% on Wednesday?",
+      "summaryEn": "Buy AMD. The Robotec.ai acquisition directly expands AMD’s “physical AI” stack (digital twins + simulation + hardware-in-the-loop) and reinforces the recent World Labs deal, making AMD more than a GPU/accelerator story. The management reshuffle puts Fei-Fei Li in charge of AMD Research and elevates leaders to scale data-center/AI/physical computing—signals execution focus. Cathie Wood adding shares adds momentum and credibility. Also, Lynx’s view that traditional server CPU demand stays strong into 2027 supports revenue beyond AI GPUs. Key Risk: Physical AI deals fail to translate into meaningful revenue fast enough, so the stock rerates back down on valuation and AI-spend fears. Buy SOXX (Philadelphia Semiconductor ETF). The article shows broad semis rebounding after a selloff, with the Philadelphia Semiconductor Index up 1.5% and investors rotating back into the group ahead of Fed clarity. AMD-specific positives can lift sentiment, but the bigger edge is riding the sector mean-reversion plus continued “server CPU demand” narrative that benefits multiple chip names, not just AMD.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/09/why-amd-shares-are-surging-over-3-on-wednesday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:6fe2cf5d15829a7e",
+      "titleEn": "CoreWeave stock rises as this analyst sees 78% upside",
+      "summaryEn": "Buy CoreWeave (CRWV). The $3B Jane Street equity closes the funding gap through 2027, removing the biggest overhang (dilution fears) and letting the market refocus on contract-backed growth. Canaccord’s $80 target and the broader $9.5B package signal investors are underwriting steadier AI infrastructure buildout, not a funding cliff. Key setup: long/short GPU leasing contracts that help finance capex, plus control of access to energized power capacity—scarce inputs for AI clouds. Key Risk: AI demand slows or customer contracts get repriced downward, forcing CoreWeave to raise more capital before 2027. Buy Nvidia (NVDA). The news frames a “fear discount” in AI infrastructure names, and Nvidia’s role expands beyond chips into interconnects and management software that tie together servers, storage, and AI clusters. If AI adoption keeps accelerating, Nvidia captures more of the system spend even when chip growth normalizes. Key setup: Nvidia is the default supplier for scaling compute networks, not just individual GPUs.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/09/coreweave-stock-rises-as-this-analyst-sees-78-upside/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0a085aedb76e38e1",
+      "titleEn": "Photronics stock plunges 19% as memory chip shortage hits 2027 outlook",
+      "summaryEn": "Buy MU. If memory shortages persist, the winners are the memory suppliers with pricing power and constrained supply. The article flags tight memory conditions lasting until late 2028 at the earliest; that environment typically supports higher ASPs and better utilization for leading DRAM/NAND players like Micron, even if downstream photomask demand is choppy. Key Risk: Memory pricing collapses sooner than expected due to faster-than-anticipated supply additions or demand destruction from AI capex pullbacks. Sell PLAB. The stock is down ~20% on a guidance miss tied directly to memory shortages and weaker demand visibility into fiscal 1Q 2027. Even with a beat in the prior quarter, margins are guided down to 14–18% (from 20.6%), and revenue guidance ($203–$223M) is below consensus ($228.65M). This is a clear earnings trajectory downgrade, not a one-off quarter.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/09/photronics-stock-plunges-19-as-memory-chip-shortage-hits-2027-outlook/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:5cc32590a3352e2f",
+      "titleEn": "Oracle stock rises as this analyst says shares are 'too cheap to ignore'",
+      "summaryEn": "Buy ORCL. The stock is down >50% YTD and is being treated as “too cheap to ignore.” The core catalyst is AI-driven data-center demand: Truist argues that even partial progress on Oracle’s 6 GW buildout can re-rate the stock, with a need to bring ~880 MW online each quarter. Citi also stays Buy into earnings, expecting a stable quarter and reaffirmation of FY27 growth/profitability despite higher financing costs. Key Risk: OpenAI (a major tenant/backlog driver) slows materially, and Oracle can’t convert its AI infrastructure commitments into revenue fast enough to cover the debt and capex burden. Sell Oracle credit risk by shorting Oracle high-yield bonds (or buying protection via CDS on ORCL). The thesis is that if AI tenant concentration disappoints, the market will reprice financing risk first—before equity fully reflects it—because Oracle’s GW-scale buildout requires heavy funding and tight cash conversion.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/09/oracle-stock-rises-as-this-analyst-says-shares-are-too-cheap-to-ignore/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:2241ab4fdadf5b40",
+      "titleEn": "Three reasons why GameStop stock is a 'no go' after earnings",
+      "summaryEn": "Sell GameStop (GME). Even with slightly better EPS, the quarter shows revenue down 9.1% to $746M (big miss vs $811M), the company exited its entire Bitcoin position at a likely loss, and the $2.0B buyback authorization stayed unused—signaling weak capital-allocation confidence. The stock is also below key moving averages, so rallies can fade. Key Risk: Ryan Cohen pivots fast into a clear, credible capital plan (real buybacks) while trading-card/collectibles growth re-accelerates enough to offset the revenue decline. Sell/short the “Bitcoin treasury” momentum trade by shorting GME versus going long Bitcoin (BTC) or using a BTC long/ GME short pair. The news that GME sold all 3,858 BTC undermines the treasury story that previously boosted the stock; if BTC holds up, GME should underperform because its BTC linkage is gone.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/09/three-reasons-why-gamestop-stock-is-a-no-go-after-earnings/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7fb0b7d266a51ca0",
+      "titleEn": "Why are Micron and SK Hynix stocks rising on Wednesday?",
+      "summaryEn": "Micron Technology and SK Hynix shares rallied on Wednesday after RBC Capital Markets offered a more reassuring assessment of memory chip prices and the risk of oversupply, providing some relief to investors worried that the semiconductor upcycle may be nearing its peak . Separately, for Micron, Wednesday also marked an important development for Micron's capital-return strategy, with restrictions on large-scale share repurchases under the CHIPS Act expiring. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/retail/2026/instacart-and-kroger-chase-the-second-grocery-order/",
+      "link": "https://invezz.com/news/2026/12/09/why-are-micron-and-sk-hynix-stocks-rising-on-wednesday/",
       "published": null
     },
     {
-      "id": "stockanalysis:1be7d52d4fa9c003",
-      "titleEn": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were lower in late U.S. trading Tuesday as investors positioned ahead of Wednesday&#x27;s Federal Reserve monetary policy decision, while a recovery in technology shares helped lift Wall Street. Gold retreated after failing to sustain an advance above $3,800.00 an ounce, while silver remained under pressure following the volatility that marked the beginning of December. Stronger-than-expected U.S. productivity growth and declining unit labor costs provided fresh evidence that inflation pressures may be moderating, although the outlook for interest rates in 2027 remained uncertain. The weakness in precious metals came despite continued Chinese central bank gold purchases and lingering geopolitical tensions in the Middle East. Spot gold was trading near $3,755.90 an ounce, down $24.20, or 0.64%, while silver was trading near $44.930 an ounce, down $0.270, or 0.59%. The gold price in Canadian dollars was trading near C$5,353.46 an ounce and the silver price in Canadian dollars was trading near C$64.090 an ounce as of 4:49 p.m. ET. Tuesday&#x27;s U.S. economic data showed stronger productivity growth and lower labor costs during the third quarter, while a widening trade deficit highlighted the continuing imbalance between imports and exports. The Bureau of Labor Statistics revised nonfarm business productivity growth to an annualized 4.9%, compared with the previous estimate of 3.6% and expectations near 4.5%. The increase was the strongest since the third quarter of 2020, reflecting a 4.9% increase in output while hours worked remained unchanged. Unit labor costs declined at an annualized rate of 2.0%, compared with the previously reported 0.7% decrease, while hourly compensation increased 2.8%. Productivity growth reached 2.4% from a year earlier, and unit labor costs increased 1.8% over the same period. The improvement in productivity suggested that businesses were generating more output without a corresponding increase in labor hours, potentially easing some underlying inflation pressure. However, manufacturing productivity declined 0.5%, while unit labor costs in that sector increased 4.1%, highlighting differences across the economy. Separately, the Commerce Department reported that the U.S. goods and services trade deficit widened to $120.3 billion in October, up $15.7 billion, or 15.0%, from a revised $104.5 billion in September. Exports increased 2.8% to $331.4 billion, while imports rose 5.8% to $451.6 billion. The combination of stronger productivity, moderating aggregate labor costs and a widening trade deficit presented a mixed picture of economic conditions ahead of the Federal Reserve&#x27;s policy announcement.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:17d486260ef3ef7b",
-      "titleEn": "Anthropic Tightens Claude Safeguards to Prevent Attacks on Cryptography",
-      "summaryEn": "Anthropic has updated its usage policy and expanded its cyber safeguards to prevent its artificial intelligence models from being used to break cryptography that protects real-world systems, the company said in a Tuesday (Dec. 8) post on its changelog . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Anthropic made these changes to address the accelerating mathematical capabilities of advanced models, according to the post.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-tightens-claude-safeguards-to-prevent-attacks-on-cryptography/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a5108b3330eabaa0",
-      "titleEn": "Gold price could struggle for another 3-6 months as Fed tightening weighs on demand – Metals Focus",
-      "summaryEn": "(Kitco News) - Gold prices have managed to push back above $3,700 an ounce; however, one research firm is warning investors that the market could struggle for the next three to six months as the Federal Reserve’s tightening bias remains a significant threat. In its latest precious metals report, analysts at Metals Focus said that although gold’s long-term bullish fundamentals remain firmly in place, the precious metal faces significant near-term headwinds as investors contend with rising interest rates, elevated bond yields and a stronger U.S. dollar. ( Kitco Global Index shows how much of today&#x27;s gold move is the dollar versus the gold market itself.) The analysts noted that markets are currently pricing in three more interest rate hikes from the Federal Reserve, with the first expected this month and two more anticipated early in the new year.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-08/gold-price-could-struggle-another-3-6-months-fed-tightening-weighs-demand",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0a64f3becd84546e",
-      "titleEn": "Investors should own ‘true scarcity' and ‘gold will be one of those high-convexity trades' in 2027 – Wells Fargo",
-      "summaryEn": "(Kitco News) – Investors should focus on buying the true bottlenecks in the global supply chain, and gold represents one of the chokepoints with the highest price upside in 2027, according to strategists at Wells Fargo Investment Institute. In the firm’s recently published 2027 Outlook, Wells Fargo analysts highlighted ‘owning what is scarce’ as a key strategy for the coming year. “Higher interest rates and a stronger dollar may temper 2027 performance, but strained industrial supply chains and durable demand from AI infrastructure and power-generation requirements should continue to stretch tight commodity supplies,” they wrote. “We see potential value in owning the global economy’s supply bottlenecks: While we favor Precious Metals, we also favor holding a broad commodity exposure and private infrastructure, which together support the economy and, specifically, the AI buildout. We would add exposure on pullbacks in these market prices.”",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.kitco.com/news/article/2026-12-08/investors-should-own-true-scarcity-and-gold-will-be-one-those-high",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:273ddbed19e80047",
-      "titleEn": "SpaceX stock gains 5% ahead of next share lockup expiry",
-      "summaryEn": "Buy SpaceX (SPCX). The stock jumped ~5% because investors are pricing that the unlock may not equal heavy selling—past unlocks showed volume far below shares eligible. With staggered releases and a still-small effective float versus the headline “$102B supply,” the near-term supply shock is likely to be absorbed without a sustained selloff. Key Risk: A real selling wave shows up (high volume close to eligible shares), pushing SPCX down despite the “staggered” schedule. Sell Tesla (TSLA). SpaceX ended merger talks with TSLA over valuation/terms, which removes a potential catalyst and reinforces that Musk-led deal synergy is harder than the market hoped. That increases the odds of investors rotating away from “Musk optionality” toward pure execution stories.",
+      "id": "stockanalysis:3ec57a2d4d7e4bce",
+      "titleEn": "What's happening with Rivian stock today?",
+      "summaryEn": "Buy Rivian (RIVN). The Uber-exclusive D2 robotaxi and the unlocked $250M milestone are concrete proof Uber is moving from funding to commercialization. That shifts the market narrative from “EV maker” to “autonomy platform,” which can re-rate the stock if autonomy milestones keep landing. Key catalyst is the next autonomy testing/expansion steps that make the 2028 deployment path feel real. Key Risk: Uber decides Rivian’s autonomy isn’t reliable enough for scaling and pauses future milestone funding. Buy Uber (UBER). Rivian’s D2 and the milestone funding validate Uber’s robotaxi strategy and reduce execution risk for Uber’s long-term autonomy optionality. If Rivian progresses, Uber benefits from a clearer path to a differentiated ride network and potential cost advantages from driverless operations.",
       "source": "Stock Analysis",
       "topic": "EV",
-      "link": "https://invezz.com/news/2026/12/08/spacex-stock-gains-5-ahead-of-next-share-lockup-expiry/",
+      "link": "https://invezz.com/news/2026/12/09/whats-happening-with-rivian-stock-today/",
       "published": null
     },
     {
-      "id": "stockanalysis:9c29c8404f96f968",
-      "titleEn": "Amazon Deploys Robots Alongside Delivery Associates in Austin",
-      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); These small, wheeled-legged robots can carry packages from delivery vehicles to customer doorsteps, navigating sidewalks, stairs, weather and outdoor environments along the way, according to the release. Amazon is testing the use of these robots to handle one drop-off while a delivery associate handles another at a location with multiple deliveries, and to make a delivery to the customer’s door while the delivery associate stays in the vehicle and organizes packages for the next stop, the release said.",
+      "id": "stockanalysis:729154b165a4a870",
+      "titleEn": "Gold price pushes above $3,800 as US existing home sales drops 6.2% in November",
+      "summaryEn": "(Kitco News) - The gold market is testing resistance around $3,800 an ounce, attracting some safe-haven demand as the U.S. housing market continues to lose significant momentum, with fewer consumers buying homes. Total existing-home sales, including single-family homes, townhomes, condominiums and co-ops, fell 6.2% to a seasonally adjusted annual rate of 3.49 million in November, the National Association of Realtors (NAR) announced Wednesday. The sales data was weaker than expected, as economists had forecast an annual sales rate of 3.65 million homes. The report noted broad-based weakness, with sales declining in all four regions on both a monthly and annual basis. Nationwide, existing-home sales are down 14.7% year-over-year.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/delivery/2026/amazon-deploys-robots-alongside-delivery-associates-in-austin/",
+      "link": "https://www.kitco.com/news/article/2026-12-09/gold-price-pushes-above-3800-us-existing-home-sales-drops-62-november",
       "published": null
     },
     {
-      "id": "stockanalysis:3783495e500faa3a",
-      "titleEn": "Fiserv Brings Real-Time Pay By Bank to Walmart Shoppers",
-      "summaryEn": "Payments company Fiserv has launched what it calls a first-of-its-kind real-time Pay by Bank capability with Walmart . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); This new offering lets customers instantly make purchases from their bank account “while leveraging a real-time funds flow,” Fiserv said in its announcement Tuesday (Dec. 8).",
+      "id": "stockanalysis:1629dfe20ea38c52",
+      "titleEn": "Chewy earnings deliver what growth investors have been looking for",
+      "summaryEn": "Buy Chewy (CHWY). The quarter showed accelerating sales (net sales +8.3% vs expectations), rising active customers (+3.5% to ~21.9M), and clear profitability improvement (adjusted EBITDA margin 6.8% and free cash flow +23.7%). Autoship is 84.7% of revenue and grew 9.4%, signaling durable recurring demand rather than promo-driven growth. With the stock still ~30% below the start of the year, the market is underpricing the quality of the turnaround. Key Risk: Autoship growth or customer growth stalls, forcing margins and cash flow back down. Sell e-commerce pet retail peers and buy CHWY (pair trade). CHWY is showing the rare combo investors pay for: growth re-accelerating while margins and free cash flow expand. If the market rotates toward “profitable growth,” weaker retailers with less recurring revenue should lag.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/payment-methods/2026/fiserv-brings-real-time-pay-by-bank-to-walmart-shoppers/",
+      "link": "https://invezz.com/news/2026/12/09/chewy-earnings-deliver-what-growth-investors-have-been-looking-for/",
       "published": null
     },
     {
-      "id": "stockanalysis:4ef33689ee05fdd9",
-      "titleEn": "SailPoint stock rises as AI security revenue surpasses $120 million target",
-      "summaryEn": "Buy SailPoint (SAIL). The AI security ARR is already >$120M, beating the $100M target by three months, and total ARR is up 25% to $1.3B with cloud ARR up 37%. This is a clear “execution beats plan” setup, and the market is paying for the AI-driven identity security growth story now. Key Risk: Free cash flow keeps missing and derived billings slow, forcing the market to re-rate SAIL from growth to “good but not great.” That would crush the multiple. Buy CrowdStrike (CRWD) as a second-order beneficiary. If AI agents are driving demand for non-human identity security, they also expand the attack surface for endpoint and cloud threats. Identity security wins budget, then security platforms like CRWD get broader spend as customers connect identity signals to detection and response.",
+      "id": "stockanalysis:65ce2662cdcfb767",
+      "titleEn": "Gold price at CAD$5,418/oz after Bank of Canada raises 25 bps, sees stronger growth in early 2028",
+      "summaryEn": "(Kitco News) - The Bank of Canada (BoC) raised its key overnight rate to 2.75% on Wednesday, as expected, with the bank rate rising to 3.00% and the deposit rate rising to 2.70%. In his opening statement, BoC Governor Tiff Macklem said the decision was driven by two key considerations. “First, inflation is too high,” he said. “With energy prices coming down in recent weeks, some of the pressure has been taken off inflation. But costs have been building and we don’t want them to feed through to consumer prices more broadly.”",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-09/gold-price-cad5418oz-after-bank-canada-raises-25-bps-sees-stronger-growth",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:8890c63cc37b3cec",
+      "titleEn": "SpaceX shares open lower as BNP Paribas sees 20% downside",
+      "summaryEn": "Buy AT&T (T) as a relative-value hedge against Starlink growth fears. BNP flags terrestrial broadband competition and affordability pressure as Starlink expands; if SpaceX’s connectivity growth disappoints, incumbent telcos with existing distribution and pricing power should hold up better than high-multiple space/AI-adjacent names. Key Risk: Starlink growth and pricing power hold up (or improve), and the market rotates back into connectivity winners, lifting SPCX and dragging T down with the sector. Sell short SpaceX (SPCX). BNP Paribas’ Underperform/$100 target implies ~20% downside, and the thesis is reinforced by concrete execution risks: Starship heatshield tile problems, slower-than-modeled launch frequency, and Starlink connectivity EBITDA estimates ~50% below consensus by 2030. The NYT lawsuit adds a near-term overhang on Grok/AI monetization and potential costs.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/08/sailpoint-stock-rises-as-ai-security-revenue-surpasses-120-million-target/",
+      "link": "https://invezz.com/news/2026/12/09/spacex-shares-open-lower-as-bnp-paribas-sees-20-downside/",
       "published": null
     },
     {
-      "id": "stockanalysis:54eff1002a618eb5",
-      "titleEn": "Amazon Same-Day Fresh Grocery Delivery Reaches 3K Communities",
-      "summaryEn": "Amazon has announced the latest in a series of expansions to its same-day delivery offerings. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Beginning Tuesday (Dec 8), same-day delivery of fresh groceries is available in more than 3,000 U.S. cities and towns, Amazon wrote on its blog .",
+      "id": "stockanalysis:7834bf69b20e1827",
+      "titleEn": "Costco stock analysis ahead of earnings: will it surge amid valuation concerns?",
+      "summaryEn": "Buy Costco (COST). The news points to strong momentum into earnings: analysts expect revenue +11% and EPS rising to ~$4.94, with comparable sales and the digitally enabled segment up ~19.5%. The stock also has a technical break-and-retest above ~$1,078 and is holding above the 50-week EMA, with a bullish flag suggesting continuation toward ~$1,150 then ~$1,200 if results confirm. Key Risk: Earnings miss or guidance disappoints enough that the market refuses to pay a ~48x forward P/E, causing a valuation reset. Sell/short Costco (COST) into earnings if you can trade around the print. The article flags stretched valuation (forward P/E ~47.6 vs sector ~15.8). Even with good numbers, the stock may already be priced for perfection; any “beat but not enough” outcome can trigger a sharp multiple compression, especially after a strong run near all-time highs.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/delivery/2026/amazon-same-day-fresh-grocery-delivery-reaches-3k-communities/",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/09/costco-stock-analysis-ahead-of-earnings-will-it-surge-amid-valuation-concerns/",
       "published": null
     },
     {
-      "id": "stockanalysis:7bfa17b17bb7fdc3",
-      "titleEn": "Walmart-Backed PhonePe Targets February 2027 for IPO",
-      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The Walmart -backed company is preparing to update its paperwork for an initial public offering (IPO) as early as this month, Bloomberg News reported Tuesday (Dec. 8), citing sources familiar with the matter. The company’s share sale could raise around $1 billion, the sources said, adding that PhonePe aims to add its latest financial statements to the draft prospectus before launching investor meetings in the first week of the new year. The company is targeting a February launch from its IPO, sources told Bloomberg.",
+      "id": "stockanalysis:4712c6803353ceb1",
+      "titleEn": "Dow Jones opens lower as Wall Street awaits Fed decision; Nvidia, crypto stocks rise",
+      "summaryEn": "Buy NVDA. The stock is rebounding on the delayed 10‑Q filing deadline, and the market is treating the delay as a controllable disclosure issue rather than a broken business. If the filing lands cleanly, the “reporting overhang” unwinds fast and NVDA’s AI demand narrative reasserts itself. Key Risk: The 10‑Q reveals serious internal-control or accounting problems that force restatements or trigger major regulatory action. Buy COIN. Crypto-linked equities are rising as Bitcoin jumps, and COIN has direct operating leverage to higher trading activity and custody/asset growth. The Fed decision is the near-term macro headwind, but COIN’s move is already being driven by spot crypto strength and momentum.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/09/dow-jones-opens-lower-as-wall-street-awaits-fed-decision-nvidia-crypto-stocks-rise/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c2f1a7182735efcb",
+      "titleEn": "Inventiva stock falls 84% after delay in drug trial results, analysts downgrade stock",
+      "summaryEn": "Buy the MASH/NAFLD peers with cleaner readouts and stronger cash visibility (e.g., Madrigal Pharmaceuticals (MDGL) and Viking Therapeutics (VKTX)) while staying short IVA. The news isn’t just company-specific: it highlights subjectivity in biopsy endpoints. Markets will punish the most “endpoint-uncertain” name first, while rewarding competitors whose trials don’t hinge on the same re-interpretation risk or who have clearer paths to approval. Key Risk: The broader MASH space gets hit by a regulatory/endpoint tightening that forces multiple companies to redo histology/biopsy interpretations, compressing the whole group’s odds. Sell IVA. The stock is down 84% because Phase III topline results can’t be interpreted reliably, pushing both efficacy clarity and timing into an FDA re-read process. Analyst downgrades and collapsing targets ($21→$3, $0.50) confirm the market is repricing the probability-weighted outcome and the financing risk. This is a classic “uncertainty + potential capital raise” setup where the downside can extend even if the drug later works.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/investment-tracker/ipo/2026/walmart-backed-phonepe-targets-february-2027-for-ipo/",
+      "link": "https://invezz.com/news/2026/12/09/inventiva-stock-falls-84-after-delay-in-drug-trial-results-analysts-downgrade-stock/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b11877842afc8a8f",
+      "titleEn": "Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement - Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were higher in early U.S. trading Wednesday as investors positioned ahead of the Federal Reserve&#x27;s monetary policy announcement and updated economic projections. Gold recovered toward $3,800.00 an ounce after Tuesday&#x27;s decline, while silver posted stronger percentage gains as renewed buying interest supported the precious metals complex. Continuing Chinese central bank purchases and geopolitical uncertainty in the Middle East provided underlying support, although expectations for additional U.S. interest rate increases remained a significant headwind. Spot gold was trading near $3,780.40 an ounce, up $22.10, or 0.59%, while silver was trading near $45.590 an ounce, up $0.626, or 1.39%. The gold price in Canadian dollars was trading near C$5,381.97 an ounce and the silver price in Canadian dollars was trading near C$64.580 an ounce as of 8:48 a.m. ET. Tuesday&#x27;s U.S. economic releases showed stronger productivity growth and lower labor costs during the third quarter, providing some relief from concerns about persistent underlying inflation. The Bureau of Labor Statistics revised nonfarm business productivity growth to an annualized 4.9%, up from the previous estimate of 3.6% , while unit labor costs declined at an annualized rate of 2.0%, compared with the previously reported 0.7% decrease. Separately, the U.S. goods and services trade deficit widened to $120.3 billion in October as imports increased 5.8% to $451.6 billion, outpacing a 2.8% increase in exports to $331.4 billion. The figures followed Friday&#x27;s unexpectedly weak employment report, which showed nonfarm payrolls declining by 6,000 in November. Together, the data suggested that economic activity remained resilient in some areas even as employment growth moderated and productivity gains helped contain labor costs.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-09/gold-rebounds-toward-3800-silver-jumps-over-1-fed-rate-announcement-kitco",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:9ea0d0ceb252dbf0",
+      "titleEn": "Planet Labs stock is down 80% from the YTD high: will the earnings turn the tide?",
+      "summaryEn": "Buy PL. The setup is improving fundamentals despite the sell-off: revenue +28% expected, backlog +46% to $814.9M, and net loss improving. The options market also leans toward a rebound (put/call <1) with heavy call interest around $14.50, matching a likely post-earnings relief rally from ~$10.80 toward $14–$20. Key Risk: Guidance disappoints—backlog growth stalls or revenue growth fails to translate into a clear path to profitability, triggering another sell-off. Sell short Rocket Lab (RKLB) and/or AST SpaceMobile (ASTS) on sentiment spillover. If PL’s earnings don’t fully reverse the “space IPO hangover” narrative, the market will keep de-risking the whole space basket, not just PL. Use the earnings week as the catalyst for broad multiple compression.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/09/planet-labs-stock-is-down-80-from-the-ytd-high-will-the-earnings-turn-the-tide/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:2c6a3a13cbea257a",
+      "titleEn": "Nvidia's delayed 10-Q due today: What happens if the chipmaker misses the deadline?",
+      "summaryEn": "Buy protection by shorting Nvidia high-yield exposure (e.g., sell NVDA bonds/credit risk via an appropriate credit ETF like a HY credit sleeve) because S&P put NVDA on CreditWatch negative and the article flags potential downgrade within 90 days. Even without an immediate default, delayed reporting plus investigations can widen spreads and hurt bond prices first. Key thesis: credit markets will price months of scrutiny before equity fully reacts. Key Risk: No downgrade and spreads stabilize because reporting/control issues are contained and investigations don’t escalate. Sell short Nvidia (NVDA). The delayed 10-Q is tied to “material weaknesses” and audit committee withdrawal of reliance on management/PwC—this is governance and control risk, not just paperwork. With DOJ/export-control allegations and Jensen Huang testimony pressure, any further delay or weak auditor language will trigger another leg down via headline risk and credit-spread widening. Key thesis: the market will keep repricing NVDA as a compliance/liability story until controls are proven.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/09/nvidias-delayed-10-q-due-today-what-happens-if-the-chipmaker-misses-the-deadline/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:14090f4268c22d52",
+      "titleEn": "AeroVironment stock is pumping after earnings, but will the gains hold?",
+      "summaryEn": "Buy AVAV. Earnings showed 16% YoY revenue growth and an 80% YoY jump in funded backlog to $2B, plus management guidance for accelerating revenue ($2.17B–$2.27B). That backlog is the fuel for future Switchblade and AxS deliveries, so the post-earnings pop can extend if orders keep converting into revenue. Key Risk: Backlog growth slows or slips into delays, so revenue can’t keep up with the high valuation (forward P/E ~32). Buy iShares U.S. Aerospace & Defense ETF (ITA). The news points to a broad drone buildout (US spending focus, plus ongoing Ukraine/Russia and Iran drone activity). Even if AVAV’s stock is volatile, the theme benefits multiple defense suppliers, reducing single-name risk while still riding the same demand cycle.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/09/aerovironment-stock-is-pumping-after-earnings-but-will-the-gains-hold/",
       "published": null
     }
   ]
