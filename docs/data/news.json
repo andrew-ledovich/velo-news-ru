@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-12T07:55:47.495559Z",
+  "generatedAt": "2026-12-12T23:30:18.211749Z",
   "sourceCount": 1,
-  "count": 9,
+  "count": 6,
   "items": [
     {
       "id": "stockanalysis:5950fb0310f220ed",
@@ -55,33 +55,6 @@
       "source": "Stock Analysis",
       "topic": "CRYPTO",
       "link": "https://www.kitco.com/news/article/2026-12-11/gold-price-holding-3700-support-strong-us-dollar-remains-biggest-obstacle",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:3023785077f88a25",
-      "titleEn": "Why is Alphabet (GOOG) stock down on Friday?",
-      "summaryEn": "Buy Alphabet (GOOG). The ad-buyer survey is a real near-term headwind for Search, but JPMorgan’s view implies the bigger driver is AI monetization across Ads + Cloud + agentic products, with 2027 revenue growth still expected to accelerate. The market is also likely over-discounting the cash hit: JPMorgan expects 2027 to be the hyperscaler FCF trough, with improvement starting in 2028 as capex growth moderates. That sets up a classic “spend peak” rebound setup for GOOG if execution holds. Key Risk: Search ad share keeps falling faster than AI monetization offsets, forcing a long, deeper margin/cash squeeze beyond 2027. Buy Meta (META). If advertisers reduce Search budget due to AI-driven discovery changes, they reallocate toward formats where intent is captured directly (social feeds, video, messaging). META is positioned to benefit from ad spend rotation while GOOG faces structural Search disruption risk highlighted by the survey.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/why-is-alphabet-goog-stock-down-on-friday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:6935021b5fecb1de",
-      "titleEn": "GameStop wants to double its share count: investors aren't happy",
-      "summaryEn": "Buy puts on eBay (EBAY) or short EBAY. GameStop’s stake (~9.9%) plus the prospect of using massive new GME shares to pursue eBay creates a “deal uncertainty” overhang: if the acquisition fails, the market punishes the target’s valuation narrative; if it succeeds, it likely comes with aggressive financing terms that can be value-destructive for eBay shareholders. Key Risk: GameStop and eBay announce a credible, binding acquisition on attractive terms that removes uncertainty fast. Sell short GameStop (GME). The company filed an at-the-market sale up to 600M shares—more than doubling the share count—so EPS and ownership will be diluted even if operations don’t worsen. The stock is already breaking below key moving averages and RSI is in the late 20s, which often turns into a continued grind lower when dilution overhang is the driver.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/11/gamestop-wants-to-double-its-share-count-investors-arent-happy/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:1e8ab00624cf3c4c",
-      "titleEn": "Why is Micron stock rallying on Friday?",
-      "summaryEn": "Buy MU. The company shipped qualified automotive-grade LPDDR6 samples with ~80% more bandwidth than LPDDR5X, pushing Micron’s AI memory story into vehicles (ADAS/robotaxis/in-vehicle AI). That expands the addressable market beyond data centers right before earnings, and the stock is already being re-rated on valuation (~10x trailing P/E) plus the buyback authorization tailwind. Thesis killer: Micron’s next-quarter results and guidance fail to confirm sustained DRAM pricing strength (especially “steady to up” contract pricing) and margins, triggering a demand/pricing reset that overwhelms the LPDDR6 upside. Key Risk: DRAM pricing and margins disappoint in the earnings report, wiping out the growth/AI-memory re-rating. Buy ASML. If LPDDR6 ramps into automotive and AI compute keeps expanding, memory bit demand rises, which pulls forward wafer starts and upgrades across the DRAM supply chain. That supports long-cycle capex beneficiaries like ASML even if near-term memory pricing is choppy. Second-order angle: the automotive qualification news increases the odds of multi-year memory platform adoption, which makes manufacturers more willing to fund capacity and process improvements rather than pause. Thesis killer: AI/memory capex gets delayed or canceled broadly (not just at Micron), causing DRAM equipment orders to fall and ASML to de-rate.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/why-is-micron-stock-rallying-on-friday/",
       "published": null
     }
   ]
