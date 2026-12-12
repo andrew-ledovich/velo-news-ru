@@ -1,132 +1,87 @@
 {
-  "generatedAt": "2026-12-11T15:45:49.524896Z",
+  "generatedAt": "2026-12-12T07:55:47.495559Z",
   "sourceCount": 1,
-  "count": 14,
+  "count": 9,
   "items": [
     {
-      "id": "stockanalysis:e552bb64558511c0",
-      "titleEn": "Why Airbnb shares are rising on Friday?",
-      "summaryEn": "Buy Airbnb (ABNB). JPMorgan upgraded to Overweight and lifted the target to $225, citing nights/stays growth of 11% to 664M in 2027 and gross booking value up ~11% to ~$120B. The thesis is that ABNB keeps taking share because it has durable, largely exclusive supply and a strong brand that AI travel agents will route to, not around. Add the catalyst stack: AI travel assistant in 1H 2027, dynamic pricing adoption, and deeper American Express booking partnerships. Key Risk: A slowdown in nights/stays growth (demand weakens or competition forces pricing down), making the 2027 momentum forecast wrong. Buy ABNB versus Booking Holdings (BKNG) and Expedia (EXPE). The upgrades explicitly frame ABNB as a “durable share gainer” with growth well above the broader online travel market, while rivals face slower expected growth. If the market is rotating toward the highest-growth travel platform, ABNB should outperform on relative basis even if the overall travel sector is choppy.",
+      "id": "stockanalysis:5950fb0310f220ed",
+      "titleEn": "Stephanie Link names 3 must own non-AI stocks for 2027",
+      "summaryEn": "Buy TGT. The thesis is a 2027 consumer tailwind from lower oil plus Target’s turnaround finally sticking: better merchandising, store refresh, and execution should translate into steadier traffic and margin recovery. TGT also has a nationwide footprint and same-day fulfillment, so it should capture share when discretionary spending stabilizes. Key Risk: A renewed inventory/traffic problem forces another margin hit and delays the turnaround beyond 2027. Buy EL. Link’s angle is that premium beauty is resilient and restructuring is working: guided 3%–5% organic growth for fiscal 2027 with margin expansion. If international demand and prestige brands keep improving, EL should compound faster than most consumer names because of pricing power and brand loyalty.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/why-airbnb-shares-are-rising-on-friday/",
+      "link": "https://invezz.com/news/2026/12/12/stephanie-link-names-3-must-own-non-ai-stocks-for-2027/",
       "published": null
     },
     {
-      "id": "stockanalysis:1edf785b299c6086",
-      "titleEn": "Texas buys $500 million in gold bullion; comptroller says U.S. fiat currency can't be trusted",
-      "summaryEn": "(Kitco News) - While global central bank demand has been a key pillar of support for the gold market, central banks are not the only source of official-sector demand seeking a hedge against the U.S. dollar. ( Kitco Global Index shows how much of today&#x27;s gold move is the dollar versus the gold market itself.) Texas has jumped into the market after the state’s Comptroller, Don Huffines, announced that the state has purchased $500 million worth of physical bullion. According to a statement from the Comptroller’s office, the state purchased the gold using money from the Economic Stabilization Fund, commonly referred to as the state’s rainy-day fund. The purchase represents less than 2% of the fund’s $27.5 billion balance.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-11/texas-buys-500-million-gold-bullion-comptroller-says-us-fiat-currency-cant",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:9b56de72c4621126",
-      "titleEn": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Friday, recovering a portion of Thursday’s steep losses as crude oil prices tumble, the U.S. dollar retreats from a 21-month high and Treasury yields ease. Spot gold was last trading at $3,726.70 an ounce, up $44.50, or 1.21%, while silver was trading at $43.870 an ounce, up $0.850, or 1.97%. The gold price in Canadian dollars was trading at C$5,350.21 an ounce and the silver price in Canadian dollars was trading at C$62.990 an ounce as of 8:32 a.m. ET. Precious metals are attempting to stabilize following Thursday’s broad-based market selloff, with investors continuing to digest the Federal Reserve’s more hawkish monetary policy outlook and the latest U.S. inflation figures. Wednesday’s quarter-point interest rate hike brought the federal funds rate to a range of 4.00% to 4.25%, while the central bank’s updated economic projections pointed to two additional quarter-point increases in 2027. Eight of the 18 Fed officials projected three additional hikes next year. Thursday’s consumer price index showed headline inflation declining 0.1% in November and annual inflation easing to 3.7%, but the improvement was driven largely by falling gasoline prices , with persistent food and shelter inflation continuing to complicate the central bank’s efforts to restore price stability. U.S. economic data due for release Friday includes the November business formation statistics. Several Federal Reserve officials are also scheduled to speak, including Chicago Fed President Austan Goolsbee and Fed Governors Christopher Waller and Lisa Cook, with market participants looking for further indications of policymakers’ thinking following Wednesday’s interest rate decision.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-11/gold-and-silver-rebound-crude-oil-us-dollar-and-treasury-yields-retreat",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e72bf811afe23015",
-      "titleEn": "Microsoft stock down in premarket after disclosing second security flaw this week",
-      "summaryEn": "Buy Microsoft (MSFT). The stock is down on a second actively exploited IIS flaw, but Microsoft is moving fast with emergency patches and broad customer guidance (restart + verify). This is a short-term sentiment hit, not a broken business model. The market is also mixing in unrelated worries (OpenAI/Azure growth, restructuring), so the risk premium is likely overstated versus execution on fixes and ongoing Azure/Copilot monetization. Key Risk: A major breach tied to these IIS flaws causes large, public customer losses and triggers sustained regulatory/legal damage that outweighs patching speed. Sell CrowdStrike (CRWD). IIS server vulns are Windows/web-server issues; the immediate beneficiary is patching and Microsoft’s ecosystem, not endpoint-only vendors. If MSFT’s rapid remediation reduces the “cyber crisis” narrative, CRWD’s near-term demand and sentiment can fade even if the broader threat landscape remains noisy.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/microsoft-stock-down-in-premarket-after-disclosing-second-security-flaw-this-week/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:1b7923a4df1f7a6f",
-      "titleEn": "Oracle stock forms death cross, H&amp;S as earnings loom: will it crash further?",
-      "summaryEn": "Buy protection / short high-yield credit exposure tied to AI infrastructure stress (e.g., CoreWeave credit via CDS or short CoreWeave-linked high-yield instruments). The article cites CoreWeave bond yields >15% and soaring default insurance costs, plus other neocloud players pausing projects. If the AI bubble is cracking, credit spreads should widen further as refinancing risk rises and customers slow spend. Key Risk: AI infrastructure demand holds up and refinancing stays available, compressing spreads and reversing the credit panic. Sell ORCL. The article flags a bearish technical setup (death cross + head-and-shoulders) and fundamental pressure: OpenAI—~50% of Oracle backlog—faces fundraising trouble, while Oracle’s free cash flow is negative and debt has jumped after a $20B raise. With earnings looming, any “spend-heavy, FCF still bad” tone can trigger another leg down toward $90 and then $60.85.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/oracle-stock-forms-death-cross-hs-as-earnings-loom-will-it-crash-further/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:51d6b84af6d0ab8f",
-      "titleEn": "Why Nvidia, AMD, Intel stocks are rising premarket after Thursday's steep sell-off",
-      "summaryEn": "AVGO is the cleanest read-through from the news: it just delivered a huge AI revenue jump (+245% YoY) and raised its fiscal 2027 AI outlook to $125B. With oil down easing inflation fears, the market is more willing to pay for AI growth, and AVGO’s guidance directly supports that. Buy AVGO for momentum plus fundamentals. Key Risk: AI capex slows or customers pull back, making AVGO’s raised AI forecast look too aggressive. AMD is levered to the same AI demand story, and the premarket bounce (+2%+) fits a “rates relief” trade from falling oil. The article also says the AI demand risk is more about timing than structural collapse, which supports buying AMD on dips while supply constraints are still being worked through.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/why-nvidia-amd-intel-stocks-rising-premarket-december-11/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b2366ec02e436cc8",
-      "titleEn": "Dell Technologies stock is nearing a death cross as AI bubble fears rise",
-      "summaryEn": "Sell/short Dell (DELL). The article flags a death-cross setup (50-day/200-day EMA narrowing) plus a fundamental demand risk: AI funding crunch is already causing data-center IPO pauses and project pauses, which hits server/network spend Dell sells. Even with strong recent revenue/FCF, the stock is priced for continued AI capex; if funding tightens, cancellations and slower refresh cycles will pressure orders and margins. Key risk: Dell’s AI server demand stays resilient (hyperscalers keep spending despite startup funding freezes), and the technical breakdown fails as the stock quickly reclaims key support. Key Risk: AI capex doesn’t slow—Dell keeps getting orders and the chart reversal prevents further downside. Sell/short Nvidia (NVDA) as a barometer play. The article cites NVDA down ~50% from peak and delivery pauses in Southeast Asia tied to Jensen/Huang and China concerns. If the AI bubble is bursting from funding + higher rates, NVDA’s high expectations and supply-chain momentum make it the first to re-rate lower, dragging the whole AI hardware complex (including Dell). Key risk: NVDA stabilizes on new AI demand signals (major customer commitments) and delivery pauses prove temporary, triggering a sharp rebound that lifts the whole complex.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/dell-technologies-stock-is-nearing-a-death-cross-as-ai-bubble-fears-rise/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:223f031cd10f321c",
-      "titleEn": "Here's why Vodafone share price is rising and what comes next",
-      "summaryEn": "Buy VOD.L. The chart is turning bullish: it’s reclaimed the 50-day and 200-day EMAs and a golden-cross setup is forming. RSI is ~60—strong momentum but not overbought—so there’s room to run toward the 120p psychological level. Fundamental kicker: the €433m EIB/EC financing to expand African networks via Vodacom (with Ericsson/Nokia gear) supports near-term sentiment and capex visibility. Key Risk: A sharp reversal in the technical trend—if VOD breaks back below the 50-day EMA/near the recent bounce low, the momentum thesis fails. Sell/underweight VOD.L relative to peers like BT Group (BT.L) and/or TalkTalk (TALK.L). The news is positive, but the article flags slowing business and contract customer declines, plus multiple analyst downgrades. Use the rebound as an exit/relative underperformance trade: the market may be pricing the EIB funding faster than the operating slowdown improves.",
+      "id": "stockanalysis:c56ae81da7eff896",
+      "titleEn": "Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700",
+      "summaryEn": "(Kitco News) – Gold prices endured another volatile string of trading sessions as an early recovery gave way to heavy selling after the Federal Reserve delivered another interest rate hike and signaled further tightening in 2027, while stubborn U.S. inflation and a stronger dollar kept pressure on the precious metal despite Friday&#x27;s rebound. Spot gold kicked off the week trading at $3,786.51 per ounce on Sunday evening, and it initially pushed higher as bargain-hunting and easing Treasury yields helped support prices ahead of Wednesday&#x27;s Federal Reserve decision. The yellow metal traded unevenly through Monday and Tuesday, with investors balancing renewed physical demand and geopolitical uncertainty against expectations for another rate hike. Gold&#x27;s recovery accelerated Wednesday, when spot prices set their weekly high at $3,853.87 per ounce before the Fed&#x27;s latest policy announcement. The rally quickly reversed after the Federal Reserve raised rates by 25 basis points to a 4.00% to 4.25% target range, while its updated projections signaled at least two additional hikes in 2027. Fed Chair Kevin Warsh&#x27;s emphasis on persistent inflation reinforced expectations for higher-for-longer interest rates, pushing the dollar higher and weighing on non-yielding assets like gold. Selling accelerated Thursday after November CPI showed annual inflation holding at 3.7%, while core inflation rose to 2.9%, reinforcing the central bank&#x27;s hawkish stance. Gold broke decisively below $3,800 and fell toward $3,700 as traders reassessed the interest rate outlook.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/11/heres-why-vodafone-share-price-is-rising-and-what-comes-next/",
+      "link": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
       "published": null
     },
     {
-      "id": "stockanalysis:98c7c9b856c3df18",
-      "titleEn": "Nvidia stock loses all gains from Huang's return: what's next for NVDA in 2027?",
-      "summaryEn": "Nvidia stock NASDAQ:NVDA have surrendered almost all the gains generated by Jensen Huang's return as chief executive, with mounting regulatory scrutiny and concerns about the sustainability of the artificial intelligence trade weighing on investor sentiment. The stock fell about 5.5% on Thursday , leaving it just 4 cents above its closing price before Huang's reinstatement on November 22. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
+      "id": "stockanalysis:d4ba8a2227818bc1",
+      "titleEn": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
+      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); “This allows it to understand how speech, audio and action fit together, picking up on details that a transcript or still frames would miss,” OpenAI said in the release. GPT-6.3 Astra also introduces persistent mode, a feature in Codex and the Responses API that gives the model more time to work on a single request than it would normally spend, even at max effort, according to the release.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/nvidia-stock-loses-all-gains-from-huangs-return-whats-next-for-nvda-in-2027/",
+      "link": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/",
       "published": null
     },
     {
-      "id": "stockanalysis:1f13784f4d76d12b",
-      "titleEn": "Why Michael Burry wants to buy more Birkenstock stock after its 23% crash",
-      "summaryEn": "Buy BIRK. The 23% drop is driven by a temporary American inventory reset (Boston clog over-distributed) while the core business still beat expectations and has low valuation (~9x revised FY28 earnings). Burry’s edge is manufacturing ownership: Birkenstock can slow/shift production as retailers clear stock, and the non-seasonal clog demand should normalize without a permanent brand break. Europe/Asia growth plus tighter US distribution and more company-owned stores should re-accelerate once the inventory overhang clears. Key Risk: US demand stays weak longer than expected, forcing repeated earnings downgrades and margin pressure from factory costs. Sell short the US-exposed footwear peers that benefit less from manufacturing flexibility and face similar discounting pressure. The news implies the market is repricing “premium footwear growth” risk, not just one SKU. If Birkenstock’s US inventory problem spreads to the category, discounted promotions will hit competitors’ margins first.",
+      "id": "stockanalysis:cdbad2852ca05266",
+      "titleEn": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were higher in late-afternoon U.S. trading Friday, recovering a portion of Thursday’s steep losses as a dramatic decline in crude oil prices eased inflation concerns, Treasury yields edged lower and U.S. equities stabilized following the previous session’s widespread liquidation. Spot gold was last trading at $3,727.10 an ounce, up $44.90, or 1.22%, while silver was trading at $43.670 an ounce, up $0.660, or 1.52%. The gold price in Canadian dollars was trading at C$5,366.39 an ounce, while the silver price in Canadian dollars was trading at C$63.030 an ounce at 5:02 p.m. ET. Gold and silver recovered some ground following Thursday’s selloff, but the Federal Reserve’s increasingly hawkish monetary policy outlook remains a significant headwind for precious metals heading into year-end. Wednesday’s quarter-point interest rate increase brought the federal funds rate to a range of 4.00% to 4.25%, while the central bank’s updated economic projections pointed to another 50 basis points of monetary policy tightening in 2027. Eight of the 18 Fed officials projected three additional quarter-point increases next year. Thursday’s November consumer price index showed annual inflation easing to 3.7%, but persistent underlying price pressures have done little to challenge expectations for additional rate hikes. The economic data calendar was relatively light Friday, leaving investors to reassess this week’s monetary policy developments and position themselves ahead of next week’s U.S. producer price index and retail sales reports. Stronger-than-expected readings could reinforce expectations for additional Fed tightening in 2027, while further evidence of moderating inflation or weakening consumer demand could provide some relief for gold and silver. Next week will also feature monetary policy decisions from the European Central Bank, the Bank of England and the Bank of Japan, with the ECB widely expected to raise interest rates by 25 basis points.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/11/michael-burry-birkenstock-stock-crash-buying-opportunity/",
+      "link": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
       "published": null
     },
     {
-      "id": "stockanalysis:7be56fcd461ab3ca",
-      "titleEn": "Micron stock: why its latest breakthrough could fuel another 107% rally",
-      "summaryEn": "Buy NASDAQ:MU. Micron is shipping qualified automotive-grade LPDDR6 samples with ~80% more bandwidth vs LPDDR5X, which expands the AI memory story beyond data centers into on-vehicle/robotics compute. The automotive & embedded division already grew sharply and gross margin is far higher than the cloud-heavy base, so a successful ramp can lift mix and margins while DRAM supply remains tight. Key Risk: Automotive LPDDR6 adoption slips (qualification delays, design wins don’t convert), so the new product doesn’t move revenue/margins and the stock rerates down. Buy NASDAQ:MU call exposure (e.g., 3–6 month calls) tied to continued DRAM undersupply. The article highlights DRAM expansion lasting 4–5 more quarters and AI demand not being the core issue—meaning pricing/margins should stay supported even if data-center spending cools. Calls monetize upside if earnings confirm strong pricing and volume.",
+      "id": "stockanalysis:be098659d45b53c7",
+      "titleEn": "Meta Boots $10 Billion Instinct From WhatsApp",
+      "summaryEn": "Meta is cutting off WhatsApp access for rival AI agents Instinct and Twin across most markets, forcing the startups to find other distribution channels. Instinct CEO Noah Shinn said in September that the AI agent was approaching $1 billion in transaction volume, while Meta’s own AI agent, Muse, has surpassed 35 million downloads. The U.K. Competition and Markets Authority has opened an antitrust investigation into Meta’s restrictions, while the European Commission has ordered Meta to restore access for rival AI assistants.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/micron-stock-why-its-latest-breakthrough-could-fuel-another-107-rally/",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
       "published": null
     },
     {
-      "id": "stockanalysis:42e281c5679aa607",
-      "titleEn": "SoftBank stock at risk as Arm Holdings and OpenAI headwinds persist",
-      "summaryEn": "Sell SoftBank (SFTBY). The stock is in a technical downtrend (death cross, below key support ~¥3,380) and the fundamentals are worsening: Arm is hit by PC/phone demand collapse, and OpenAI financing is strained versus SoftBank’s massive commitments. This combo keeps pressure on both the equity and the credit market (perpetual bond spread at record highs). Key Risk: OpenAI secures the needed cash on acceptable terms and Arm’s revenue outlook stabilizes, triggering a sharp risk-on reversal in SFTBY. Sell Arm Holdings (ARM). Even with strong recent growth, the thesis is that the cycle is turning down: PC shipments -21% YoY and smartphone shipments -21% YoY, plus memory-cost stress across major OEMs. Arm is the biggest SoftBank exposure, so ARM weakness is likely to persist and drag sentiment across the whole AI/semis complex.",
+      "id": "stockanalysis:ecb098d18a046141",
+      "titleEn": "Gold price holding $3,700 support, but strong U.S. dollar remains biggest obstacle to recovery",
+      "summaryEn": "(Kitco News) - Gold ’s bullish momentum over the last two weeks ran into significant headwinds this week as persistent inflation pressures validated the Federal Reserve’s hawkish bias. However, for some analysts, hope springs eternal as the precious metal continues to hold initial support around $3,700 an ounce. Although gold – last trading at $3,720.40 an ounce – is looking to end the week with a roughly 2% loss, some analysts note that the market continues to demonstrate resilience, particularly with the U.S. dollar index trading above 105 points, near its highest level in 21 months. Ole Hansen, Head of Commodity Strategy at Saxo Bank, said that gold’s ability to attract buyers below $3,700 an ounce in a challenging interest rate environment is encouraging. However, he added that there are still plenty of risks in the marketplace ahead of the last full trading week of 2026.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-11/gold-price-holding-3700-support-strong-us-dollar-remains-biggest-obstacle",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:3023785077f88a25",
+      "titleEn": "Why is Alphabet (GOOG) stock down on Friday?",
+      "summaryEn": "Buy Alphabet (GOOG). The ad-buyer survey is a real near-term headwind for Search, but JPMorgan’s view implies the bigger driver is AI monetization across Ads + Cloud + agentic products, with 2027 revenue growth still expected to accelerate. The market is also likely over-discounting the cash hit: JPMorgan expects 2027 to be the hyperscaler FCF trough, with improvement starting in 2028 as capex growth moderates. That sets up a classic “spend peak” rebound setup for GOOG if execution holds. Key Risk: Search ad share keeps falling faster than AI monetization offsets, forcing a long, deeper margin/cash squeeze beyond 2027. Buy Meta (META). If advertisers reduce Search budget due to AI-driven discovery changes, they reallocate toward formats where intent is captured directly (social feeds, video, messaging). META is positioned to benefit from ad spend rotation while GOOG faces structural Search disruption risk highlighted by the survey.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/softbank-stock-at-risk-as-arm-holdings-and-openai-headwinds-persist/",
+      "link": "https://invezz.com/news/2026/12/11/why-is-alphabet-goog-stock-down-on-friday/",
       "published": null
     },
     {
-      "id": "stockanalysis:c9b2b3d496b9762e",
-      "titleEn": "BofA names two overlooked European stocks to buy for 2027",
-      "summaryEn": "Buy Stora Enso. The 2027 demerger of Swedish forestry into Bergslagets Skogar (vote 15 Dec; completion 31 Mar 2027) creates a clean re-rating path: investors can value the forest assets separately, and the market should pay more for “unlockable” balance-sheet value than for a conglomerate discount. BofA’s angle is shareholder returns without needing a full paper/packaging rebound—so you’re buying the corporate action plus valuation support, not a demand miracle. Key Risk: The demerger fails to translate into higher returns—management execution disappoints and the market keeps valuing the split as “no better than before.” Buy Smurfit Westrock. The thesis is a 2027 earnings catch-up: management expects material benefits from compensating price increases to show up in 2027, while JPMorgan flags $800m–$1.2b operational improvements and capacity reductions in US corrugated can support pricing. You’re positioned for margin expansion even if industry demand stays weak, because the company is actively fixing costs and mix after the 2024 merger.",
+      "id": "stockanalysis:6935021b5fecb1de",
+      "titleEn": "GameStop wants to double its share count: investors aren't happy",
+      "summaryEn": "Buy puts on eBay (EBAY) or short EBAY. GameStop’s stake (~9.9%) plus the prospect of using massive new GME shares to pursue eBay creates a “deal uncertainty” overhang: if the acquisition fails, the market punishes the target’s valuation narrative; if it succeeds, it likely comes with aggressive financing terms that can be value-destructive for eBay shareholders. Key Risk: GameStop and eBay announce a credible, binding acquisition on attractive terms that removes uncertainty fast. Sell short GameStop (GME). The company filed an at-the-market sale up to 600M shares—more than doubling the share count—so EPS and ownership will be diluted even if operations don’t worsen. The stock is already breaking below key moving averages and RSI is in the late 20s, which often turns into a continued grind lower when dilution overhang is the driver.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/11/bofa-names-two-overlooked-european-stocks-to-buy-for-2027/",
+      "link": "https://invezz.com/news/2026/12/11/gamestop-wants-to-double-its-share-count-investors-arent-happy/",
       "published": null
     },
     {
-      "id": "stockanalysis:12fb4627236210e4",
-      "titleEn": "Kioxia stock falls as AI risks escalate: Buy the dip or brace for more downside?",
-      "summaryEn": "Sell Kioxia. The AI-driven memory rally is cracking (OpenAI financing/revenue target stress), and memory pricing is already rolling over (MLC NAND -8% in Nov; 512Gb TLC ~-20% since mid-Oct). With a death-cross setup, RSI below 50, and price below key resistance, downside can extend toward ¥6,878 then ¥6,000 as the cycle turns from “AI scarcity” to “glut.” Key Risk: Memory prices don’t fall—AI capex stays strong and Kioxia guides to stable NAND/SSD pricing, forcing a sharp rebound. Short DRAM (the memory basket). The article links the selloff across Micron/SK Hynix/WDC to the same AI-financing stress and demand uncertainty. A basket trade captures broad multiple compression and avoids single-name execution risk while the industry shifts toward lower DRAM/NAND pricing and weaker upgrade cycles.",
+      "id": "stockanalysis:1e8ab00624cf3c4c",
+      "titleEn": "Why is Micron stock rallying on Friday?",
+      "summaryEn": "Buy MU. The company shipped qualified automotive-grade LPDDR6 samples with ~80% more bandwidth than LPDDR5X, pushing Micron’s AI memory story into vehicles (ADAS/robotaxis/in-vehicle AI). That expands the addressable market beyond data centers right before earnings, and the stock is already being re-rated on valuation (~10x trailing P/E) plus the buyback authorization tailwind. Thesis killer: Micron’s next-quarter results and guidance fail to confirm sustained DRAM pricing strength (especially “steady to up” contract pricing) and margins, triggering a demand/pricing reset that overwhelms the LPDDR6 upside. Key Risk: DRAM pricing and margins disappoint in the earnings report, wiping out the growth/AI-memory re-rating. Buy ASML. If LPDDR6 ramps into automotive and AI compute keeps expanding, memory bit demand rises, which pulls forward wafer starts and upgrades across the DRAM supply chain. That supports long-cycle capex beneficiaries like ASML even if near-term memory pricing is choppy. Second-order angle: the automotive qualification news increases the odds of multi-year memory platform adoption, which makes manufacturers more willing to fund capacity and process improvements rather than pause. Thesis killer: AI/memory capex gets delayed or canceled broadly (not just at Micron), causing DRAM equipment orders to fall and ASML to de-rate.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/11/kioxia-stock-falls-as-ai-risks-escalate-buy-the-dip-or-brace-for-more-downside/",
+      "link": "https://invezz.com/news/2026/12/11/why-is-micron-stock-rallying-on-friday/",
       "published": null
     }
   ]
