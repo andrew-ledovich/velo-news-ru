@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-13T10:15:35.171625Z",
+  "generatedAt": "2026-12-14T02:03:19.298283Z",
   "sourceCount": 1,
   "count": 6,
   "items": [
+    {
+      "id": "stockanalysis:aca87f866f9ad019",
+      "titleEn": "Equifax Finalizes $825 Million Mexican Credit Bureau Purchase",
+      "summaryEn": "Equifax is expanding its Latin American footprint by acquiring Mexico’s Círculo de Crédito . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The $825 million deal, which became final Dec. 7, gives Equifax ownership of Mexico’s fastest growing credit bureau, while offering Círculo de Crédito customers access to things like Equifax’s decision and analytics capabilities, and identity protection/fraud prevention offerings.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:61096bb63c352689",
+      "titleEn": "KBW Bank ETF: Here's why US bank stocks have entered a bear market",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/13/kbw-bank-etf-heres-why-us-bank-stocks-have-entered-a-bear-market/",
+      "published": null
+    },
     {
       "id": "stockanalysis:5950fb0310f220ed",
       "titleEn": "Stephanie Link names 3 must own non-AI stocks for 2027",
@@ -37,24 +55,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:be098659d45b53c7",
-      "titleEn": "Meta Boots $10 Billion Instinct From WhatsApp",
-      "summaryEn": "Meta is cutting off WhatsApp access for rival AI agents Instinct and Twin across most markets, forcing the startups to find other distribution channels. Instinct CEO Noah Shinn said in September that the AI agent was approaching $1 billion in transaction volume, while Meta’s own AI agent, Muse, has surpassed 35 million downloads. The U.K. Competition and Markets Authority has opened an antitrust investigation into Meta’s restrictions, while the European Commission has ordered Meta to restore access for rival AI assistants.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ecb098d18a046141",
-      "titleEn": "Gold price holding $3,700 support, but strong U.S. dollar remains biggest obstacle to recovery",
-      "summaryEn": "(Kitco News) - Gold ’s bullish momentum over the last two weeks ran into significant headwinds this week as persistent inflation pressures validated the Federal Reserve’s hawkish bias. However, for some analysts, hope springs eternal as the precious metal continues to hold initial support around $3,700 an ounce. Although gold – last trading at $3,720.40 an ounce – is looking to end the week with a roughly 2% loss, some analysts note that the market continues to demonstrate resilience, particularly with the U.S. dollar index trading above 105 points, near its highest level in 21 months. Ole Hansen, Head of Commodity Strategy at Saxo Bank, said that gold’s ability to attract buyers below $3,700 an ounce in a challenging interest rate environment is encouraging. However, he added that there are still plenty of risks in the marketplace ahead of the last full trading week of 2026.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-11/gold-price-holding-3700-support-strong-us-dollar-remains-biggest-obstacle",
       "published": null
     }
   ]
