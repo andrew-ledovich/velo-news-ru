@@ -1,60 +1,141 @@
 {
-  "generatedAt": "2026-12-14T02:03:19.298283Z",
+  "generatedAt": "2026-12-14T17:15:34.474238Z",
   "sourceCount": 1,
-  "count": 6,
+  "count": 15,
   "items": [
     {
-      "id": "stockanalysis:aca87f866f9ad019",
-      "titleEn": "Equifax Finalizes $825 Million Mexican Credit Bureau Purchase",
-      "summaryEn": "Equifax is expanding its Latin American footprint by acquiring Mexico’s Círculo de Crédito . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The $825 million deal, which became final Dec. 7, gives Equifax ownership of Mexico’s fastest growing credit bureau, while offering Círculo de Crédito customers access to things like Equifax’s decision and analytics capabilities, and identity protection/fraud prevention offerings.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/acquiring/2026/equifax-finalizes-825-million-mexican-credit-bureau-purchase/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:61096bb63c352689",
-      "titleEn": "KBW Bank ETF: Here's why US bank stocks have entered a bear market",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/13/kbw-bank-etf-heres-why-us-bank-stocks-have-entered-a-bear-market/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:5950fb0310f220ed",
-      "titleEn": "Stephanie Link names 3 must own non-AI stocks for 2027",
-      "summaryEn": null,
+      "id": "stockanalysis:df7d13c9793466c1",
+      "titleEn": "Why SpaceX stock is up on Monday?",
+      "summaryEn": "Buy SpaceX (SPCX). Goldman and other major banks are reiterating Buy with high targets, and the stock is already in a multi-day recovery. The thesis is that reusability + satellite broadband/mobile services + AI computing infrastructure create a long runway, and the “visibility” from millions of Trump-account ownership keeps retail and political attention elevated, supporting sustained demand. Key Risk: A major launch failure or regulatory/power-infrastructure delay that pushes out satellite/AI revenue timelines and breaks the growth narrative. Buy Goldman Sachs (GS). The article’s bullish stance is a direct catalyst for sentiment and likely deal flow around SpaceX (financing, underwriting, advisory). If SPCX keeps drawing inflows, GS benefits from continued capital markets activity tied to high-profile tech/space and AI infrastructure themes.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/12/stephanie-link-names-3-must-own-non-ai-stocks-for-2027/",
+      "link": "https://invezz.com/news/2026/12/14/why-spacex-stock-is-up-on-monday/",
       "published": null
     },
     {
-      "id": "stockanalysis:c56ae81da7eff896",
-      "titleEn": "Wall Street still split on gold's near-term trajectory after hawkish Fed, Main Street retains bullish bias as gold holds $3,700",
-      "summaryEn": "(Kitco News) – Gold prices endured another volatile string of trading sessions as an early recovery gave way to heavy selling after the Federal Reserve delivered another interest rate hike and signaled further tightening in 2027, while stubborn U.S. inflation and a stronger dollar kept pressure on the precious metal despite Friday&#x27;s rebound. Spot gold kicked off the week trading at $3,786.51 per ounce on Sunday evening, and it initially pushed higher as bargain-hunting and easing Treasury yields helped support prices ahead of Wednesday&#x27;s Federal Reserve decision. The yellow metal traded unevenly through Monday and Tuesday, with investors balancing renewed physical demand and geopolitical uncertainty against expectations for another rate hike. Gold&#x27;s recovery accelerated Wednesday, when spot prices set their weekly high at $3,853.87 per ounce before the Fed&#x27;s latest policy announcement. The rally quickly reversed after the Federal Reserve raised rates by 25 basis points to a 4.00% to 4.25% target range, while its updated projections signaled at least two additional hikes in 2027. Fed Chair Kevin Warsh&#x27;s emphasis on persistent inflation reinforced expectations for higher-for-longer interest rates, pushing the dollar higher and weighing on non-yielding assets like gold. Selling accelerated Thursday after November CPI showed annual inflation holding at 3.7%, while core inflation rose to 2.9%, reinforcing the central bank&#x27;s hawkish stance. Gold broke decisively below $3,800 and fell toward $3,700 as traders reassessed the interest rate outlook.",
+      "id": "stockanalysis:85a118ea1a8f8698",
+      "titleEn": "Gold could gain as Fed rate bets shift again, gold and silver ETFs increase despite price weakness – Heraeus",
+      "summaryEn": "(Kitco News) – The market’s expectations of significant rate hikes next year could change, which would likely be enough to boost gold prices even before rates drop, while both gold and silver ETFs are seeing steady accumulation despite the challenging environment for precious metals, according to precious metals analysts at Heraeus. In their latest update, the analysts looked at the impact of the Federal Reserve’s renewed hawkish bias on gold prices. “Chairman Kevin Warsh emphasised the persistence of inflationary pressures and the continued strength of the US economy,” they said. “The latest dot plot points to two further rate hikes in 2027, compared with no change relative to the current level projected in September, with eight of the 18 meeting participants anticipating a third hike. The more hawkish outlook accompanies upward revisions to forecasts for both economic growth and core inflation in 2027.”",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-11/wall-street-still-split-golds-near-term-trajectory-after-hawkish-fed-main",
+      "link": "https://www.kitco.com/news/article/2026-12-14/gold-could-gain-fed-rate-bets-shift-again-gold-and-silver-etfs-increase",
       "published": null
     },
     {
-      "id": "stockanalysis:d4ba8a2227818bc1",
-      "titleEn": "OpenAI Introduces GPT-6.3 Astra That Can Perceive Motion and Sound",
-      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); “This allows it to understand how speech, audio and action fit together, picking up on details that a transcript or still frames would miss,” OpenAI said in the release. GPT-6.3 Astra also introduces persistent mode, a feature in Codex and the Responses API that gives the model more time to work on a single request than it would normally spend, even at max effort, according to the release.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/2026/openai-introduces-gpt-6-3-astra-that-can-perceive-motion-and-sound/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:cdbad2852ca05266",
-      "titleEn": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns – Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices were higher in late-afternoon U.S. trading Friday, recovering a portion of Thursday’s steep losses as a dramatic decline in crude oil prices eased inflation concerns, Treasury yields edged lower and U.S. equities stabilized following the previous session’s widespread liquidation. Spot gold was last trading at $3,727.10 an ounce, up $44.90, or 1.22%, while silver was trading at $43.670 an ounce, up $0.660, or 1.52%. The gold price in Canadian dollars was trading at C$5,366.39 an ounce, while the silver price in Canadian dollars was trading at C$63.030 an ounce at 5:02 p.m. ET. Gold and silver recovered some ground following Thursday’s selloff, but the Federal Reserve’s increasingly hawkish monetary policy outlook remains a significant headwind for precious metals heading into year-end. Wednesday’s quarter-point interest rate increase brought the federal funds rate to a range of 4.00% to 4.25%, while the central bank’s updated economic projections pointed to another 50 basis points of monetary policy tightening in 2027. Eight of the 18 Fed officials projected three additional quarter-point increases next year. Thursday’s November consumer price index showed annual inflation easing to 3.7%, but persistent underlying price pressures have done little to challenge expectations for additional rate hikes. The economic data calendar was relatively light Friday, leaving investors to reassess this week’s monetary policy developments and position themselves ahead of next week’s U.S. producer price index and retail sales reports. Stronger-than-expected readings could reinforce expectations for additional Fed tightening in 2027, while further evidence of moderating inflation or weakening consumer demand could provide some relief for gold and silver. Next week will also feature monetary policy decisions from the European Central Bank, the Bank of England and the Bank of Japan, with the ECB widely expected to raise interest rates by 25 basis points.",
+      "id": "stockanalysis:249b8884c023f7ec",
+      "titleEn": "Bank of Korea buys 350 kg of domestic gold, increases reserves for the first time since 2013",
+      "summaryEn": "(Kitco News) - After years of signaling a growing interest in the gold market, the Bank of Korea has pulled the trigger, increasing its gold reserves for the first time since 2013. The central bank announced Monday that it bought 350 kilograms of domestically produced gold. The increase in official reserves follows the introduction of a framework in August under which the central bank will purchase only domestically produced gold. South Korea’s official gold holdings have increased to 104.75 tonnes. Although the nation was actively buying gold in 2013, this marks the first time the central bank has purchased domestically produced gold since 1967.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation",
+      "link": "https://www.kitco.com/news/article/2026-12-14/bank-korea-buys-350-kg-domestic-gold-increases-reserves-first-time-2013",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:312cedcce7942fb9",
+      "titleEn": "Why are AMD and Broadcom (AVGO) stocks rising on Monday?",
+      "summaryEn": "Buy AMD. The article highlights Helios rack builds scaling with OEM/ODM partners, customers increasing orders after rack receipt, and management saying nothing changed in the order book for 8–10 weeks. It also points to demand exceeding supply into 1H 2028 and pricing power via higher MI455X pricing to pass through high HBM costs. This is a clean setup for continued sequential server/data-center AI growth through 2027. Key Risk: A real slowdown in AI server rack orders (customers stop expanding after receiving racks), breaking the “demand exceeds supply” narrative. Buy Broadcom. AI revenue is already surging (AI chip sales +245% YoY) and management raised fiscal 2027 AI outlook to $125B from $115B, with guidance implying strong momentum into 2028. The market reaction should persist because XPUs/custom AI chips are directly tied to hyperscaler build-outs and Broadcom’s results show execution, not just optimism.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/why-are-amd-and-broadcom-avgo-stocks-rising-on-monday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a18648b06dc13b7a",
+      "titleEn": "Broadcom stock analysis: Will the post-earnings gains continue?",
+      "summaryEn": "Buy Broadcom (AVGO). The quarter showed AI revenue growth accelerating (AI up 245% to $22.3B) and AI is now bigger than the rest of the company. Street targets were cut on “AI jitters,” but Broadcom’s history of beating expectations plus forward P/E ~17 vs 5-year ~27 makes the pullback risk/reward asymmetric. Technicals confirm momentum: reclaiming the 50-day EMA and breaking above the 23.6% Fibonacci level sets up a push toward the 50% retracement (~$386). Key Risk: AI demand slows faster than Broadcom’s guidance, causing AI revenue growth to decelerate and the multiple to compress. Buy the TPU/AI-infrastructure beneficiaries via Alphabet (GOOGL) and Meta (META). The article highlights Broadcom’s biggest AI client is Google (TPUs) and that Anthropic/OpenAI/Meta are also customers; Broadcom’s AI chip deployments are rising (Jalapeno ramp). If AVGO keeps rallying, it signals continued capex and scaling by these hyperscalers, which should lift their AI infrastructure spend and sentiment.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/broadcom-stock-analysis-will-the-post-earnings-gains-continue/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:224679ef61c0a25d",
+      "titleEn": "Why is USA Rare Earth stock slipping today?",
+      "summaryEn": "Buy MPM. If USAR’s discount financing spooks the whole theme, the sector can overreact. MPM is a cleaner way to play domestic rare-earth supply with less near-term dilution risk from a fresh, discounted share sale. You want the beneficiary of any “flight to quality” within critical minerals. Key Risk: A sector-wide demand or policy shock hits all rare-earth names, or MPM also announces dilutive financing that removes the relative advantage. Sell USAR. The $300M registered direct offering issues ~55.4M shares at $5.42—far below the prior trading level—so dilution is immediate and the market now has a new, lower price anchor. With the stock already down ~80% YTD, rallies are likely to be sold into until management proves production progress, not just expansion plans.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/14/why-is-usa-rare-earth-stock-slipping-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:19f2a5373543bc8b",
+      "titleEn": "Why Tesla shares are up 5% on Monday?",
+      "summaryEn": "Buy Tesla (TSLA). The stock is rebounding on credible FSD v15 rollout (Reality View + driver monitoring) and fresh Robotaxi expansion (Cybercab rides in Miami). This is a catalyst stack: near-term software adoption sentiment plus a tangible step toward scaling an autonomous ride network. Even with analyst dispersion, the market is re-pricing the probability of regulatory and product progress. Key Risk: EU approval for Tesla driver-assistance fails or is delayed materially, breaking the software expansion narrative. Buy NVIDIA (NVDA). Tesla’s AI4 hardware and FSD/Robotaxi roadmap imply sustained demand for compute and AI infrastructure. When Tesla’s autonomy story strengthens, the market often rerates the compute supply chain that enables it, not just the OEM. NVDA is the cleaner way to own the upside from more autonomy deployments and training/inference needs.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/why-tesla-shares-are-up-5-on-monday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ce8b2b0294055673",
+      "titleEn": "Boeing stock faces new hurdle: 777X engine fix failed testing",
+      "summaryEn": "Buy GE Aerospace. The setback is on GE’s proposed durability fix, but it also highlights GE’s central role in the GE9X and the fact that Boeing can’t move without GE solving the engine problem. If GE pivots to an alternative fix and passes validation, GE captures the upside from being the only viable supplier for the 777X engine solution and future service demand. Key Risk: GE fails to deliver a validated alternative fix on a timeline that keeps 777X on track, leading to program risk and renegotiation/downside for GE’s engine economics. Sell BA. The GE9X mid-seal durability fix failed validation, sending Boeing back to redesign on its most important long-delayed program. That raises the odds of more certification slippage and more program charges, even if demand stays strong. BA’s stock is already down heavily—so the next catalyst is likely more “execution” disappointment, not a clean rerating.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/14/boeing-stock-faces-new-hurdle-777x-engine-fix-failed-testing/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:539f370627d6446a",
+      "titleEn": "Why is Coherent stock rising on Monday?",
+      "summaryEn": "Buy COHR. Upgrades from both Bank of America and JPMorgan plus booked-out 2027 production and customer bookings into 2028/late decade point to real demand, not hype. The key catalyst is copper-to-optics expanding from “scale-out” into “scale-up” links between accelerators—less tied to overall data-center capex timing. Expect continued multiple support as gross margin and free cash flow improve alongside vertical integration and mix. Key Risk: AI data-center buildout slows or customers delay optical connectivity purchases, breaking the 2027–2028 demand visibility. Buy MRVL. Bank of America’s view that the post-Lumentum selloff overcompensated for integration risk sets up a rerating. MRVL is a differentiated way to play networking + electro-optics as AI clusters get larger and need faster bandwidth (800G/1.6T optics, optical switching, scale-up networking). If optics/networking grows faster than compute, MRVL’s revenue mix should improve and margins should hold.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/why-is-coherent-stock-rising-on-monday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:5a4df6876e0393c3",
+      "titleEn": "Nasdaq opens higher as AI concerns persist, Oracle earnings in focus",
+      "summaryEn": "Micron is a direct beneficiary of AI memory demand, and the article flags it as one of the few AI-linked names showing strength (up ~4.1%). If AI capex is “sustainable,” memory intensity should keep improving even when data-center builds get delayed. Oracle/Micron earnings are near-term catalysts to confirm demand and pricing power. Key Risk: AI spending gets cut fast enough that memory demand and pricing roll over before earnings confirm strength. The core news is financing stress forcing Nscale to pause a major data-center project—this is the clearest proof that AI infrastructure growth can stall. The trade is to avoid or short data-center construction/financing exposure via public proxies (e.g., short REITs/data-center developers like DigitalBridge Group (DBRG) or Equinix (EQIX) if you can borrow) because funding constraints hit new supply first.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/nasdaq-opens-higher-as-ai-concerns-persist-oracle-earnings-in-focus/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e269e16b87ac7646",
+      "titleEn": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns – Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in early U.S. trading Monday, as renewed attacks on commercial shipping in the Middle East push crude oil prices higher and exacerbate inflation concerns following last week&#x27;s hawkish Federal Reserve interest rate decision. Spot gold was trading at $3,703.70 an ounce, down $26.10, or 0.70%, while silver was trading at $43.090 an ounce, down $0.600, or 1.37%. The gold price in Canadian dollars was trading at C$5,353.51 an ounce and the silver price in Canadian dollars was trading at C$62.130 an ounce as of 8:49 a.m. ET. Precious metals remain under pressure from expectations for further U.S. monetary policy tightening in 2027, with comments from Federal Reserve officials reinforcing concerns about persistent inflation. Chicago Fed President Austan Goolsbee and Richmond Fed President Thomas Barkin, both of whom will become voting members of the Federal Open Market Committee in January, have expressed concerns about the trajectory of inflation. Markets are pricing in an over 82% probability of another quarter-point interest rate increase at the Fed&#x27;s January meeting following last week&#x27;s hike. Investors are preparing for another busy week of economic data and monetary policy decisions. Tuesday&#x27;s November U.S. producer price index report will be closely scrutinized for evidence of persistent price pressures further up the supply chain, while Wednesday&#x27;s retail sales report and preliminary December S&P Global purchasing managers&#x27; indexes will provide fresh insights into the strength of the U.S. economy. The European Central Bank and Bank of England will announce their monetary policy decisions Thursday, followed by the Bank of Japan on Friday, with all three central banks expected to raise interest rates by 25 basis points.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-slide-renewed-middle-east-attacks-boost-oil-fuel-inflation",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:9a4c44802cf0dce5",
+      "titleEn": "Why Citi thinks Apple stock could continue its dominance in 2027",
+      "summaryEn": "Buy Apple (AAPL). Citi raised its 2027 target to $400 on resilient iPhone demand despite a weak global smartphone market, and iPhone revenue is already growing (FY26 iPhone revenue +21% YoY; September-quarter iPhone record). Add the upside from continued App Store growth (~7% YoY) and capital-light AI spend plus buybacks supporting EPS. Biggest catalyst is the “biggest-ever” 2027 product cycle and Private Cloud Compute upgrades to power Apple Intelligence/Siri. Key Risk: iPhone demand stops being resilient—iPhone revenue growth turns down materially in 2027, breaking the insulation thesis. Sell the smartphone market beta: short Samsung Electronics (005930.KS) or a broad handset exposure ETF like iShares Semiconductor? (better: short a handset-heavy basket such as SOXX is too broad; use a direct handset proxy like Samsung). The article flags industry-wide smartphone weakness through 2027, while Apple is the exception. If Apple keeps share and cash flow, non-Apple handset makers likely keep absorbing the demand slump.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/why-citi-thinks-apple-stock-could-continue-its-dominance-in-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:9c61b21fe1d67c04",
+      "titleEn": "Marvell stock edges higher as this analyst reverses course",
+      "summaryEn": "Buy Marvell (MRVL). BofA flipped to Buy and raised the target to $200, citing AI infrastructure growth in networking and electro-optics (800G/1.6T optics, optical switching) as data centers demand more bandwidth. The stock is down >50% from its peak, so a credible AI-infrastructure narrative plus a fresh Wall Street catalyst can drive a fast mean-reversion move toward the next analyst-target band. Key Risk: The Lumentum acquisition drags—regulatory delays or execution problems make the AI optics upside look delayed or smaller than promised. Sell short Broadcom (AVGO) versus MRVL. The news frames Marvell as a “differentiated way” to invest in AI infrastructure beyond processors, specifically optical connectivity where Broadcom is a key competitor. If MRVL’s rerate gains momentum, investors may rotate from AVGO’s more processor-centric exposure into MRVL’s optics/networking story.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/marvell-stock-edges-higher-as-this-analyst-reverses-course/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0ef475a7dff6de9b",
+      "titleEn": "Oracle stock has crashed this year: will today's earnings turn the tide?",
+      "summaryEn": "Buy ORCL downside via options: long the $90 put and short the $100 put (a 90/100 put spread). The article flags extreme implied volatility (147%) and heavy put interest around $90, matching the bearish technical path. This targets a post-earnings selloff without paying for the full IV spike. Key Risk: ORCL earnings/guidance sparks a rally that holds above $100, crushing the spread’s value. Sell Oracle (ORCL) into earnings weakness. The weekly death-cross setup and breakdown below $114.80 signals more downside, with RSI still not oversold (34). Even if headline revenue/backlog look strong, the market will punish any hint that OpenAI-related RPO won’t convert into near-term demand. Expect a move toward ~$80 if guidance disappoints or volatility stays elevated.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/oracle-stock-has-crashed-this-year-will-todays-earnings-turn-the-tide/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c44af09fa2283e9b",
+      "titleEn": "VOO inflows surge as Barclays, UBS, Goldman, Citi issue 2027 S&amp;P 500 forecasts",
+      "summaryEn": "Buy VOO. The article shows massive, persistent inflows ($188B YTD) into the cheapest S&P 500 vehicle (0.03% fee) while the index is still supported by bullish bank targets (8,200–9,000) and a below-average forward P/E (16.6 vs 19). With financials/tech/energy recently weak, inflows can stabilize the dip and pull the index back toward consensus targets. Key Risk: A sharp earnings recession that breaks the “cheap valuation” support and forces S&P 500 multiples lower. Buy XLF. Financials are cited as a major drag and are already in a bear-market move; that sets up a rebound if the Fed pauses/cuts as oil falls and inflation stays pressured. If the S&P 500 rallies on AI capex while rates stop rising, banks typically re-rate quickly.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/14/voo-inflows-surge-as-barclays-ubs-goldman-citi-issue-2027-sp-500-forecasts/",
       "published": null
     }
   ]
