@@ -1,141 +1,159 @@
 {
-  "generatedAt": "2026-12-14T17:15:34.474238Z",
+  "generatedAt": "2026-12-15T13:22:19.036393Z",
   "sourceCount": 1,
-  "count": 15,
+  "count": 17,
   "items": [
     {
-      "id": "stockanalysis:df7d13c9793466c1",
-      "titleEn": "Why SpaceX stock is up on Monday?",
-      "summaryEn": "Buy SpaceX (SPCX). Goldman and other major banks are reiterating Buy with high targets, and the stock is already in a multi-day recovery. The thesis is that reusability + satellite broadband/mobile services + AI computing infrastructure create a long runway, and the “visibility” from millions of Trump-account ownership keeps retail and political attention elevated, supporting sustained demand. Key Risk: A major launch failure or regulatory/power-infrastructure delay that pushes out satellite/AI revenue timelines and breaks the growth narrative. Buy Goldman Sachs (GS). The article’s bullish stance is a direct catalyst for sentiment and likely deal flow around SpaceX (financing, underwriting, advisory). If SPCX keeps drawing inflows, GS benefits from continued capital markets activity tied to high-profile tech/space and AI infrastructure themes.",
+      "id": "stockanalysis:b34e1b539e9a488d",
+      "titleEn": "State Street stock analysis as it explores deals for UBS US businesses",
+      "summaryEn": "Buy STT. The fundamentals are improving (revenue +13%, custody/management AUM up, margin guidance rising toward 35%), and the stock is oversold on the chart (RSI ~40, below key Fibonacci levels). The UBS US-business deal angle adds upside optionality: State Street can expand US banking/asset-management scale and win mandates as UBS restructures under higher capital requirements. Key Risk: Deal talks fail or regulators block any meaningful UBS US asset transfer, removing the catalyst while the market keeps de-rating STT. Sell KBWB. The article shows broad bank/asset-manager weakness (KBWB down 20% YTD peak-to-trough) and highlights that the market is already pricing stress. Even with STT-specific positives, the second-order effect of tighter capital rules at large European banks can pressure US peers via risk-off sentiment and lower deal activity across the sector.",
       "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/why-spacex-stock-is-up-on-monday/",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/15/state-street-stock-analysis-as-it-explores-deals-for-ubs-us-businesses/",
       "published": null
     },
     {
-      "id": "stockanalysis:85a118ea1a8f8698",
-      "titleEn": "Gold could gain as Fed rate bets shift again, gold and silver ETFs increase despite price weakness – Heraeus",
-      "summaryEn": "(Kitco News) – The market’s expectations of significant rate hikes next year could change, which would likely be enough to boost gold prices even before rates drop, while both gold and silver ETFs are seeing steady accumulation despite the challenging environment for precious metals, according to precious metals analysts at Heraeus. In their latest update, the analysts looked at the impact of the Federal Reserve’s renewed hawkish bias on gold prices. “Chairman Kevin Warsh emphasised the persistence of inflationary pressures and the continued strength of the US economy,” they said. “The latest dot plot points to two further rate hikes in 2027, compared with no change relative to the current level projected in September, with eight of the 18 meeting participants anticipating a third hike. The more hawkish outlook accompanies upward revisions to forecasts for both economic growth and core inflation in 2027.”",
+      "id": "stockanalysis:6619be63dab5bee9",
+      "titleEn": "AMD stock has a new AI catalyst that has little to do with GPUs",
+      "summaryEn": "Buy AMD. Cloudflare’s $7.9B CPU-heavy infrastructure spend is a direct tailwind for AMD’s EPYC Turin/Venice server CPUs, and Cloudflare already uses AMD in its latest platform. The article also flags a shift in server mix toward far more CPUs per AI accelerator, which should lift AMD’s server CPU demand even if GPU spending stays dominant. Key thesis: CPU share of AI infrastructure is rising fast, and AMD is positioned with proven deployments. Key Risk: Cloudflare’s new contract ends up using mostly Intel/other CPUs or AMD supply can’t scale, so AMD doesn’t capture the incremental CPU demand. Buy Cloudflare (NET). The $8.6B, seven-year deal is infrastructure payments (not just software), and the CPU portion implies multi-year buildout of data-center capacity. Second-order angle: as more workloads run on CPU-centric server configurations, Cloudflare’s developer platform and AI services get more “stickiness” because customers need ongoing infrastructure capacity and integration—supporting higher recurring usage.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/15/amd-stock-cloudflare-ai-deal-server-cpu-demand/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:54cb8b512e6f5442",
+      "titleEn": "Trump Media stock: what next after the merger with TAE Technology?",
+      "summaryEn": "Sell DJT. The merger creates a larger, still-loss-making company with no real synergies, and the combined cash burn forces more capital raises. With Bitcoin already pledged and a recent margin call, dilution via ATM offerings is the most likely path, which keeps pressure on the equity. Chart confirms it: broke $7.02 support, below all moving averages, bearish trend strength (ADX ~28.6). Key Risk: A sudden, durable Bitcoin rebound that removes margin pressure and lets the company fund itself without heavy dilution. Sell the combined post-merger equity exposure (the vehicle that will trade as the merged company). The core issue is business economics: both sides are loss-making, and fusion timelines are long and uncertain. If the market decides the merged entity is just a higher-burn “option on future funding,” the equity can re-rate lower even if the merger closes.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-14/gold-could-gain-fed-rate-bets-shift-again-gold-and-silver-etfs-increase",
+      "link": "https://invezz.com/news/2026/12/15/trump-media-stock-what-next-after-the-merger-with-tae-technology/",
       "published": null
     },
     {
-      "id": "stockanalysis:249b8884c023f7ec",
-      "titleEn": "Bank of Korea buys 350 kg of domestic gold, increases reserves for the first time since 2013",
-      "summaryEn": "(Kitco News) - After years of signaling a growing interest in the gold market, the Bank of Korea has pulled the trigger, increasing its gold reserves for the first time since 2013. The central bank announced Monday that it bought 350 kilograms of domestically produced gold. The increase in official reserves follows the introduction of a framework in August under which the central bank will purchase only domestically produced gold. South Korea’s official gold holdings have increased to 104.75 tonnes. Although the nation was actively buying gold in 2013, this marks the first time the central bank has purchased domestically produced gold since 1967.",
+      "id": "stockanalysis:c5c3311ebbe226df",
+      "titleEn": "Why is Tesla stock rising in premarket trading on Tuesday?",
+      "summaryEn": "Buy TSLA. EU member states cleared assisted-driving authorization, removing a key regulatory hurdle and expanding addressable upgrades/subscriptions across the bloc (starting once the European Commission publishes rules). This should lift near-term sentiment and support longer-term recurring revenue from €99/month FSD subscriptions as more owners can access the modified EU version. Key Risk: EU approval gets delayed or narrowed in the final European Commission publication, limiting rollout and subscription uptake. Buy European driving-tech exposure: Bosch (ETR: B0L) or Continental (ETR: CON). A clear EU path for assisted driving reduces regulatory uncertainty for the whole category, improving demand expectations for driver-assist components and software stacks as automakers accelerate ADAS deployments.",
+      "source": "Stock Analysis",
+      "topic": "EV",
+      "link": "https://invezz.com/news/2026/12/15/why-is-tesla-stock-rising-in-premarket-trading-on-tuesday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:79ad8d9758e7f49c",
+      "titleEn": "Meta fined €275M by French watchdog: here's why",
+      "summaryEn": "Buy GOOGL. If Meta faces ongoing ad-measurement and verification constraints in Europe, advertisers diversify spend toward platforms with fewer regulatory landmines and more straightforward verification ecosystems. Google’s ad stack and measurement tooling are already deeply embedded, so it can capture share as budgets rebalance. Key Risk: Google also gets hit with comparable EU antitrust/data/ads-verification actions that limit its ability to take share. Sell META. A €275M France antitrust fine targets Meta’s ad-verification access rules—directly tied to how brands trust and buy ad inventory. This increases the odds of more EU/UK remedies (forced access, tighter compliance, higher legal costs) and pressures ad pricing/volume as advertisers demand verifiable measurement and fair access.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-14/bank-korea-buys-350-kg-domestic-gold-increases-reserves-first-time-2013",
+      "link": "https://invezz.com/news/2026/12/15/meta-fined-e275m-by-french-watchdog-heres-why/",
       "published": null
     },
     {
-      "id": "stockanalysis:312cedcce7942fb9",
-      "titleEn": "Why are AMD and Broadcom (AVGO) stocks rising on Monday?",
-      "summaryEn": "Buy AMD. The article highlights Helios rack builds scaling with OEM/ODM partners, customers increasing orders after rack receipt, and management saying nothing changed in the order book for 8–10 weeks. It also points to demand exceeding supply into 1H 2028 and pricing power via higher MI455X pricing to pass through high HBM costs. This is a clean setup for continued sequential server/data-center AI growth through 2027. Key Risk: A real slowdown in AI server rack orders (customers stop expanding after receiving racks), breaking the “demand exceeds supply” narrative. Buy Broadcom. AI revenue is already surging (AI chip sales +245% YoY) and management raised fiscal 2027 AI outlook to $125B from $115B, with guidance implying strong momentum into 2028. The market reaction should persist because XPUs/custom AI chips are directly tied to hyperscaler build-outs and Broadcom’s results show execution, not just optimism.",
+      "id": "stockanalysis:248539c3aa98acfd",
+      "titleEn": "Google revamps Gemini agent, OpenAI unveils Skydive as AI race heats up",
+      "summaryEn": "Buy Alphabet (GOOGL). The Gemini agent is moving from chat to task execution (Gmail/Calendar, price checks, Google Pay, business calls) with user approvals for key actions—this drives higher engagement and strengthens Google’s distribution moat in search-adjacent workflows. If agents become daily “operators,” Google’s ecosystem (Android, Gmail, Calendar, Pay) is the fastest path to monetization. Key Risk: Regulators or platform partners force Google to limit agent access (Gmail/Calendar/Pay/business calling), killing the usefulness and engagement lift. Buy Microsoft (MSFT). Skydive is a step toward “AI that operates your computer,” and OpenAI’s model is delivered through Microsoft’s cloud and enterprise distribution. Faster, more accurate computer control increases enterprise adoption of OpenAI capabilities, supporting Azure demand and Microsoft’s stack leverage (security, identity, admin controls).",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/why-are-amd-and-broadcom-avgo-stocks-rising-on-monday/",
+      "link": "https://invezz.com/news/2026/12/15/google-revamps-gemini-agent-openai-unveils-skydive-as-ai-race-heats-up/",
       "published": null
     },
     {
-      "id": "stockanalysis:a18648b06dc13b7a",
-      "titleEn": "Broadcom stock analysis: Will the post-earnings gains continue?",
-      "summaryEn": "Buy Broadcom (AVGO). The quarter showed AI revenue growth accelerating (AI up 245% to $22.3B) and AI is now bigger than the rest of the company. Street targets were cut on “AI jitters,” but Broadcom’s history of beating expectations plus forward P/E ~17 vs 5-year ~27 makes the pullback risk/reward asymmetric. Technicals confirm momentum: reclaiming the 50-day EMA and breaking above the 23.6% Fibonacci level sets up a push toward the 50% retracement (~$386). Key Risk: AI demand slows faster than Broadcom’s guidance, causing AI revenue growth to decelerate and the multiple to compress. Buy the TPU/AI-infrastructure beneficiaries via Alphabet (GOOGL) and Meta (META). The article highlights Broadcom’s biggest AI client is Google (TPUs) and that Anthropic/OpenAI/Meta are also customers; Broadcom’s AI chip deployments are rising (Jalapeno ramp). If AVGO keeps rallying, it signals continued capex and scaling by these hyperscalers, which should lift their AI infrastructure spend and sentiment.",
+      "id": "stockanalysis:c1a5b7b264e2cd0d",
+      "titleEn": "Micron stock faces a fresh 2028 warning just two days before earnings",
+      "summaryEn": "Sell MU. Omdia calls for commodity DRAM prices down 12% in 2028 and another 30% in 2029 as supply ramps and AI spending moderates. That’s exactly when Micron’s current “extraordinary” margins (gross margin guidance ~86%) risk mean-reverting. Even with earnings doubling into FY2027, the market is already pricing a cyclical unwind—Bernstein cut to Market Perform and warned conventional DRAM could underperform versus HBM when pricing turns. MU is the cleanest way to express the cycle turning before/around earnings. Key Risk: Micron proves 2028 pricing stays tight via committed supply agreements and margin durability, forcing DRAM prices to hold up longer than Omdia expects. Sell Samsung Electronics. Same DRAM commodity exposure and similar supply-cycle dynamics, but with potentially higher sensitivity to a global pricing slide as new capacity comes online. If MU sells off on earnings guidance/margins, the whole DRAM complex typically re-rates together; shorting the broader peer reduces single-company execution risk while still betting on the 2028/2029 price decline.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/broadcom-stock-analysis-will-the-post-earnings-gains-continue/",
+      "link": "https://invezz.com/news/2026/12/15/micron-stock-memory-price-warning-2028-earnings/",
       "published": null
     },
     {
-      "id": "stockanalysis:224679ef61c0a25d",
-      "titleEn": "Why is USA Rare Earth stock slipping today?",
-      "summaryEn": "Buy MPM. If USAR’s discount financing spooks the whole theme, the sector can overreact. MPM is a cleaner way to play domestic rare-earth supply with less near-term dilution risk from a fresh, discounted share sale. You want the beneficiary of any “flight to quality” within critical minerals. Key Risk: A sector-wide demand or policy shock hits all rare-earth names, or MPM also announces dilutive financing that removes the relative advantage. Sell USAR. The $300M registered direct offering issues ~55.4M shares at $5.42—far below the prior trading level—so dilution is immediate and the market now has a new, lower price anchor. With the stock already down ~80% YTD, rallies are likely to be sold into until management proves production progress, not just expansion plans.",
+      "id": "stockanalysis:e4c59633890615aa",
+      "titleEn": "Nvidia stock is down 19% in December: could its latest China move make things worse?",
+      "summaryEn": "Nvidia faces renewed uncertainty over its business in China after reports on Tuesday that the chipmaker has suspended shipments of several artificial intelligence processors permitted under existing US export restrictions. The shares closed 3.07% lower at $123.62 on Monday, extending their December losses to nearly 19%. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/15/nvidia-stock-china-chip-sales-concentration-risk/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7c6776e26051bcbf",
+      "titleEn": "Stellantis stock has crashed as it idles plants: will it drop further or rebound?",
+      "summaryEn": "Buy European auto-parts suppliers with higher aftermarket/less exposure to new-vehicle inventory cycles (e.g., ZF (ZFAG.DE) or Continental (CON.DE)). If Stellantis keeps idling plants, new-vehicle production slows, but replacement parts and service demand usually hold up better than OEM unit sales. This is a relative-value play: the market is punishing OEMs; suppliers with steadier cash flows can outperform during OEM drawdowns. Key Risk: A broad auto demand shock hits the aftermarket too (consumer spending and fleet maintenance cutbacks), compressing margins and invalidating the relative resilience. Sell STLAM. The news is a double hit: plant idling to clear rising inventories plus a 12% North America shipment drop and continued losses. The stock is already breaking major technical support and trading below all moving averages, so rallies are likely to be sold until inventory and demand stabilize. Expect further downside toward the next technical support area as dealers work through aged stock.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/15/stellantis-stock-has-crashed-as-it-idles-plants-will-it-drop-further-or-rebound/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:04ce1c44c7f994d6",
+      "titleEn": "Why Jefferies no longer sees the S&amp;P 500 hitting 9,000 in 2027",
+      "summaryEn": "Sell SPY. Jefferies cut 2027 target to 8,200 from 9,000, citing higher-for-longer rates and AI investment uncertainty. Even with 13% earnings growth, the market is paying ~19.8x 2027 earnings—valuation expansion is capped if the Fed stays restrictive and AI capex slows. Expect a choppy 1H’27 and multiple compression risk. Key Risk: AI capex accelerates again and earnings revisions for 2028+ jump, letting valuations expand despite higher rates. Sell NVDA. The thesis is that AI spending is becoming less financially sustainable: infrastructure financing weakness can hit broader earnings in late 2028/2029, and the market may re-rate earlier as 2028 expectations roll over. NVDA is the highest-beta way to own that theme, so it’s the first to de-risk when capex growth moderates.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/15/sp-500-forecast-2027-jefferies-cuts-target-ai-investment-risks/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f59c571da2f02660",
+      "titleEn": "Baidu stock analysis: why its crashing despite having more cash than its market cap",
+      "summaryEn": "Sell BIDU. The news says AI chatbots are pulling users away from search, revenue growth is stalling, and net income is down. Even with a “cash-rich” balance sheet, the market is pricing a shrinking core business and weak monetization of AI-native marketing. Technicals confirm it: below $74 support, below all moving averages, bearish flag pointing to ~$50. Key Risk: Baidu proves AI monetization is accelerating fast enough to reverse revenue and earnings trends, and the stock reclaims $74 with sustained strength. Short the broader “AI-search replacement” risk by selling a basket of China search/ads beneficiaries that are most exposed to user migration to chatbots—e.g., short BABA and/or JD (ads/search exposure) alongside BIDU. The second-order driver is that ad budgets shift from search intent to chatbot-driven answers and AI-native marketing, pressuring margins and growth across the sector, not just Baidu.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/15/baidu-stock-analysis-why-its-crashing-despite-having-more-cash-than-its-market-cap/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:2bd32ed9f96bf667",
+      "titleEn": "Is Oracle quietly changing who pays for the AI boom?",
+      "summaryEn": "Buy ORCL. The news shows Oracle is cutting/deferring massive AI capex by shifting funding to customers and equipment suppliers (up to ~$110B upfront cash relief through 2030). That directly targets the thesis-killer for AI software: cash burn. If ORCL can keep cloud demand strong while lowering upfront spending, free cash flow inflects faster than peers, supporting multiple expansion. Key Risk: Customer/supplier financing terms tighten or fail, forcing Oracle to fund the AI build itself and keeping free cash flow negative longer than expected. Sell NVDA. The second-order read is that longer payment terms (like Nvidia’s reported 364-day terms to Amazon) push credit risk onto suppliers. If cloud providers’ financing strains rise, they delay or renegotiate chip purchases, hitting NVDA revenue growth even if AI demand remains real. The article flags this risk via Evercore’s warning and forecast cut.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/15/oracle-110-billion-ai-boom-financing-strategy/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:379c02c0856a5569",
+      "titleEn": "Why TSMC stock is plunging as Taiwan's market loses over 1,000 points",
+      "summaryEn": "Sell TSMC (TSM) into the NT$2,000 breakdown. The news flow is negative: Nvidia is suspending certain China-bound AI chip shipments due to US export rules, and that uncertainty is already hitting TSMC’s customer demand expectations despite strong reported revenue. The market is pricing a disconnect between AI revenue growth and near-term order visibility; that gap can keep multiple compression going even if fundamentals later stabilize. Key trigger: continued weakness in semis after Nvidia’s China shipment suspension and any further guidance caution around December. Key Risk: US-China export restrictions ease faster than expected, restoring Nvidia/other customers’ China shipment plans and reversing the demand uncertainty. Short the Taiwan market via iShares MSCI Taiwan ETF (EWT) or a TAIEX-linked product. TSMC is >40% of Taiwan’s market cap, so the index is effectively trading TSMC sentiment plus foreign flow. With the TAIEX down >1,000 points and foreign buying only partially offsetting profit-taking, the path of least resistance is further downside until central bank/micron results remove uncertainty. This is a momentum + concentration trade: when TSMC breaks, the whole index follows.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/15/why-tsmc-stock-plunging-taiwan-market-selloff/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:d62f2b1be911d6e6",
+      "titleEn": "Samsung falls 3%, SK Hynix sinks 6%: is the AI stock rout getting worse?",
+      "summaryEn": "Buy Samsung Electronics. It fell less than SK Hynix (−3%) but is still being dragged by the same AI-financing/liquidity panic. Samsung’s broader market role means it often re-rates faster once the “funding sustainability” narrative cools, especially if Micron’s results don’t confirm a sharp memory downturn. This is a relative-value entry while the market is indiscriminately de-risking semis. Key Risk: Memory pricing breaks lower again (HBM included) and management guides to weaker profitability into 2027. Sell SK Hynix. The stock is down hardest (−6%) right as its 20T won buyback ends—removing the main near-term bid (about 95% of recent net purchases). Oracle’s strong results didn’t calm AI-financing fears (negative free cash flow + backlog down), so the market is treating AI capex as a liquidity/financing story, not demand. With foreign selling continuing, downside can extend into Micron’s read-through.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/15/samsung-sk-hynix-stocks-fall-ai-stock-selloff/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:6aa2f3524653225e",
+      "titleEn": "Mark Mahaney names his top stock picks for 2027",
+      "summaryEn": "Buy AMZN. The thesis is that AWS demand is strengthening while Amazon layers AI across cloud, logistics, and consumer products—creating earnings growth plus “optional” upside in robotics (automation/logistics) and Zoox. The market is still valuing AMZN like a slower retailer/cloud story, not a multi-engine AI + robotics platform. Key Risk: AWS growth stalls or AI features don’t translate into higher margins, forcing the stock back to a low-growth valuation. Buy DUOL. The setup is recurring revenue with global expansion, and management using AI to improve personalization and content creation. The key is that AI competitors haven’t displaced Duolingo’s brand and engagement; instead, DUOL is expanding its product ecosystem to stabilize subscriber growth.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/15/mark-mahaney-names-his-top-stock-picks-for-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0b47cc538dee5572",
+      "titleEn": "Gold's 2027 outlook hinges on a Fed that may be near 'peak hawkishness' – Axel Merk",
+      "summaryEn": "(Kitco News) – Gold doesn&#x27;t need the Federal Reserve to cut interest rates to find its footing in 2027. It may only need the Fed to stop sounding so tough, and Axel Merk thinks that moment could be close. \"I do believe we could be near peak hawkishness,\" the founder of Merk Investments told Kitco News in the first interview of its Outlook 2027 series. Merk&#x27;s firm manages precious metals funds. .embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; } .embed-container iframe, .embed-container object, .embed-container embed { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/14/why-is-usa-rare-earth-stock-slipping-today/",
+      "link": "https://www.kitco.com/news/article/2026-12-14/golds-2027-outlook-hinges-fed-may-be-near-peak-hawkishness-axel-merk",
       "published": null
     },
     {
-      "id": "stockanalysis:19f2a5373543bc8b",
-      "titleEn": "Why Tesla shares are up 5% on Monday?",
-      "summaryEn": "Buy Tesla (TSLA). The stock is rebounding on credible FSD v15 rollout (Reality View + driver monitoring) and fresh Robotaxi expansion (Cybercab rides in Miami). This is a catalyst stack: near-term software adoption sentiment plus a tangible step toward scaling an autonomous ride network. Even with analyst dispersion, the market is re-pricing the probability of regulatory and product progress. Key Risk: EU approval for Tesla driver-assistance fails or is delayed materially, breaking the software expansion narrative. Buy NVIDIA (NVDA). Tesla’s AI4 hardware and FSD/Robotaxi roadmap imply sustained demand for compute and AI infrastructure. When Tesla’s autonomy story strengthens, the market often rerates the compute supply chain that enables it, not just the OEM. NVDA is the cleaner way to own the upside from more autonomy deployments and training/inference needs.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/why-tesla-shares-are-up-5-on-monday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ce8b2b0294055673",
-      "titleEn": "Boeing stock faces new hurdle: 777X engine fix failed testing",
-      "summaryEn": "Buy GE Aerospace. The setback is on GE’s proposed durability fix, but it also highlights GE’s central role in the GE9X and the fact that Boeing can’t move without GE solving the engine problem. If GE pivots to an alternative fix and passes validation, GE captures the upside from being the only viable supplier for the 777X engine solution and future service demand. Key Risk: GE fails to deliver a validated alternative fix on a timeline that keeps 777X on track, leading to program risk and renegotiation/downside for GE’s engine economics. Sell BA. The GE9X mid-seal durability fix failed validation, sending Boeing back to redesign on its most important long-delayed program. That raises the odds of more certification slippage and more program charges, even if demand stays strong. BA’s stock is already down heavily—so the next catalyst is likely more “execution” disappointment, not a clean rerating.",
+      "id": "stockanalysis:4eb49a8ca77d803e",
+      "titleEn": "Barclays stock has slumped as investment banking activity wanes: what next?",
+      "summaryEn": "Buy BARC.L only after a decisive reclaim of 390p (the prior low). The thesis: M&A/IPO slowdown is already driving sentiment and the stock is technically broken (death cross, below 61.8% fib). When deal activity stabilizes or rate fears ease, banks often mean-revert fast because earnings expectations were cut too far. Catalyst is any sign that investment banking/wealth outflows are slowing, plus technical support at 390p/360p. Key Risk: A renewed collapse in deal activity plus further earnings cuts that keep the stock below 390p and drag it toward 360p. Sell Bank of America (BAC) short on rallies. The article shows the whole sector moving together (GS/MS/C/Citi/BofA down), tied to the same macro driver: weaker M&A and IPOs. If global M&A is down 40% YoY and IPOs are scarce, US banks’ capital markets desks stay pressured, so sector beta likely keeps BAC weak even if BARC bounces.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/14/boeing-stock-faces-new-hurdle-777x-engine-fix-failed-testing/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:539f370627d6446a",
-      "titleEn": "Why is Coherent stock rising on Monday?",
-      "summaryEn": "Buy COHR. Upgrades from both Bank of America and JPMorgan plus booked-out 2027 production and customer bookings into 2028/late decade point to real demand, not hype. The key catalyst is copper-to-optics expanding from “scale-out” into “scale-up” links between accelerators—less tied to overall data-center capex timing. Expect continued multiple support as gross margin and free cash flow improve alongside vertical integration and mix. Key Risk: AI data-center buildout slows or customers delay optical connectivity purchases, breaking the 2027–2028 demand visibility. Buy MRVL. Bank of America’s view that the post-Lumentum selloff overcompensated for integration risk sets up a rerating. MRVL is a differentiated way to play networking + electro-optics as AI clusters get larger and need faster bandwidth (800G/1.6T optics, optical switching, scale-up networking). If optics/networking grows faster than compute, MRVL’s revenue mix should improve and margins should hold.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/why-is-coherent-stock-rising-on-monday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:5a4df6876e0393c3",
-      "titleEn": "Nasdaq opens higher as AI concerns persist, Oracle earnings in focus",
-      "summaryEn": "Micron is a direct beneficiary of AI memory demand, and the article flags it as one of the few AI-linked names showing strength (up ~4.1%). If AI capex is “sustainable,” memory intensity should keep improving even when data-center builds get delayed. Oracle/Micron earnings are near-term catalysts to confirm demand and pricing power. Key Risk: AI spending gets cut fast enough that memory demand and pricing roll over before earnings confirm strength. The core news is financing stress forcing Nscale to pause a major data-center project—this is the clearest proof that AI infrastructure growth can stall. The trade is to avoid or short data-center construction/financing exposure via public proxies (e.g., short REITs/data-center developers like DigitalBridge Group (DBRG) or Equinix (EQIX) if you can borrow) because funding constraints hit new supply first.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/nasdaq-opens-higher-as-ai-concerns-persist-oracle-earnings-in-focus/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e269e16b87ac7646",
-      "titleEn": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in early U.S. trading Monday, as renewed attacks on commercial shipping in the Middle East push crude oil prices higher and exacerbate inflation concerns following last week&#x27;s hawkish Federal Reserve interest rate decision. Spot gold was trading at $3,703.70 an ounce, down $26.10, or 0.70%, while silver was trading at $43.090 an ounce, down $0.600, or 1.37%. The gold price in Canadian dollars was trading at C$5,353.51 an ounce and the silver price in Canadian dollars was trading at C$62.130 an ounce as of 8:49 a.m. ET. Precious metals remain under pressure from expectations for further U.S. monetary policy tightening in 2027, with comments from Federal Reserve officials reinforcing concerns about persistent inflation. Chicago Fed President Austan Goolsbee and Richmond Fed President Thomas Barkin, both of whom will become voting members of the Federal Open Market Committee in January, have expressed concerns about the trajectory of inflation. Markets are pricing in an over 82% probability of another quarter-point interest rate increase at the Fed&#x27;s January meeting following last week&#x27;s hike. Investors are preparing for another busy week of economic data and monetary policy decisions. Tuesday&#x27;s November U.S. producer price index report will be closely scrutinized for evidence of persistent price pressures further up the supply chain, while Wednesday&#x27;s retail sales report and preliminary December S&P Global purchasing managers&#x27; indexes will provide fresh insights into the strength of the U.S. economy. The European Central Bank and Bank of England will announce their monetary policy decisions Thursday, followed by the Bank of Japan on Friday, with all three central banks expected to raise interest rates by 25 basis points.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-14/gold-and-silver-slide-renewed-middle-east-attacks-boost-oil-fuel-inflation",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:9a4c44802cf0dce5",
-      "titleEn": "Why Citi thinks Apple stock could continue its dominance in 2027",
-      "summaryEn": "Buy Apple (AAPL). Citi raised its 2027 target to $400 on resilient iPhone demand despite a weak global smartphone market, and iPhone revenue is already growing (FY26 iPhone revenue +21% YoY; September-quarter iPhone record). Add the upside from continued App Store growth (~7% YoY) and capital-light AI spend plus buybacks supporting EPS. Biggest catalyst is the “biggest-ever” 2027 product cycle and Private Cloud Compute upgrades to power Apple Intelligence/Siri. Key Risk: iPhone demand stops being resilient—iPhone revenue growth turns down materially in 2027, breaking the insulation thesis. Sell the smartphone market beta: short Samsung Electronics (005930.KS) or a broad handset exposure ETF like iShares Semiconductor? (better: short a handset-heavy basket such as SOXX is too broad; use a direct handset proxy like Samsung). The article flags industry-wide smartphone weakness through 2027, while Apple is the exception. If Apple keeps share and cash flow, non-Apple handset makers likely keep absorbing the demand slump.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/why-citi-thinks-apple-stock-could-continue-its-dominance-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:9c61b21fe1d67c04",
-      "titleEn": "Marvell stock edges higher as this analyst reverses course",
-      "summaryEn": "Buy Marvell (MRVL). BofA flipped to Buy and raised the target to $200, citing AI infrastructure growth in networking and electro-optics (800G/1.6T optics, optical switching) as data centers demand more bandwidth. The stock is down >50% from its peak, so a credible AI-infrastructure narrative plus a fresh Wall Street catalyst can drive a fast mean-reversion move toward the next analyst-target band. Key Risk: The Lumentum acquisition drags—regulatory delays or execution problems make the AI optics upside look delayed or smaller than promised. Sell short Broadcom (AVGO) versus MRVL. The news frames Marvell as a “differentiated way” to invest in AI infrastructure beyond processors, specifically optical connectivity where Broadcom is a key competitor. If MRVL’s rerate gains momentum, investors may rotate from AVGO’s more processor-centric exposure into MRVL’s optics/networking story.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/marvell-stock-edges-higher-as-this-analyst-reverses-course/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0ef475a7dff6de9b",
-      "titleEn": "Oracle stock has crashed this year: will today's earnings turn the tide?",
-      "summaryEn": "Buy ORCL downside via options: long the $90 put and short the $100 put (a 90/100 put spread). The article flags extreme implied volatility (147%) and heavy put interest around $90, matching the bearish technical path. This targets a post-earnings selloff without paying for the full IV spike. Key Risk: ORCL earnings/guidance sparks a rally that holds above $100, crushing the spread’s value. Sell Oracle (ORCL) into earnings weakness. The weekly death-cross setup and breakdown below $114.80 signals more downside, with RSI still not oversold (34). Even if headline revenue/backlog look strong, the market will punish any hint that OpenAI-related RPO won’t convert into near-term demand. Expect a move toward ~$80 if guidance disappoints or volatility stays elevated.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/oracle-stock-has-crashed-this-year-will-todays-earnings-turn-the-tide/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c44af09fa2283e9b",
-      "titleEn": "VOO inflows surge as Barclays, UBS, Goldman, Citi issue 2027 S&amp;P 500 forecasts",
-      "summaryEn": "Buy VOO. The article shows massive, persistent inflows ($188B YTD) into the cheapest S&P 500 vehicle (0.03% fee) while the index is still supported by bullish bank targets (8,200–9,000) and a below-average forward P/E (16.6 vs 19). With financials/tech/energy recently weak, inflows can stabilize the dip and pull the index back toward consensus targets. Key Risk: A sharp earnings recession that breaks the “cheap valuation” support and forces S&P 500 multiples lower. Buy XLF. Financials are cited as a major drag and are already in a bear-market move; that sets up a rebound if the Fed pauses/cuts as oil falls and inflation stays pressured. If the S&P 500 rallies on AI capex while rates stop rising, banks typically re-rate quickly.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/14/voo-inflows-surge-as-barclays-ubs-goldman-citi-issue-2027-sp-500-forecasts/",
+      "link": "https://invezz.com/news/2026/12/14/barclays-stock-has-slumped-as-investment-banking-activity-wanes-what-next/",
       "published": null
     }
   ]
