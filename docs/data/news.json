@@ -1,69 +1,159 @@
 {
-  "generatedAt": "2026-12-16T06:41:30.141368Z",
+  "generatedAt": "2026-12-16T17:34:33.066237Z",
   "sourceCount": 1,
-  "count": 7,
+  "count": 17,
   "items": [
     {
-      "id": "stockanalysis:fb69ae0f527357a4",
-      "titleEn": "Top 3 Nikkei 225 stocks to watch in 2027: Kioxia, SoftBank, Mitsubishi UFJ",
-      "summaryEn": null,
+      "id": "stockanalysis:838ad17d693507bb",
+      "titleEn": "Why is Tesla stock falling today, and could things get worse?",
+      "summaryEn": "Tesla stock NASDAQ:TSLA reversed their opening gains on Wednesday as concerns about the electric vehicle manufacturer's valuation overshadowed fresh progress in its autonomous driving business. The stock opened at $371.61 before retreating to $362.10, down over 1% from Tuesday's close. California regulators confirmed on Wednesday that Tesla had applied for a driverless vehicle testing permit, following a European regulatory breakthrough for its assisted-driving software.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/16/top-3-nikkei-225-stocks-to-watch-in-2027-kioxia-softbank-mitsubishi-ufj/",
+      "topic": "EV",
+      "link": "https://invezz.com/news/2026/12/16/why-tesla-stock-falling-today-downside-risk/",
       "published": null
     },
     {
-      "id": "stockanalysis:3f422143dffc7d48",
-      "titleEn": "Samsung, SK Hynix recover to help Kospi rebound after sharp early selloff",
-      "summaryEn": null,
+      "id": "stockanalysis:f5867cd1d4e10e35",
+      "titleEn": "Rocket Lab stock sinks despite FCC approval: find out more",
+      "summaryEn": "Rocket Lab RKLB stock moved lower on Wednesday even after the company cleared what many investors viewed as the final major hurdle in its planned acquisition of Iridium Communications. The Federal Communications Commission (FCC) approved the transaction this week – clearing the path for the $8 billion deal to close around Dec. 17. Yet instead of celebrating the milestone, investors appeared focused on the financial tradeoffs that come with transforming RKLB from a launch provider into a fully integrated satellite operator.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/16/samsung-sk-hynix-recover-to-help-kospi-rebound-after-sharp-early-selloff/",
+      "link": "https://invezz.com/news/2026/12/16/rocket-lab-stock-sinks-despite-fcc-approval-find-out-more/",
       "published": null
     },
     {
-      "id": "stockanalysis:8eb21d221aa90da3",
-      "titleEn": "Gold reclaims $3,700, silver gains nearly 2% as falling oil prices offset persistent inflation concerns – Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in late-afternoon U.S. trading Tuesday, recovering a portion of Monday&#x27;s steep losses despite hotter-than-expected U.S. core producer inflation data. Falling crude oil prices and renewed selling pressure in North American equity markets are helping to support precious metals, although expectations for additional Federal Reserve interest rate increases in early 2027 continue to limit the recovery. Spot gold was last trading at $3,702.80 an ounce, up $37.90, or 1.03%, while silver was trading at $42.650 an ounce, up $0.820, or 1.97%. The gold price in Canadian dollars was trading at C$5,341.84 an ounce while the silver price in Canadian dollars was trading at C$61.530 an ounce as of 5:53 p.m. ET. The November U.S. producer price index declined 0.1% on a monthly basis, while annual producer inflation eased to 5.7% from 6.5% in October. However, core PPI, which excludes food and energy prices, increased 0.4% during the month, double economists&#x27; expectations for a 0.2% increase. While the moderation in headline inflation is encouraging, persistent underlying price pressures suggest the Federal Reserve will need to maintain its restrictive monetary policy stance. Financial markets continue to price in a greater than 80% probability of another quarter-point interest rate increase at the Fed&#x27;s January meeting. The central bank raised its benchmark interest rate to a range of 4.00% to 4.25% last week, while its updated economic projections pointed to another 50 basis points of monetary policy tightening in 2027. Nevertheless, profit-taking in the U.S. dollar following its recent rally to multimonth highs provided some relief for precious metals Tuesday.",
+      "id": "stockanalysis:f35f81241875a26f",
+      "titleEn": "Why are Intel and AMD stocks rising on Wednesday?",
+      "summaryEn": "Intel and AMD shares rose on Wednesday as semiconductor stocks led a rebound in artificial intelligence-related equities, supported by a major memory-chip deal involving Apple and Micron, and reports of a possible easing in US-China chip tensions. Intel was up approximately 1.6%, while Advanced Micro Devices (AMD) rallied nearly 6%. Micron Technology shares gained around 5% after Apple announced an $8.5 billion deal with the company to support the development of memory chips in the US.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-15/gold-reclaims-3700-silver-gains-nearly-2-falling-oil-prices-offset",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/16/why-are-intel-and-amd-stocks-rising-on-wednesday/",
       "published": null
     },
     {
-      "id": "stockanalysis:9e198aadfbc31a38",
-      "titleEn": "RBA sells nearly half of its gold reserves, maintains 10% position",
-      "summaryEn": "(Kitco News) - Central bank demand has been a critical pillar of support in the nearly four-year bull market; however, some central banks have used higher prices in 2026 to take profits, with the Reserve Bank of Australia leading the way. In a speech Tuesday, Chris Kent, assistant governor at the RBA, said that the central bank has sold around 36 metric tons of gold since September, nearly half of its official reserves. The sale raised about $7.2 billion in Australian dollars ($4.65 billion) Although the central bank has significantly reduced its official gold reserves, Kent said that the precious metal continues to be a significant asset on the RBA’s balance sheet and an important part of its policy capacity.",
+      "id": "stockanalysis:8d88f40670ca0aa0",
+      "titleEn": "Salesforce stock falls as KeyBanc downgrade highlights AI spending risks",
+      "summaryEn": "Salesforce CRM shares fell on Wednesday after KeyBanc Capital Markets downgraded the software company, warning that competition for corporate technology budgets could weigh on enterprise software spending in 2027. KeyBanc cut its rating on Salesforce to Underweight from Sector Perform, equivalent to a Sell recommendation, and set a price target of $145. The decline put the stock on track for its lowest closing level since June, when it reached $150.19.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-15/rba-sells-nearly-half-its-gold-reserves-maintains-10-position",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/16/salesforce-stock-falls-as-keybanc-downgrade-highlights-ai-spending-risks/",
       "published": null
     },
     {
-      "id": "stockanalysis:0eea7a1a96061c69",
-      "titleEn": "Broadcom stock rises as Bernstein names chipmaker its top semiconductor pick",
-      "summaryEn": null,
+      "id": "stockanalysis:354e693e60d76108",
+      "titleEn": "Why Nvidia stock is rising despite mounting troubles for Jensen Huang",
+      "summaryEn": "Nvidia stock NASDAQ:NVDA edged higher on Wednesday as hopes of improved semiconductor trade between the US and China helped offset renewed scrutiny of chief executive Jensen Huang. The stock gained around 0.6% in intraday trading after falling 3.6% to $119.22 on Tuesday, leaving it approximately 50% below its October record closing price. The recovery comes as reports of a previously undisclosed investigation by New York authorities add to the pressure on Nvidia's leadership. Investors are also bracing for congressional testimony from US Commerce Secretary Howard Lutnick on Thursday.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/15/broadcom-stock-rises-as-bernstein-names-chipmaker-its-top-semiconductor-pick/",
+      "link": "https://invezz.com/news/2026/12/16/why-nvidia-stock-rising-jensen-huang-troubles/",
       "published": null
     },
     {
-      "id": "stockanalysis:656a19c97703ed4a",
-      "titleEn": "China's gold ETFs snap four-month inflow streak, but jewelry sales and imports surge on price dip – World Gold Council",
-      "summaryEn": "(Kitco News) – China’s gold ETFs snapped a four-month streak of inflows last month as domestic prices followed international benchmarks lower, but gold futures trading saw a strong rebound and physical withdrawals from the Shanghai Gold Exchange set their strongest November in five years, according to Ray Jia, Research Head, China at the World Gold Council (WGC). Jia noted that gold prices fell for their third month straight in November, with both the LBMA and Shanghai benchmarks seeing their worst month since June. “The major factors that dented gold were increased investor expectation of future Fed hikes, and liquidity-driven sales amid heightened global equity volatility,” he said. “Continuing a three-month decline, the y-t-d weakness in the RMB gold price extended to 19%, while its peer in USD fell by 16%,” Jia wrote. “Overall, the RMB’s notable appreciation against the dollar so far in 2026 has added pressure to the Chinese gold price. Nonetheless, the gold price rebounded in early December, with Au9999 rising to near the 800 yuan/gram threshold from as low as 766 yuan/gram on 26 November.”",
+      "id": "stockanalysis:b936bd633da9bcc0",
+      "titleEn": "Why is Endeavour deal sinking First Majestic Silver stock today?",
+      "summaryEn": "First Majestic Silver AG shares came under heavy pressure on Wednesday after the company unveiled a major acquisition that may reshape the North American silver mining landscape. While management pitched the transaction as a strategic move to create one of the world's largest primary silver producers, investors appeared more focused on the near-term costs. Concerns about shareholder dilution, execution risk, and ongoing operational challenges sent AG stock sharply lower even as silver prices remained relatively stable.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-15/chinas-gold-etfs-snap-four-month-inflow-streak-jewelry-sales-and-imports",
+      "link": "https://invezz.com/news/2026/12/16/why-is-endeavour-deal-sinking-first-majestic-silver-stock-today/",
       "published": null
     },
     {
-      "id": "stockanalysis:9034a3e850536755",
-      "titleEn": "Gold outlook 2027: Gold remains the ultimate diversifier, but investors need patience – Robert Gottlieb",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - Despite gold ’s dramatic correction in 2026, the precious metal’s role as the ultimate portfolio diversification tool remains intact heading into 2027. However, investors may need to exercise some patience as the market navigates an uncertain interest rate environment in the new year. In a recent interview with Kitco News, Robert Gottlieb, a veteran precious metals executive and founder of WatchGold.org, said that while rising interest rates remain a significant headwind for gold, the fundamental factors that have driven the precious metal’s historic rally over the last two years have not changed.",
+      "id": "stockanalysis:a975e050c46031fb",
+      "titleEn": "RH stock has dropped amid housing market jitters: Will it rebound in 2027?",
+      "summaryEn": "RH stock has been in a strong freefall as the company has moved from one macro crisis to the other in the past few years. Most recently, it has dropped in the last seven consecutive days and is hovering at its lowest level since 2017. This sell-off continued this week as the US housing crisis escalates. RH, formerly known as Restoration hardware, is a top American company that sells luxury furniture. The company has gone through major challenges in the past few years. It went through a shutdown during the Covid-19 pandemic. After that, it went through the supply chain shock that happened after the pandemic. RH also went through the inflation period following the pandemic. And in Trump’s era, the company experienced major challenges after he announced large tariffs on imported goods. This was a big issue for a company that buys goods abroad. And this year, he started a war with Iran that has pushed inflation higher.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/16/rh-stock-has-dropped-amid-housing-market-jitters-will-it-rebound-in-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:463607a191083fd1",
+      "titleEn": "Caterpillar stock rises as Barclays upgrades shares, cuts price target to $625",
+      "summaryEn": "Caterpillar CAT shares rose on Wednesday after Barclays upgraded the industrial machinery manufacturer, citing improving fundamentals, replacement demand and opportunities linked to infrastructure spending and artificial intelligence (AI) projects. Barclays raised its rating on Caterpillar to Overweight from Equal Weight as part of its 2027 machinery and construction outlook. The revised target still represents potential upside of approximately 18% from Tuesday's closing price.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/16/caterpillar-stock-rises-as-barclays-upgrades-shares-cuts-price-target-to-625/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:de17d4e92e1373fb",
+      "titleEn": "Gold could hit a record in 2027, but investors 'may not like' what gets it there – Peter Schiff",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – Gold could reclaim its record high in 2027, but the path there is not one most investors would choose: inflation heading toward 10%, home prices falling 20% to 30% and a Federal Reserve forced to give up its fight. That is the outlook from Peter Schiff, who told Kitco News a year ago that $100 silver was \"a very realistic target\" for 2026 and that he expected gold to reach at least $5,000. Both arrived in January. What he did not see was the size of the sell-off that followed.",
       "source": "Stock Analysis",
       "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-15/gold-outlook-2027-gold-remains-ultimate-diversifier-investors-need-patience",
+      "link": "https://www.kitco.com/news/article/2026-12-16/gold-could-hit-record-2027-investors-may-not-what-gets-it-there-peter",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:df5e067b79b689d3",
+      "titleEn": "IEP stock is in a steep sell-off: Can Carl Icahn save his empire?",
+      "summaryEn": "Icahn Enterprises IEP stock resumed its sell-off this week after major negative news pushed it to a record low. The shares plunged to $2.32, well below this week's high of $3.42. The decline has erased nearly 97% of the stock's value from its peak, and Carl Icahn has lost his billionaire status as a result. The biggest Icahn Enterprises-related news came from Moody's, the credit rating company that downgraded it further to junk status. It moved it to B3 from B1 and shifted its outlook to negative, a sign that it expects it to continue to remain under pressure in the near term. S&P Global downgraded the company in August. The other main news came from Icahn Enterprises itself, which announced that it was launching a tender offer to purchase $300 million worth of senior notes. This offer covers four debt series maturing in 2029 and 2030, with their coupon rates ranging between 4.375% to 10%.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/16/iep-stock-is-in-a-steep-sell-off-can-carl-icahn-save-his-empire/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:895d805905939602",
+      "titleEn": "Spot gold trades at $3.646/oz as U.S. flash S&amp;P Global composite PMI falls to 51.3 in December",
+      "summaryEn": "(Kitco News) - The gold market is trading lower after the latest U.S. data showed the services sector declining beyond expectations this month, while the manufacturing sector also weakened. S&P Global reported on Wednesday that its flash Composite Purchasing Managers Index (PMI) fell to 51.3 in December, down from November’s reading of 53.7. The number was well below expectations, as economists forecasted a reading of 54.9. “Growth of US business activity slowed abruptly in December,” the report said. “Factory output fell for the first time in over one-and-a-half years, and service sector growth continued to slow sharply from September’s recent peak, in both cases reflecting weakened customer demand. Higher prices, political, financial market and economic uncertainty – the latter often linked to policies such as tariffs – were all reported to have dampened order book growth and caused job creation to run slower than earlier in the year.”",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-16/spot-gold-trades-3646oz-us-flash-sp-global-composite-pmi-falls-513-december",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:394f87fd42ca1c5b",
+      "titleEn": "Apple just handed Micron an $8.5 billion deal: why the timing matters",
+      "summaryEn": "Apple and Micron Technology have announced an expanded partnership involving $8.5 billion in financial commitments to manufacture memory chips for Apple's custom cellular modems in the US. The agreement comes one day before Micron reports quarterly earnings and a day after market research firm Omdia warned that memory prices could start falling in 2028 . The timing raises an important question for Micron about whether long-term customer commitments can provide greater protection against the semiconductor industry's notoriously volatile pricing cycles.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/16/apple-micron-8-5-billion-memory-chip-deal/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a17aaf92ab5d6246",
+      "titleEn": "Gold and silver prices slide as as markets digest mixed U.S. retail sales – Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in early U.S. trading Wednesday, giving back Tuesday&#x27;s gains as the U.S. dollar strengthens, crude oil prices rebound and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. The latest U.S. retail sales report showed stagnating headline consumer spending but stronger underlying demand. Spot gold was last trading at $3,643.50 an ounce, down $59.30, or 1.60%, while silver was trading at $42.000 an ounce, down $0.660, or 1.54%. The gold price in Canadian dollars was trading at C$5,258.39 per ounce while the silver price in Canadian dollars was trading at C$60.772 as of 9:14 a.m. ET. U.S. retail sales were virtually unchanged in November at $748.7 billion, in line with economists&#x27; expectations, according to data released Wednesday by the U.S. Census Bureau. October&#x27;s increase was revised higher to 0.3% from 0.2%, while annual retail sales growth slowed to 6.2% in November. However, retail sales excluding automobiles and gasoline increased 0.7% during the month, pointing to considerably stronger underlying consumer demand than the headline figure suggests. Total retail sales for the September through November period were 6.6% higher than during the corresponding period last year. The retail sales figures follow Tuesday&#x27;s hotter-than-expected core U.S. producer inflation report. While headline producer prices declined 0.1% in November and annual producer inflation eased to 5.7%, core PPI increased 0.4% , double economists&#x27; expectations. The combination of resilient underlying consumer spending and persistent inflation pressures is unlikely to significantly challenge expectations for further monetary policy tightening in early 2027.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-slide-markets-digest-mixed-us-retail-sales-kitco-am",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:28602ea9b4651f1e",
+      "titleEn": "Nebius stock: Baird cuts price target to $110 on funding risks",
+      "summaryEn": "Nebius Group NASDAQ:NBIS shares gained more than 3% in premarket trading on Wednesday as AI-related stocks recovered, but the company faced a downgrade from Baird over concerns about data centre execution and its funding requirements for 2027. Baird lowered its rating on Nebius to Neutral from Outperform and cut its price target to $110 from $200. Despite the reduction, the new target implies approximately 29% upside from Tuesday's closing price.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/16/nebius-stock-baird-cuts-price-target-to-110-on-funding-risks/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:9ec258aae4a210a3",
+      "titleEn": "Beyond Meat stock short squeeze ignites: Can the rally keep running?",
+      "summaryEn": "Beyond Meat stock has jumped in the past few weeks, reaching its highest point since September. It has gone through a short squeeze that has pushed its market capitalization from $68.4 million in November to the current $200 million. Still, this rally may not last as the company continues facing major challenges. BYND stock has soared to a high of $10.69, outperforming many other companies. This rebound happened a few months after the company announced a 1-for-30 reverse stock split that helped it regain its Nasdaq listing. The stock is also soaring because of a short squeeze since it is one of the most heavily shorted companies in the US. It has a short interest of 36%, meaning that many investors still expect it to continue falling. As we have seen recently with companies like GameStop and OpenDoor , it is common for highly-shorted companies to go parabolic. In most cases, however, these gains don’t last for long.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/16/beyond-meat-stock-short-squeeze-ignites-can-the-rally-keep-running/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c647defa5d84897c",
+      "titleEn": "Gold price sees solid selling pressure follow flat retail sales numbers",
+      "summaryEn": "(Kitco News) - The gold market continues to struggle, trading near session lows in the face of solid momentum in the U.S. dollar. The precious metal has been unable to attract any safe-haven demand, even as U.S. consumer spending slows in line with expectations. U.S. retail sales were unchanged in November, following October’s revised increase of 0.3%. The data matched consensus forecasts. Meanwhile, core retail sales, which exclude vehicle sales, were also unchanged last month. However, the data beat expectations, as consensus estimates called for a 0.1% decline.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-16/gold-price-sees-solid-selling-pressure-follow-flat-retail-sales-numbers",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:65ce65a5c631ba54",
+      "titleEn": "Forget AI stocks: Goldman Sachs is betting on a different boom in 2027",
+      "summaryEn": "Goldman Sachs sees an opportunity for cruise stocks to outperform in 2027 as several of the headwinds that squeezed the industry's profitability this year begin to ease. Analyst Lizzie Dove has identified Carnival Corporation and Royal Caribbean as her preferred cruise stocks, with price targets of $35 and $358. Those targets imply gains of approximately 24% and 16% from Tuesday's closing prices. “If 2026 was the year of Lodging, we think 2027 will be the year of Cruise,” Dove said in a note reported by TipRanks.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/16/goldman-sachs-top-cruise-stock-picks-2027/",
       "published": null
     }
   ]
