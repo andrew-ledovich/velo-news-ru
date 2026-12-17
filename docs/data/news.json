@@ -1,8 +1,71 @@
 {
-  "generatedAt": "2026-12-17T03:30:51.466233Z",
+  "generatedAt": "2026-12-17T10:30:32.882342Z",
   "sourceCount": 1,
-  "count": 6,
+  "count": 8,
   "items": [
+    {
+      "id": "stockanalysis:cd4702676b6c3907",
+      "titleEn": "Nvidia stock: why Lutnick's Senate hearing today matters to NVDA investors",
+      "summaryEn": "US Commerce Secretary Howard Lutnick is heading to Capitol Hill on Thursday for what could be a bruising Senate hearing over his department's handling of Nvidia's dealings with Singapore-based company Megaspeed, suspected of helping restricted AI chips reach China. The hearing before the Senate Banking Committee comes amid mounting scrutiny of Nvidia chief executive Jensen Huang, whose personal relationships and alleged connections to Megaspeed International have drawn congressional attention alongside questions about the chipmaker's export controls compliance. Lutnick, a close ally of President Donald Trump, is expected to face questions about why the Commerce Department did not blacklist Megaspeed despite concerns raised by multiple US agencies about its potential role in circumventing restrictions on advanced AI chips.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/nvidia-stock-why-lutnicks-senate-hearing-today-matters-to-nvda-investors/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:83ec994f0ecbd1de",
+      "titleEn": "Rolls-Royce stock has risen 30-fold: can 2027 deliver another big rally?",
+      "summaryEn": "Rolls-Royce stock has climbed more than 30-fold from adjusted September 2020 levels, but the British engineering group's prospects for 2027 increasingly depend on its ability to sustain earnings growth rather than simply recover from past difficulties. The shares were trading at 1,398p on Thursday, approximately 12% below their 52-week high. Despite the recent retreat, analysts remain optimistic about opportunities in artificial intelligence infrastructure, nuclear energy and the development of new aircraft engines.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/rolls-royce-stock-has-risen-30-fold-can-2027-deliver-another-big-rally/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:eefed434000df2c8",
+      "titleEn": "Jim Cramer issues a stark warning on Micron stock hours before earnings",
+      "summaryEn": "Jim Cramer has questioned the sustainability of Micron Technology's earnings in an interview released ahead of the memory chipmaker's quarterly results on Thursday. The CNBC host argued that the low valuations of Micron and Nvidia reflect doubts about whether the two companies can deliver the profits Wall Street expects. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/jim-cramer-warning-micron-stock-ahead-of-earnings/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ff349ea276e6ce93",
+      "titleEn": "Why Anthropic's $17 billion chip deal could be a game changer for Nvidia",
+      "summaryEn": "Anthropic is in talks to raise about $17 billion in debt financing to purchase Nvidia chips, in what could become the first transaction under the chipmaker's $500 billion financing initiative. Apollo Global Management, Blackstone and Goldman Sachs are involved in preliminary discussions, Bloomberg reported on Wednesday. The financing could be finalised next year although its size and structure remain subject to change. Nvidia stock (NASDAQ: NVDA) closed 3.41% higher at $123.28 on Wednesday amid a broader recovery in semiconductor stocks.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/why-anthropics-17-billion-chip-deal-could-be-a-game-changer-for-nvidia/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:6d04275d5f93d6ec",
+      "titleEn": "Why is SoftBank stock soaring 10% despite OpenAI's funding troubles?",
+      "summaryEn": "SoftBank stock surged nearly 10% on Thursday as reports of a potential spring stock market debut for OpenAI and an overnight recovery in semiconductor stocks overshadowed concerns about the ChatGPT maker's financing difficulties. The Japanese technology investor gained 9.9% in afternoon trading after advancing 7.23% on Wednesday. The rebound comes despite reports that OpenAI is encountering resistance from banks and struggling to complete its latest private fundraising round.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/why-is-softbank-stock-soaring-10-despite-openais-funding-troubles/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a23b030cc7610700",
+      "titleEn": "KOSPI rebounds above 5,100, so why are foreign investors still selling?",
+      "summaryEn": "South Korea's KOSPI climbed above 5,100 on Thursday as a rebound in global semiconductor stocks lifted Samsung Electronics and SK Hynix, even as foreign investors continued reducing their exposure to Korean equities. The benchmark advanced 1.82% to 5,131.57 at 1:31 pm Seoul time, following Wednesday's recovery from an intraday low of 4,862.12 to a close of 5,039.69. By then, foreign investors had sold a net 467.8 billion won, having already offloaded 11.49 trillion won ($8.5 billion) over the previous nine consecutive sessions. Domestic institutions were net buyers of 637.3 billion won, helping the market withstand the continued withdrawals.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/kospi-index-today-why-foreign-investors-are-selling/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e07b3649dd22387d",
+      "titleEn": "Meta Begins Rolling Out Personal AI Agent Muse on Glasses",
+      "summaryEn": "Meta has begun rolling out its personal artificial intelligence (AI) agent Muse on the company’s AI glasses, according to a post in Meta’s help center . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); This offering is available in beta in the United States, except Illinois and Texas, for people 18 years and older using English, according to the Wednesday (Dec. 16) post.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/",
+      "published": null
+    },
     {
       "id": "stockanalysis:e94231a0861df9ae",
       "titleEn": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
@@ -10,51 +73,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:11ed2923563f86a0",
-      "titleEn": "Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - After a tumultuous year for the precious metals market, one international bank expects gold and silver to regain some bullish momentum in 2027 as interest-rate headwinds ease, allowing structural factors supporting investment demand to reassert themselves. In its 2027 precious metals outlook, commodity analysts at Commerzbank said they forecast gold prices rising to $4,100 an ounce by the end of next year. Meanwhile, the German bank sees slightly more upside potential for silver, forecasting prices will reach $50 an ounce by year-end.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8cfed77b501c850c",
-      "titleEn": "UBS forecast sees gold back above $5,500/oz in 2027 if AI bet fails and economy falters",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – Gold will play an essential role as a diversifier in investor portfolios in 2027, and if AI fails to deliver on its promises and economic activity weakens, the yellow metal could shoot right back to all-time highs above $5,500 per ounce, according to market strategists at UBS. In their Year Ahead 2027, UBS strategists said economies, companies, and markets have demonstrated their resilience over the past few years. “Economic growth has held up, earnings have advanced, and equity markets have delivered solid returns despite elevated financing costs, rising government debt, and geopolitical tensions,” they noted. “As we enter 2027, the central question is whether that resilience can be sustained.”",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.kitco.com/news/article/2026-12-16/ubs-forecast-sees-gold-back-above-5500oz-2027-if-ai-bet-fails-and-economy",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:2cc4a73166aaff1a",
-      "titleEn": "Google to pay $1B in FTC settlement over AI features in schools",
-      "summaryEn": "Google has agreed to pay $1 billion to settle claims by the US Federal Trade Commission (FTC) over its artificial intelligence products for children, while allowing parents and schools to disable AI features in its search engine. The settlement, expected to be filed in court on Wednesday, resolves allegations that Google deceptively introduced its Gemini chatbot to users under 13 without obtaining parental consent and violated federal children's online privacy protections, according to an FTC official. Under the agreement, Google will provide schools with a version of its search engine without AI Overviews and AI Mode.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/16/google-to-pay-1b-in-ftc-settlement-over-ai-features-in-schools/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:838ad17d693507bb",
-      "titleEn": "Why is Tesla stock falling today, and could things get worse?",
-      "summaryEn": "Tesla stock NASDAQ:TSLA reversed their opening gains on Wednesday as concerns about the electric vehicle manufacturer's valuation overshadowed fresh progress in its autonomous driving business. The stock opened at $371.61 before retreating to $362.10, down over 1% from Tuesday's close. California regulators confirmed on Wednesday that Tesla had applied for a driverless vehicle testing permit, following a European regulatory breakthrough for its assisted-driving software.",
-      "source": "Stock Analysis",
-      "topic": "EV",
-      "link": "https://invezz.com/news/2026/12/16/why-tesla-stock-falling-today-downside-risk/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f5867cd1d4e10e35",
-      "titleEn": "Rocket Lab stock sinks despite FCC approval: find out more",
-      "summaryEn": "Rocket Lab RKLB stock moved lower on Wednesday even after the company cleared what many investors viewed as the final major hurdle in its planned acquisition of Iridium Communications. The Federal Communications Commission (FCC) approved the transaction this week – clearing the path for the $8 billion deal to close around Dec. 17. Yet instead of celebrating the milestone, investors appeared focused on the financial tradeoffs that come with transforming RKLB from a launch provider into a fully integrated satellite operator.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/16/rocket-lab-stock-sinks-despite-fcc-approval-find-out-more/",
       "published": null
     }
   ]
