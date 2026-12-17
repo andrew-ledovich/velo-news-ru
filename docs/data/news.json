@@ -1,14 +1,50 @@
 {
-  "generatedAt": "2026-12-17T20:51:36.687560Z",
+  "generatedAt": "2026-12-17T23:59:10.041086Z",
   "sourceCount": 1,
   "count": 9,
   "items": [
     {
-      "id": "stockanalysis:b6100ef89c417152",
-      "titleEn": "Why is AMD stock rallying more than 10% on Thursday?",
-      "summaryEn": null,
+      "id": "stockanalysis:2d389f82bdd5e0be",
+      "titleEn": "Micron stock falls despite strong earnings, $68B revenue outlook and buyback",
+      "summaryEn": "Micron Technology (NASDAQ: MU) reported stronger-than-expected quarterly earnings and issued an upbeat revenue forecast on Thursday, supported by robust demand for memory chips used in artificial intelligence data centres. The company also announced a $36 billion increase in its share repurchase authorization, although its shares fell 6% in extended trading as investors weighed record profitability against concerns about the sustainability of memory prices. The largest US memory-chip maker expects revenue of $68 billion in the February quarter, at the midpoint of its guidance, compared with the FactSet consensus estimate of $67.4 billion.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/micron-stock-falls-despite-strong-earnings-68b-revenue-outlook-and-buyback/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:99f3e837f0281a11",
+      "titleEn": "Nike's revenue miss was just $80M: its real problem is much bigger",
+      "summaryEn": "Nike NKE shares are slipping in extended trading on Thursday after the footwear giant recorded $11.02 billion in Q2 revenue, down about 11% year-on-year and below the $11.1 billion consensus. However, the relatively modest revenue miss masks a much bigger problem – Nike is dismantling parts of the business that once made it a growth powerhouse without having adequately developed their replacements. Perhaps the most revealing figure behind Nike’s earnings disappointment was already indicated at its investor day last month.",
       "source": "Stock Analysis",
       "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/nikes-revenue-miss-was-just-80m-its-real-problem-is-much-bigger/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:15980c366e6294c1",
+      "titleEn": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge",
+      "summaryEn": "US stocks rallied sharply on Thursday, extending gains for a second consecutive session as technology and semiconductor shares rebounded from a prolonged selloff. The Nasdaq Composite jumped 4.16%, while the S&P 500 and Dow Jones Industrial Average gained 3.20% and 2.22%, respectively, as investors bought beaten-down stocks amid improving market sentiment. The rally followed weeks of pressure on equities from concerns over artificial intelligence spending, rising interest rates and heightened scrutiny of major technology companies.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/nasdaq-jumps-4-1-as-nvidia-leads-wall-street-rally-chip-stocks-surge/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f78d704861084da9",
+      "titleEn": "Nebius stock rises amid AI comeback, but technicals show the crash is not over",
+      "summaryEn": "Nebius Group stock has rebounded over the past few days, rising from this month's low of $76 to $102.45. The recovery has coincided with gains among other neocloud companies, including IREN and CoreWeave. Is this the start of a new bull run, or just a dead-cat bounce? Nebius Group is a top company in the neocloud industry, where it provides services to companies like Microsoft and Meta Platforms. Like other neocloud companies, its stock has been in a relentless bear market that has erased billions of dollars in value. Its valuation has plunged from over $70 billion to $30 billion today.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/nebius-stock-rises-amid-ai-comeback-but-technicals-show-the-crash-is-not-over/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b6100ef89c417152",
+      "titleEn": "Why is AMD stock rallying more than 10% on Thursday?",
+      "summaryEn": "AMD stock surged on Thursday as semiconductor shares rallied for a second day following reports that President Donald Trump told Chinese President Xi Jinping the US was willing to export more chips to China. AMD shares were up more than 10% by 2:38 p.m., while the Nasdaq climbed nearly 4% and the Philadelphia Semiconductor Index advanced about 7.5%, reflecting renewed investor appetite for chipmakers after recent market volatility. According to an account of the leaders' meeting published by Chinese state news agency Xinhua, Trump and Xi agreed to cooperate on chips during a private dinner at Trump's Doral resort near Miami.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
       "link": "https://invezz.com/news/2026/12/17/why-is-amd-stock-rallying-more-than-10-on-thursday/",
       "published": null
     },
@@ -24,7 +60,7 @@
     {
       "id": "stockanalysis:fdc605816318d596",
       "titleEn": "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown",
-      "summaryEn": null,
+      "summaryEn": "Alphabet GOOGL shares rose on Thursday, extending a rebound after the stock touched a 52-week low earlier this week, as a broader recovery in technology stocks and the launch of a new artificial intelligence cybersecurity model lifted sentiment. The shares gained 5% on Thursday, following a rally that ended a six-session losing streak in the previous session. At one point on Wednesday, Alphabet shares were heading towards their lowest closing level since October 24, 2025.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/17/alphabet-stock-rebounds-as-gemini-launch-offsets-concerns-over-ai-spending-slowdown/",
@@ -33,55 +69,19 @@
     {
       "id": "stockanalysis:7ea69b136cf3bc72",
       "titleEn": "SMCI stock: Cheap Supermicro forms a risky pattern despite strong revenue growth",
-      "summaryEn": null,
+      "summaryEn": "Super Micro Computer SMCI stock has jumped for two consecutive days, reaching its highest level since December 4. The shares rose to $24.87, up modestly from this month's low of $20.67, but they remain far below the all-time high of $123.17. With the stock trading at what look like bargain levels, is it a good buy? Supermicro, a company that makes AI servers, has become one of the most undervalued companies in the US. Seeking Alpha data shows that the company has a forward price-to-earnings ratio of 3.53, much lower than the sector median of 18.54. It remains much lower than the S&P 500 Index’s average of 16. This multiple is also much lower than its five-year average of 16. The company is also highly undervalued based on the forward price-to-earnings-to-growth (PEG) ratio. PEG is a multiple that compares a company’s stock price and its earnings, while including the aspect of growth. It has a forward PEG ratio of 0.02, much lower than the sector median of 0.53.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/17/smci-stock-cheap-supermicro-forms-a-risky-pattern-despite-strong-revenue-growth/",
       "published": null
     },
     {
       "id": "stockanalysis:bb3f8a4331d043f3",
       "titleEn": "Why are Micron, SanDisk stocks gaining on Thursday?",
-      "summaryEn": null,
+      "summaryEn": "Memory stocks gained on Thursday, with Micron Technology MU rising 4.59% and SanDisk (SNDK) advancing 5.71%, as investors weighed fresh US manufacturing commitments against expectations of continued strength in artificial intelligence-driven chip demand. Micron announced a $25 billion investment in a semiconductor packaging facility in New York, while a JPMorgan analysis outlined scenarios for memory chip demand and pricing through 2028. The developments come as memory manufacturers benefit from growing demand for chips used in AI infrastructure, although forecasts of a potential supply glut in the coming years highlight risks to the industry's current growth trajectory.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/17/why-are-micron-sandisk-stocks-gaining-on-thursday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:bf096179f8ddcfab",
-      "titleEn": "Gold can still push to $5,000 in 2027 after Fed hawkishness peaks – State Street",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - The gold market could face a few more months of consolidation as the Federal Reserve maintains its tightening bias; however, resilient physical demand and growing risks to U.S. economic growth could set the stage for a renewed rally toward $5,000 an ounce in the second half of 2027, according to one market strategist. In an interview with Kitco News, Aakash Doshi, Head of Gold Strategy at State Street Investment Management, said that despite gold’s disappointing performance in 2026, the precious metal remains in a secular bull market, with the fundamental drivers behind its historic rally largely intact.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-17/gold-can-still-push-5000-2027-after-fed-hawkishness-peaks-state-street",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e1aab1d7a57e902d",
-      "titleEn": "Bloom Energy stock: Why a rare pattern points to a surge to $250",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/bloom-energy-stock-why-a-rare-pattern-points-to-a-surge-to-250/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:bb3f5beefa4040bf",
-      "titleEn": "Intel stock surged 6% today: here's why",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/intel-stock-surged-6-today-heres-why/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:cc45a8e8f7af0b8e",
-      "titleEn": "Merck stock vs Moderna: which is better after cancer vaccine breakthrough?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/merck-stock-vs-moderna-which-is-better-after-cancer-vaccine-breakthrough/",
       "published": null
     }
   ]
