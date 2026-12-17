@@ -1,12 +1,75 @@
 {
-  "generatedAt": "2026-12-17T16:54:59.822495Z",
+  "generatedAt": "2026-12-17T20:51:36.687560Z",
   "sourceCount": 1,
-  "count": 12,
+  "count": 9,
   "items": [
+    {
+      "id": "stockanalysis:b6100ef89c417152",
+      "titleEn": "Why is AMD stock rallying more than 10% on Thursday?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/why-is-amd-stock-rallying-more-than-10-on-thursday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:960d0b0f943120ec",
+      "titleEn": "Investors shouldn't want to wait too long to buy gold in 2027 - Britannia Bullion",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - Global gold prices continue to consolidate around $3,700 an ounce ahead of the new year, and while it could take some time before the precious metal finds its feet again, one market analyst warned investors that waiting too long could be a major investment misstep. In his 2027 outlook, Matthew Jones, Co-founder and Precious Metals Analyst at Britannia Bullion, said he expects gold prices to rally between 14% and 23% from their early December levels, with the bulk of those gains coming in the second half of the year.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-17/investors-shouldnt-want-wait-too-long-buy-gold-2027-britannia-bullion",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:fdc605816318d596",
+      "titleEn": "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/alphabet-stock-rebounds-as-gemini-launch-offsets-concerns-over-ai-spending-slowdown/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7ea69b136cf3bc72",
+      "titleEn": "SMCI stock: Cheap Supermicro forms a risky pattern despite strong revenue growth",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/smci-stock-cheap-supermicro-forms-a-risky-pattern-despite-strong-revenue-growth/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:bb3f8a4331d043f3",
+      "titleEn": "Why are Micron, SanDisk stocks gaining on Thursday?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/why-are-micron-sandisk-stocks-gaining-on-thursday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:bf096179f8ddcfab",
+      "titleEn": "Gold can still push to $5,000 in 2027 after Fed hawkishness peaks – State Street",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - The gold market could face a few more months of consolidation as the Federal Reserve maintains its tightening bias; however, resilient physical demand and growing risks to U.S. economic growth could set the stage for a renewed rally toward $5,000 an ounce in the second half of 2027, according to one market strategist. In an interview with Kitco News, Aakash Doshi, Head of Gold Strategy at State Street Investment Management, said that despite gold’s disappointing performance in 2026, the precious metal remains in a secular bull market, with the fundamental drivers behind its historic rally largely intact.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-17/gold-can-still-push-5000-2027-after-fed-hawkishness-peaks-state-street",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e1aab1d7a57e902d",
+      "titleEn": "Bloom Energy stock: Why a rare pattern points to a surge to $250",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/bloom-energy-stock-why-a-rare-pattern-points-to-a-surge-to-250/",
+      "published": null
+    },
     {
       "id": "stockanalysis:bb3f5beefa4040bf",
       "titleEn": "Intel stock surged 6% today: here's why",
-      "summaryEn": "Intel Corporation shares INTC rose 6.6% on Thursday to $57.23, extending gains for a second session as semiconductor stocks rallied amid improving US-China chip trade sentiment and developments in Washington. The rally followed Wednesday’s advance across the chip sector after reports that US President Donald Trump had signalled willingness to expand chip exports to China. Investors also focused on a Senate hearing examining US technology exports and the role of government policy in restricting advanced chips from reaching Beijing.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/17/intel-stock-surged-6-today-heres-why/",
@@ -15,100 +78,10 @@
     {
       "id": "stockanalysis:cc45a8e8f7af0b8e",
       "titleEn": "Merck stock vs Moderna: which is better after cancer vaccine breakthrough?",
-      "summaryEn": "Merck MRK and Moderna (MRNA) shares rallied on December 17 th after reporting encouraging clinical results for their experimental cancer vaccine. While MRNA attracted greater investor enthusiasm initially, today’s announcement could actually prove more consequential for MRK, given it’s approaching a major patent cliff. The pharmaceutical firm has a unique opportunity to turn the personalized cancer vaccine into a new growth engine while strengthening its oncology franchise.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/17/merck-stock-vs-moderna-which-is-better-after-cancer-vaccine-breakthrough/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0fe229b879ffe279",
-      "titleEn": "Accenture stock just got a wake-up call: is ACN a buy now?",
-      "summaryEn": "Accenture ACN shares are inching higher on Thursday morning after the consulting giant posted better-than-expected financials for its first quarter. However, while investors are celebrating stronger revenue, earnings and bookings, management’s forward guidance actually paints a less encouraging picture. Despite the post-earnings surge, Accenture stock is down some 14% versus the start of this year.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/accenture-stock-just-got-a-wake-up-call-is-acn-a-buy-now/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c2eeebfaee778eb1",
-      "titleEn": "Dow Jones rises as chip stocks rally, Nvidia gains 7%",
-      "summaryEn": "Wall Street stocks were set to open higher on Thursday as a rally in semiconductor shares extended into a second session, helping markets recover from steep losses over the past month. Investors were also watching US Commerce Secretary Howard Lutnick’s scheduled appearance before the Senate Banking Committee, where lawmakers are expected to question the department’s role in allowing advanced American technology to reach China. The gains followed Wednesday’s rebound, which ended a five-session losing streak for the Dow and lifted the S&P 500 and Nasdaq Composite by 1.2% and 1.5%, respectively.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:831e065f352c1edc",
-      "titleEn": "Gold and silver recover as bargain hunters return, crude oil and equity futures rally – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Thursday as bargain hunters return to the precious metals market following Wednesday&#x27;s losses. Silver is outperforming gold as industrial commodities benefit from improving investor sentiment, while the latest U.S. employment and industrial data present a mixed picture of the economy. Spot gold was last trading at $3,667.40 an ounce, up $10.50, or 0.29%, while silver was trading at $43.260 an ounce, up $0.980, or 2.33%. The gold price in Canadian dollars was trading at C$5,308.27 an ounce and the silver price in Canadian dollars was trading at C$62.540 an ounce at 9:02 a.m. ET. Thursday morning&#x27;s U.S. economic data showed that initial weekly jobless claims declined by 14,000 to 181,000 in the week ending December 12 , significantly below economists&#x27; expectations for 195,000 claims and matching the lowest level recorded this year. The previous week&#x27;s reading was revised higher to 195,000. The four-week moving average declined by 5,250 to 187,000, while continuing unemployment claims increased by 30,000 to 1.68 million, suggesting that layoffs remain relatively uncommon even as unemployed workers face challenges finding new jobs. The Philadelphia Fed&#x27;s December manufacturing index declined to 2.3 from 6.3 in November, falling well short of economists&#x27; expectations for a reading of 12.3. The headline index registered its fourth consecutive monthly decline, although manufacturing activity continued to expand. The new orders index jumped to 21.5 from -0.4, while the employment index declined to 5.3 from 11.6. Inflationary pressures moderated, with the prices paid index falling to 51.3 from 58.2 and the prices received index declining to 23.2 from 47.0.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-recover-bargain-hunters-return-crude-oil-and-equity-futures",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:dadb47d8741d2452",
-      "titleEn": "Spot gold pulls back after Philly Fed survey slides to 2.3 in December",
-      "summaryEn": "(Kitco News) – Gold prices are pulling back from session highs on Thursday morning after the Philadelphia Federal Reserve&#x27;s manufacturing sector survey declined beyond expectations this month. The regional central bank said its manufacturing business outlook for December came in at 2.3 after a reading of 6.3 in November. The data was far worse than expected, as economists were looking for a reading of 12 this month. “The survey’s indicators for general activity declined but remained positive,” the report said. “The new orders index jumped higher, and the shipments index remained elevated. The employment index fell but continued to suggest overall increases in employment. Both price indicators declined this month but remained elevated.”",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-17/spot-gold-pulls-back-after-philly-fed-survey-slides-23-december",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a2b26533bd213d51",
-      "titleEn": "Gold price nears $3,700/oz after U.S. weekly jobless claims fall to 181k",
-      "summaryEn": "(Kitco News) - Gold prices are trading near $3,700 this morning following the release of better than expected labor market data after the number of Americans filing new claims for unemployment benefits came in below economists’ forecasts. Initial claims for state unemployment benefits came in at a seasonally adjusted 181,000 for the week ending December 12, the Labor Department announced on Thursday. The number was below expectations, as consensus estimates forecasted a reading of 194,000 claims. The previous week’s figure was revised to 195,000. Meanwhile, the four-week moving average for new claims – often viewed as a more reliable measure of the labor market since it flattens week-to-week volatility – came in at 187,000 against expectations for 191,000 and following the previous week’s revised 192,250 level.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e5cb39002f8652d2",
-      "titleEn": "Gold prices struggling against the euro after ECB raises interest rates",
-      "summaryEn": "(Kitco News) - Gold prices continue to struggle to hold on to modest gains as global central banks maintain their tightening bias, with the European Central Bank once again raising interest rates. In a much-anticipated move, the ECB raised interest rates by 25 basis points following its monetary policy meeting on Thursday. The interest rates on the deposit facility, the main refinancing operations and the marginal lending facility will rise to 2.75%, 2.90% and 3.15%, respectively. “The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding. Supported by the global AI buildout and government spending on infrastructure and defence, the economy has continued to grow, albeit at a slower pace. Today’s decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored,” the central bank said in its monetary policy statement.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.kitco.com/news/article/2026-12-17/gold-prices-struggling-against-euro-after-ecb-raises-interest-rates",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:78d0fb47ccd5b0ad",
-      "titleEn": "Why is Moderna stock rallying 22% in premarket trading on Thursday?",
-      "summaryEn": "Moderna stock NASDAQ:MRNA surged during premarket trading on Thursday after the biotechnology company and Merck reported encouraging early signs from a mid-stage trial of their experimental personalised cancer vaccine in patients with an aggressive form of bladder cancer. The companies did not disclose specific data from the Phase 2 trial but said an interim analysis had \"met the criteria for clinical program expansion.\" The study will now continue to its final analysis for the protocol-specified analyses of efficacy.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/why-is-moderna-stock-rallying-22-in-premarket-trading-on-thursday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a71ea8f30a019c36",
-      "titleEn": "Gold sees a modest bid as BoE leaves interest rates unchanged",
-      "summaryEn": "(Kitco News) - Gold prices are trading near session highs against the British pound after the Bank of England left interest rates unchanged in what was a close vote among committee members. In a surprising move, the BoE left its Bank Rate unchanged at 4.00% on Thursday. Five committee members voted to maintain the status quo, while four members voted for a rate hike. Economists had expected the central bank to raise interest rates by 25 basis points as inflation pressures remain persistently elevated. Although the BoE left interest rates unchanged, the committee did not signal an end to its tightening bias.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-17/gold-sees-modest-bid-boe-leaves-interest-rates-unchanged",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:011f6922922ce2c8",
-      "titleEn": "Blue Owl stock flashes H&amp;S warning as private predit and AI worries persist",
-      "summaryEn": "Blue Owl Capital OWL is on track for its worst year since going public, as outflows from its private credit segment and its exposure to the artificial intelligence (AI) industry weigh on the business. The stock has fallen to $8.39, more than 68% below its peak last year. This sell-off may continue as it has formed a head-and-shoulders pattern. OWL stock has come under pressure as investors react to recent developments at the company. One of the main concerns is its failure to sell the Asia-Pacific data centers of Stack Infrastructure. Blue Owl had aimed to sell them for between $20 billion and $25 billion, but prospective buyers, including BlackRock, MGX, and Microsoft, pushed for a much lower price. As a result, the company has decided to keep ownership of the assets and may look to sell them at a later date.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/blue-owl-stock-flashes-hs-warning-as-private-predit-and-ai-worries-persist/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:90db46c92516b34c",
-      "titleEn": "Micron stock could swing 8% after earnings: here's why a big beat may not be enough",
-      "summaryEn": "Micron stock NASDAQ:MU could swing nearly 8% following Thursday's earnings announcement, as investors seek reassurance that the memory chip industry's extraordinary profitability can be sustained beyond 2027. The stock closed 7.87% higher at $801.79 on Wednesday following the announcement of an expanded partnership with Apple , taking Micron's market capitalisation to approximately $910 billion. Options pricing suggests that the upcoming results could trigger a roughly $72 billion change in the company's market value in either direction.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/micron-stock-q1-earnings-8-percent-swing/",
       "published": null
     }
   ]
