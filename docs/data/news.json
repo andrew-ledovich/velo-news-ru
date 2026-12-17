@@ -1,78 +1,114 @@
 {
-  "generatedAt": "2026-12-17T10:30:32.882342Z",
+  "generatedAt": "2026-12-17T16:54:59.822495Z",
   "sourceCount": 1,
-  "count": 8,
+  "count": 12,
   "items": [
     {
-      "id": "stockanalysis:cd4702676b6c3907",
-      "titleEn": "Nvidia stock: why Lutnick's Senate hearing today matters to NVDA investors",
-      "summaryEn": "US Commerce Secretary Howard Lutnick is heading to Capitol Hill on Thursday for what could be a bruising Senate hearing over his department's handling of Nvidia's dealings with Singapore-based company Megaspeed, suspected of helping restricted AI chips reach China. The hearing before the Senate Banking Committee comes amid mounting scrutiny of Nvidia chief executive Jensen Huang, whose personal relationships and alleged connections to Megaspeed International have drawn congressional attention alongside questions about the chipmaker's export controls compliance. Lutnick, a close ally of President Donald Trump, is expected to face questions about why the Commerce Department did not blacklist Megaspeed despite concerns raised by multiple US agencies about its potential role in circumventing restrictions on advanced AI chips.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/nvidia-stock-why-lutnicks-senate-hearing-today-matters-to-nvda-investors/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:83ec994f0ecbd1de",
-      "titleEn": "Rolls-Royce stock has risen 30-fold: can 2027 deliver another big rally?",
-      "summaryEn": "Rolls-Royce stock has climbed more than 30-fold from adjusted September 2020 levels, but the British engineering group's prospects for 2027 increasingly depend on its ability to sustain earnings growth rather than simply recover from past difficulties. The shares were trading at 1,398p on Thursday, approximately 12% below their 52-week high. Despite the recent retreat, analysts remain optimistic about opportunities in artificial intelligence infrastructure, nuclear energy and the development of new aircraft engines.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/rolls-royce-stock-has-risen-30-fold-can-2027-deliver-another-big-rally/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:eefed434000df2c8",
-      "titleEn": "Jim Cramer issues a stark warning on Micron stock hours before earnings",
-      "summaryEn": "Jim Cramer has questioned the sustainability of Micron Technology's earnings in an interview released ahead of the memory chipmaker's quarterly results on Thursday. The CNBC host argued that the low valuations of Micron and Nvidia reflect doubts about whether the two companies can deliver the profits Wall Street expects. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
+      "id": "stockanalysis:bb3f5beefa4040bf",
+      "titleEn": "Intel stock surged 6% today: here's why",
+      "summaryEn": "Intel Corporation shares INTC rose 6.6% on Thursday to $57.23, extending gains for a second session as semiconductor stocks rallied amid improving US-China chip trade sentiment and developments in Washington. The rally followed Wednesday’s advance across the chip sector after reports that US President Donald Trump had signalled willingness to expand chip exports to China. Investors also focused on a Senate hearing examining US technology exports and the role of government policy in restricting advanced chips from reaching Beijing.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/jim-cramer-warning-micron-stock-ahead-of-earnings/",
+      "link": "https://invezz.com/news/2026/12/17/intel-stock-surged-6-today-heres-why/",
       "published": null
     },
     {
-      "id": "stockanalysis:ff349ea276e6ce93",
-      "titleEn": "Why Anthropic's $17 billion chip deal could be a game changer for Nvidia",
-      "summaryEn": "Anthropic is in talks to raise about $17 billion in debt financing to purchase Nvidia chips, in what could become the first transaction under the chipmaker's $500 billion financing initiative. Apollo Global Management, Blackstone and Goldman Sachs are involved in preliminary discussions, Bloomberg reported on Wednesday. The financing could be finalised next year although its size and structure remain subject to change. Nvidia stock (NASDAQ: NVDA) closed 3.41% higher at $123.28 on Wednesday amid a broader recovery in semiconductor stocks.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/why-anthropics-17-billion-chip-deal-could-be-a-game-changer-for-nvidia/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:6d04275d5f93d6ec",
-      "titleEn": "Why is SoftBank stock soaring 10% despite OpenAI's funding troubles?",
-      "summaryEn": "SoftBank stock surged nearly 10% on Thursday as reports of a potential spring stock market debut for OpenAI and an overnight recovery in semiconductor stocks overshadowed concerns about the ChatGPT maker's financing difficulties. The Japanese technology investor gained 9.9% in afternoon trading after advancing 7.23% on Wednesday. The rebound comes despite reports that OpenAI is encountering resistance from banks and struggling to complete its latest private fundraising round.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/why-is-softbank-stock-soaring-10-despite-openais-funding-troubles/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a23b030cc7610700",
-      "titleEn": "KOSPI rebounds above 5,100, so why are foreign investors still selling?",
-      "summaryEn": "South Korea's KOSPI climbed above 5,100 on Thursday as a rebound in global semiconductor stocks lifted Samsung Electronics and SK Hynix, even as foreign investors continued reducing their exposure to Korean equities. The benchmark advanced 1.82% to 5,131.57 at 1:31 pm Seoul time, following Wednesday's recovery from an intraday low of 4,862.12 to a close of 5,039.69. By then, foreign investors had sold a net 467.8 billion won, having already offloaded 11.49 trillion won ($8.5 billion) over the previous nine consecutive sessions. Domestic institutions were net buyers of 637.3 billion won, helping the market withstand the continued withdrawals.",
+      "id": "stockanalysis:cc45a8e8f7af0b8e",
+      "titleEn": "Merck stock vs Moderna: which is better after cancer vaccine breakthrough?",
+      "summaryEn": "Merck MRK and Moderna (MRNA) shares rallied on December 17 th after reporting encouraging clinical results for their experimental cancer vaccine. While MRNA attracted greater investor enthusiasm initially, today’s announcement could actually prove more consequential for MRK, given it’s approaching a major patent cliff. The pharmaceutical firm has a unique opportunity to turn the personalized cancer vaccine into a new growth engine while strengthening its oncology franchise.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/kospi-index-today-why-foreign-investors-are-selling/",
+      "link": "https://invezz.com/news/2026/12/17/merck-stock-vs-moderna-which-is-better-after-cancer-vaccine-breakthrough/",
       "published": null
     },
     {
-      "id": "stockanalysis:e07b3649dd22387d",
-      "titleEn": "Meta Begins Rolling Out Personal AI Agent Muse on Glasses",
-      "summaryEn": "Meta has begun rolling out its personal artificial intelligence (AI) agent Muse on the company’s AI glasses, according to a post in Meta’s help center . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); This offering is available in beta in the United States, except Illinois and Texas, for people 18 years and older using English, according to the Wednesday (Dec. 16) post.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e94231a0861df9ae",
-      "titleEn": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in late-afternoon U.S. trading Wednesday, although both precious metals have recovered from their session lows after the U.S. dollar tested its highest levels of the year and Treasury yields climbed following stronger-than-expected underlying U.S. retail sales data. A rebound in U.S. equity markets and a sharp increase in crude oil prices also weighed on precious metals. Spot gold was last trading at $3,659.00 an ounce, down $43.80, or 1.18%, while silver was trading at $42.260 an ounce, down $0.390, or 0.91%. The gold price in Canadian dollars was trading at C$5,297.27 per ounce and the silver price in Canadian dollars was trading at C$61.240 as of 5:01 p.m. ET. Wednesday&#x27;s U.S. retail sales report showed headline consumer spending was unchanged in November , in line with economists&#x27; expectations. Retail sales excluding automobiles were also unchanged, compared with expectations for a 0.1% decline. However, sales excluding automobiles and gasoline increased 0.7%, exceeding expectations for a 0.4% increase, while the retail sales control group, which feeds into calculations of gross domestic product, also rose 0.7%. The stronger underlying consumption figures reinforced expectations for further Federal Reserve monetary policy tightening in early 2027. The preliminary December S&P Global purchasing managers&#x27; indexes also pointed to a significant slowdown in U.S. economic activity. The composite PMI fell to 51.3 from 53.7 in November, well below economists&#x27; expectations for a reading of 54.9. The services PMI declined to 51.7 from 53.8, while the manufacturing PMI fell to 52.2 from 53.8.",
+      "id": "stockanalysis:0fe229b879ffe279",
+      "titleEn": "Accenture stock just got a wake-up call: is ACN a buy now?",
+      "summaryEn": "Accenture ACN shares are inching higher on Thursday morning after the consulting giant posted better-than-expected financials for its first quarter. However, while investors are celebrating stronger revenue, earnings and bookings, management’s forward guidance actually paints a less encouraging picture. Despite the post-earnings surge, Accenture stock is down some 14% versus the start of this year.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
+      "link": "https://invezz.com/news/2026/12/17/accenture-stock-just-got-a-wake-up-call-is-acn-a-buy-now/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c2eeebfaee778eb1",
+      "titleEn": "Dow Jones rises as chip stocks rally, Nvidia gains 7%",
+      "summaryEn": "Wall Street stocks were set to open higher on Thursday as a rally in semiconductor shares extended into a second session, helping markets recover from steep losses over the past month. Investors were also watching US Commerce Secretary Howard Lutnick’s scheduled appearance before the Senate Banking Committee, where lawmakers are expected to question the department’s role in allowing advanced American technology to reach China. The gains followed Wednesday’s rebound, which ended a five-session losing streak for the Dow and lifted the S&P 500 and Nasdaq Composite by 1.2% and 1.5%, respectively.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:831e065f352c1edc",
+      "titleEn": "Gold and silver recover as bargain hunters return, crude oil and equity futures rally – Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Thursday as bargain hunters return to the precious metals market following Wednesday&#x27;s losses. Silver is outperforming gold as industrial commodities benefit from improving investor sentiment, while the latest U.S. employment and industrial data present a mixed picture of the economy. Spot gold was last trading at $3,667.40 an ounce, up $10.50, or 0.29%, while silver was trading at $43.260 an ounce, up $0.980, or 2.33%. The gold price in Canadian dollars was trading at C$5,308.27 an ounce and the silver price in Canadian dollars was trading at C$62.540 an ounce at 9:02 a.m. ET. Thursday morning&#x27;s U.S. economic data showed that initial weekly jobless claims declined by 14,000 to 181,000 in the week ending December 12 , significantly below economists&#x27; expectations for 195,000 claims and matching the lowest level recorded this year. The previous week&#x27;s reading was revised higher to 195,000. The four-week moving average declined by 5,250 to 187,000, while continuing unemployment claims increased by 30,000 to 1.68 million, suggesting that layoffs remain relatively uncommon even as unemployed workers face challenges finding new jobs. The Philadelphia Fed&#x27;s December manufacturing index declined to 2.3 from 6.3 in November, falling well short of economists&#x27; expectations for a reading of 12.3. The headline index registered its fourth consecutive monthly decline, although manufacturing activity continued to expand. The new orders index jumped to 21.5 from -0.4, while the employment index declined to 5.3 from 11.6. Inflationary pressures moderated, with the prices paid index falling to 51.3 from 58.2 and the prices received index declining to 23.2 from 47.0.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-recover-bargain-hunters-return-crude-oil-and-equity-futures",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:dadb47d8741d2452",
+      "titleEn": "Spot gold pulls back after Philly Fed survey slides to 2.3 in December",
+      "summaryEn": "(Kitco News) – Gold prices are pulling back from session highs on Thursday morning after the Philadelphia Federal Reserve&#x27;s manufacturing sector survey declined beyond expectations this month. The regional central bank said its manufacturing business outlook for December came in at 2.3 after a reading of 6.3 in November. The data was far worse than expected, as economists were looking for a reading of 12 this month. “The survey’s indicators for general activity declined but remained positive,” the report said. “The new orders index jumped higher, and the shipments index remained elevated. The employment index fell but continued to suggest overall increases in employment. Both price indicators declined this month but remained elevated.”",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-17/spot-gold-pulls-back-after-philly-fed-survey-slides-23-december",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a2b26533bd213d51",
+      "titleEn": "Gold price nears $3,700/oz after U.S. weekly jobless claims fall to 181k",
+      "summaryEn": "(Kitco News) - Gold prices are trading near $3,700 this morning following the release of better than expected labor market data after the number of Americans filing new claims for unemployment benefits came in below economists’ forecasts. Initial claims for state unemployment benefits came in at a seasonally adjusted 181,000 for the week ending December 12, the Labor Department announced on Thursday. The number was below expectations, as consensus estimates forecasted a reading of 194,000 claims. The previous week’s figure was revised to 195,000. Meanwhile, the four-week moving average for new claims – often viewed as a more reliable measure of the labor market since it flattens week-to-week volatility – came in at 187,000 against expectations for 191,000 and following the previous week’s revised 192,250 level.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-17/gold-price-nears-3700oz-after-us-weekly-jobless-claims-fall-181k",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e5cb39002f8652d2",
+      "titleEn": "Gold prices struggling against the euro after ECB raises interest rates",
+      "summaryEn": "(Kitco News) - Gold prices continue to struggle to hold on to modest gains as global central banks maintain their tightening bias, with the European Central Bank once again raising interest rates. In a much-anticipated move, the ECB raised interest rates by 25 basis points following its monetary policy meeting on Thursday. The interest rates on the deposit facility, the main refinancing operations and the marginal lending facility will rise to 2.75%, 2.90% and 3.15%, respectively. “The energy shock that started in March has proved more persistent over recent months. This is expected to generate stronger inflationary pressures, especially in the near term. While the impact on underlying inflation and wages has been limited so far, the full effects of the shock are still unfolding. Supported by the global AI buildout and government spending on infrastructure and defence, the economy has continued to grow, albeit at a slower pace. Today’s decision will help to contain the pass-through from higher energy prices to broader inflation, by contributing to tighter financing conditions and keeping longer-term inflation expectations well anchored,” the central bank said in its monetary policy statement.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.kitco.com/news/article/2026-12-17/gold-prices-struggling-against-euro-after-ecb-raises-interest-rates",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:78d0fb47ccd5b0ad",
+      "titleEn": "Why is Moderna stock rallying 22% in premarket trading on Thursday?",
+      "summaryEn": "Moderna stock NASDAQ:MRNA surged during premarket trading on Thursday after the biotechnology company and Merck reported encouraging early signs from a mid-stage trial of their experimental personalised cancer vaccine in patients with an aggressive form of bladder cancer. The companies did not disclose specific data from the Phase 2 trial but said an interim analysis had \"met the criteria for clinical program expansion.\" The study will now continue to its final analysis for the protocol-specified analyses of efficacy.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/why-is-moderna-stock-rallying-22-in-premarket-trading-on-thursday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a71ea8f30a019c36",
+      "titleEn": "Gold sees a modest bid as BoE leaves interest rates unchanged",
+      "summaryEn": "(Kitco News) - Gold prices are trading near session highs against the British pound after the Bank of England left interest rates unchanged in what was a close vote among committee members. In a surprising move, the BoE left its Bank Rate unchanged at 4.00% on Thursday. Five committee members voted to maintain the status quo, while four members voted for a rate hike. Economists had expected the central bank to raise interest rates by 25 basis points as inflation pressures remain persistently elevated. Although the BoE left interest rates unchanged, the committee did not signal an end to its tightening bias.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-17/gold-sees-modest-bid-boe-leaves-interest-rates-unchanged",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:011f6922922ce2c8",
+      "titleEn": "Blue Owl stock flashes H&amp;S warning as private predit and AI worries persist",
+      "summaryEn": "Blue Owl Capital OWL is on track for its worst year since going public, as outflows from its private credit segment and its exposure to the artificial intelligence (AI) industry weigh on the business. The stock has fallen to $8.39, more than 68% below its peak last year. This sell-off may continue as it has formed a head-and-shoulders pattern. OWL stock has come under pressure as investors react to recent developments at the company. One of the main concerns is its failure to sell the Asia-Pacific data centers of Stack Infrastructure. Blue Owl had aimed to sell them for between $20 billion and $25 billion, but prospective buyers, including BlackRock, MGX, and Microsoft, pushed for a much lower price. As a result, the company has decided to keep ownership of the assets and may look to sell them at a later date.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/17/blue-owl-stock-flashes-hs-warning-as-private-predit-and-ai-worries-persist/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:90db46c92516b34c",
+      "titleEn": "Micron stock could swing 8% after earnings: here's why a big beat may not be enough",
+      "summaryEn": "Micron stock NASDAQ:MU could swing nearly 8% following Thursday's earnings announcement, as investors seek reassurance that the memory chip industry's extraordinary profitability can be sustained beyond 2027. The stock closed 7.87% higher at $801.79 on Wednesday following the announcement of an expanded partnership with Apple , taking Micron's market capitalisation to approximately $910 billion. Options pricing suggests that the upcoming results could trigger a roughly $72 billion change in the company's market value in either direction.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/17/micron-stock-q1-earnings-8-percent-swing/",
       "published": null
     }
   ]
