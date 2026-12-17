@@ -1,15 +1,24 @@
 {
-  "generatedAt": "2026-12-16T23:33:00.478334Z",
+  "generatedAt": "2026-12-17T03:30:51.466233Z",
   "sourceCount": 1,
-  "count": 8,
+  "count": 6,
   "items": [
     {
-      "id": "stockanalysis:4d3a15d7aa21e552",
-      "titleEn": "Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal",
-      "summaryEn": "US stocks closed higher on Wednesday, recovering from early volatility as semiconductor shares rallied and investors assessed economic data that reinforced expectations of another Federal Reserve interest rate hike in January. The S&P 500 gained 1.11% to 6,970.32, while the Nasdaq Composite advanced 1.44% to 23,439.13. Technology stocks led the broader market recovery, supported by gains across semiconductor companies following Apple's expanded partnership with Micron Technology to manufacture memory chips in the US.",
+      "id": "stockanalysis:e94231a0861df9ae",
+      "titleEn": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in late-afternoon U.S. trading Wednesday, although both precious metals have recovered from their session lows after the U.S. dollar tested its highest levels of the year and Treasury yields climbed following stronger-than-expected underlying U.S. retail sales data. A rebound in U.S. equity markets and a sharp increase in crude oil prices also weighed on precious metals. Spot gold was last trading at $3,659.00 an ounce, down $43.80, or 1.18%, while silver was trading at $42.260 an ounce, down $0.390, or 0.91%. The gold price in Canadian dollars was trading at C$5,297.27 per ounce and the silver price in Canadian dollars was trading at C$61.240 as of 5:01 p.m. ET. Wednesday&#x27;s U.S. retail sales report showed headline consumer spending was unchanged in November , in line with economists&#x27; expectations. Retail sales excluding automobiles were also unchanged, compared with expectations for a 0.1% decline. However, sales excluding automobiles and gasoline increased 0.7%, exceeding expectations for a 0.4% increase, while the retail sales control group, which feeds into calculations of gross domestic product, also rose 0.7%. The stronger underlying consumption figures reinforced expectations for further Federal Reserve monetary policy tightening in early 2027. The preliminary December S&P Global purchasing managers&#x27; indexes also pointed to a significant slowdown in U.S. economic activity. The composite PMI fell to 51.3 from 53.7 in November, well below economists&#x27; expectations for a reading of 54.9. The services PMI declined to 51.7 from 53.8, while the manufacturing PMI fell to 52.2 from 53.8.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/",
+      "link": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:11ed2923563f86a0",
+      "titleEn": "Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - After a tumultuous year for the precious metals market, one international bank expects gold and silver to regain some bullish momentum in 2027 as interest-rate headwinds ease, allowing structural factors supporting investment demand to reassert themselves. In its 2027 precious metals outlook, commodity analysts at Commerzbank said they forecast gold prices rising to $4,100 an ounce by the end of next year. Meanwhile, the German bank sees slightly more upside potential for silver, forecasting prices will reach $50 an ounce by year-end.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
       "published": null
     },
     {
@@ -46,33 +55,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/16/rocket-lab-stock-sinks-despite-fcc-approval-find-out-more/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f35f81241875a26f",
-      "titleEn": "Why are Intel and AMD stocks rising on Wednesday?",
-      "summaryEn": "Intel and AMD shares rose on Wednesday as semiconductor stocks led a rebound in artificial intelligence-related equities, supported by a major memory-chip deal involving Apple and Micron, and reports of a possible easing in US-China chip tensions. Intel was up approximately 1.6%, while Advanced Micro Devices (AMD) rallied nearly 6%. Micron Technology shares gained around 5% after Apple announced an $8.5 billion deal with the company to support the development of memory chips in the US.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/16/why-are-intel-and-amd-stocks-rising-on-wednesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8d88f40670ca0aa0",
-      "titleEn": "Salesforce stock falls as KeyBanc downgrade highlights AI spending risks",
-      "summaryEn": "Salesforce CRM shares fell on Wednesday after KeyBanc Capital Markets downgraded the software company, warning that competition for corporate technology budgets could weigh on enterprise software spending in 2027. KeyBanc cut its rating on Salesforce to Underweight from Sector Perform, equivalent to a Sell recommendation, and set a price target of $145. The decline put the stock on track for its lowest closing level since June, when it reached $150.19.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/16/salesforce-stock-falls-as-keybanc-downgrade-highlights-ai-spending-risks/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:354e693e60d76108",
-      "titleEn": "Why Nvidia stock is rising despite mounting troubles for Jensen Huang",
-      "summaryEn": "Nvidia stock NASDAQ:NVDA edged higher on Wednesday as hopes of improved semiconductor trade between the US and China helped offset renewed scrutiny of chief executive Jensen Huang. The stock gained around 0.6% in intraday trading after falling 3.6% to $119.22 on Tuesday, leaving it approximately 50% below its October record closing price. The recovery comes as reports of a previously undisclosed investigation by New York authorities add to the pressure on Nvidia's leadership. Investors are also bracing for congressional testimony from US Commerce Secretary Howard Lutnick on Thursday.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/16/why-nvidia-stock-rising-jensen-huang-troubles/",
       "published": null
     }
   ]
