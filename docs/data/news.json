@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-17T23:59:10.041086Z",
+  "generatedAt": "2026-12-18T04:06:09.891673Z",
   "sourceCount": 1,
-  "count": 9,
+  "count": 10,
   "items": [
+    {
+      "id": "stockanalysis:213efe057a2f1e49",
+      "titleEn": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in late-afternoon U.S. trading Thursday, recovering from Wednesday&#x27;s losses as the U.S. dollar retreats from a 21-month high and bargain hunters return to the precious metals market. Silver is outperforming gold amid a dramatic rebound in technology stocks and industrial commodities, despite rising Treasury yields and renewed inflation concerns stemming from escalating Middle East tensions. Spot gold was last trading at $3,693.20 an ounce, up $36.30, or 0.99%, while silver was trading at $43.370 an ounce, up $1.090, or 2.58%. The gold price in Canadian dollars was trading at C$5,339.81 an ounce and the silver price in Canadian dollars was trading at C$62.630 an ounce, up C$1.390, or 2.27%, at 4:39 p.m. ET. Thursday&#x27;s U.S. economic data presented a mixed picture of the world&#x27;s largest economy. Initial weekly jobless claims declined by 14,000 to 181,000 in the week ending December 12, significantly below economists&#x27; expectations for approximately 194,000 claims. The continued resilience of the U.S. labor market reinforces expectations for further Federal Reserve monetary policy tightening in early 2027. However, manufacturing activity in the Philadelphia Fed&#x27;s district expanded at a considerably slower pace in December, with the headline manufacturing index declining to 2.3 from 6.3 in November , its lowest reading since May. The employment index fell to 5.3 from 11.6, although the new orders index rebounded sharply to 21.5 from -0.4. Inflationary pressures moderated, with the prices paid index declining to 51.3 from 58.2 and the prices received index falling to 23.2 from 47.0.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated",
+      "published": null
+    },
     {
       "id": "stockanalysis:2d389f82bdd5e0be",
       "titleEn": "Micron stock falls despite strong earnings, $68B revenue outlook and buyback",
@@ -28,6 +37,15 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/17/nasdaq-jumps-4-1-as-nvidia-leads-wall-street-rally-chip-stocks-surge/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:266fe0c5fa6d19f5",
+      "titleEn": "General Mills Puts One Team in Charge of Winning AI Shoppers",
+      "summaryEn": "General Mills is bringing marketing, sales and eCommerce together as it prepares for a grocery aisle that shoppers may navigate by talking to an artificial intelligence assistant. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Incoming General Mills CEO Dana McNabb told analysts Thursday (Dec. 17) during a second-quarter 2027 earnings call that putting these functions on one team would help the maker of Cheerios and Pillsbury compete as AI agents influence what goes into a shopping cart.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/general-mills-makes-one-team-responsible-winning-ai-shoppers/",
       "published": null
     },
     {
@@ -58,30 +76,21 @@
       "published": null
     },
     {
+      "id": "stockanalysis:b9fb2e59d5e5bfef",
+      "titleEn": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – Gold has the potential to get close to this year’s all-time high next year, and if investors return to the precious metals complex, silver prices could nearly double from their recent lows, but platinum and palladium likely face consolidation or further declines in 2027, according to Heraeus Precious Metals. After the extraordinary rallies and subsequent corrections of 2026, analysts at the Swiss precious metal firm expect prices to remain volatile next year.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-17/gold-could-reach-5000oz-2027-silver-could-reclaim-75oz-pgms-will-remain",
+      "published": null
+    },
+    {
       "id": "stockanalysis:fdc605816318d596",
       "titleEn": "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown",
       "summaryEn": "Alphabet GOOGL shares rose on Thursday, extending a rebound after the stock touched a 52-week low earlier this week, as a broader recovery in technology stocks and the launch of a new artificial intelligence cybersecurity model lifted sentiment. The shares gained 5% on Thursday, following a rally that ended a six-session losing streak in the previous session. At one point on Wednesday, Alphabet shares were heading towards their lowest closing level since October 24, 2025.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/17/alphabet-stock-rebounds-as-gemini-launch-offsets-concerns-over-ai-spending-slowdown/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7ea69b136cf3bc72",
-      "titleEn": "SMCI stock: Cheap Supermicro forms a risky pattern despite strong revenue growth",
-      "summaryEn": "Super Micro Computer SMCI stock has jumped for two consecutive days, reaching its highest level since December 4. The shares rose to $24.87, up modestly from this month's low of $20.67, but they remain far below the all-time high of $123.17. With the stock trading at what look like bargain levels, is it a good buy? Supermicro, a company that makes AI servers, has become one of the most undervalued companies in the US. Seeking Alpha data shows that the company has a forward price-to-earnings ratio of 3.53, much lower than the sector median of 18.54. It remains much lower than the S&P 500 Index’s average of 16. This multiple is also much lower than its five-year average of 16. The company is also highly undervalued based on the forward price-to-earnings-to-growth (PEG) ratio. PEG is a multiple that compares a company’s stock price and its earnings, while including the aspect of growth. It has a forward PEG ratio of 0.02, much lower than the sector median of 0.53.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/smci-stock-cheap-supermicro-forms-a-risky-pattern-despite-strong-revenue-growth/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:bb3f8a4331d043f3",
-      "titleEn": "Why are Micron, SanDisk stocks gaining on Thursday?",
-      "summaryEn": "Memory stocks gained on Thursday, with Micron Technology MU rising 4.59% and SanDisk (SNDK) advancing 5.71%, as investors weighed fresh US manufacturing commitments against expectations of continued strength in artificial intelligence-driven chip demand. Micron announced a $25 billion investment in a semiconductor packaging facility in New York, while a JPMorgan analysis outlined scenarios for memory chip demand and pricing through 2028. The developments come as memory manufacturers benefit from growing demand for chips used in AI infrastructure, although forecasts of a potential supply glut in the coming years highlight risks to the industry's current growth trajectory.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/why-are-micron-sandisk-stocks-gaining-on-thursday/",
       "published": null
     }
   ]
