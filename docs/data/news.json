@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-18T20:40:42.845142Z",
+  "generatedAt": "2026-12-18T23:53:33.902979Z",
   "sourceCount": 1,
-  "count": 9,
+  "count": 6,
   "items": [
+    {
+      "id": "stockanalysis:c1cce168ae0c525c",
+      "titleEn": "Gold's resilience faces another test as U.S. dollar hits 21-month high",
+      "summaryEn": "(Kitco News) - In a disappointing blow for gold , the market is ending the last full trading week of 2026 with another loss as prices have been unable to hold initial support above $3,700 an ounce. Although the gold market continues to face strong headwinds as the year quickly winds down, there is still an ember of hope among some market analysts who see underlying resilience in the marketplace. Next week could see elevated volatility as markets will close early on Dec. 24 and remain closed the following day for Christmas. Markets will see another shortened trading week the following week, closing on Friday for New Year’s Day.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high",
+      "published": null
+    },
     {
       "id": "stockanalysis:47daf08b75c01b65",
       "titleEn": "Gold could return to $5,000 in 2027 as pent-up demand is unleashed – EverBank's Gaffney",
@@ -46,42 +55,6 @@
       "source": "Stock Analysis",
       "topic": "CRYPTO",
       "link": "https://invezz.com/news/2026/12/18/voo-etf-sp-500-forms-bullish-pattern-ahead-of-quadruple-witching/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ae9a1622ab9ed104",
-      "titleEn": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in early U.S. trading Friday, giving back much of Thursday&#x27;s gains as the U.S. dollar firms, crude oil prices retreat and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. The Bank of Japan delivered another interest rate increase overnight, while investors are awaiting this morning&#x27;s U.S. consumer sentiment and inflation expectations data. Spot gold was last trading at $3,642.50 an ounce, down $51.00, or 1.38%, while silver was trading at $42.180 an ounce, down $1.100, or 2.54%. The gold price in Canadian dollars was trading at C$5,264.44 and the silver price in Canadian dollars was trading at C$61.110 as of 8:45 a.m. ET. The Bank of Japan raised its benchmark interest rate by 25 basis points to 1.50% Friday, as widely expected, marking its third interest rate increase this year. The central bank&#x27;s policy board voted 7-2 in favor of the increase and indicated that further monetary policy tightening would be appropriate if economic activity and inflation evolve in line with its projections. However, Bank of Japan Governor Kazuo Ueda refrained from providing specific guidance regarding the timing of the next interest rate increase. The Japanese central bank&#x27;s decision follows Thursday&#x27;s quarter-point interest rate increase by the European Central Bank and the Bank of England&#x27;s unexpected decision to leave borrowing costs unchanged. Meanwhile, financial markets are pricing in an approximately 85% probability of another quarter-point Federal Reserve interest rate increase in January, according to the CME FedWatch Tool.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:1a9656f9dbb51499",
-      "titleEn": "Value Stocks to buy in 2027 that JPMorgan likes: Microsoft, Broadcom, CVS and more",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/18/value-stocks-to-buy-in-2027-that-jpmorgan-likes-microsoft-broadcom-cvs-and-more/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:68da2955658e9917",
-      "titleEn": "Will Tilray Brands stock rebound in 2027 after buying Carlsberg's Canadian brands?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/18/will-tilray-brands-stock-rebound-in-2027-after-buying-carlsbergs-canadian-brands/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:362a6eb5d5d9569f",
-      "titleEn": "Netflix stock nears a death cross as analysts slash price targets for 2027",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/18/netflix-stock-nears-a-death-cross-as-analysts-slash-price-targets-for-2027/",
       "published": null
     }
   ]
