@@ -1,12 +1,102 @@
 {
-  "generatedAt": "2026-12-18T10:29:10.012326Z",
+  "generatedAt": "2026-12-18T16:26:25.883812Z",
   "sourceCount": 1,
   "count": 12,
   "items": [
     {
+      "id": "stockanalysis:5456acf34b5532ca",
+      "titleEn": "Why are Intel and AMD stocks falling on Friday?",
+      "summaryEn": "Intel and AMD stocks opened lower on Friday as a Micron Technology-led selloff swept through the semiconductor sector, erasing part of the chipmakers' sharp gains from the previous session. Intel also faced additional pressure from analysts cutting their price targets, with concerns over PC demand, profitability and the pace of progress in its foundry business weighing on sentiment. Intel INTC shares fell about 4% by 10 am, while AMD traded more than 2% lower even as Micron's shares fell over 10% .",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/18/why-are-intel-and-amd-stocks-falling-on-friday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:55a503bec2f60788",
+      "titleEn": "JPMorgan names Palantir, Shopify, Cloudflare top growth stocks for 2027",
+      "summaryEn": "JPMorgan analysts are highly bullish on the stock market as we enter 2027. The overall target for the S&P 500 Index is 8,200, much higher than where it is today. The bank has identified a list of several growth stocks that will likely do well next year, including companies like Palantir Technologies (PLTR), Cloudflare (NET), and Shopify (SHOP). Others in its list include names like Carvana, Intuitive Surgery, and Mastercard. JPMorgan is long Palantir Technologies with a price target of $262, representing a 35% surge from the current $194. This bullish view aligns with that of other companies, who expect the shares to continue rising. The average estimate among analysts is $216, with Bernstein’s Peter Weed having the most bullish outlook with a target of $274. Palantir’s business is doing well this year, with its US revenue soaring by 119%to $1.94 billion in the last quarter. Notably, its US commercial revenue of $984 million was higher than the government revenue of $953. It was the first time that this happened and is a sign that its growth is accelerating.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/18/jpmorgan-names-palantir-shopify-cloudflare-top-growth-stocks-for-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:363b04aee875d101",
+      "titleEn": "Gold price slides to session low $3,630/oz after final Consumer Sentiment rises to 56.4, inflation expectations drop",
+      "summaryEn": "(Kitco News) - The gold market is trading at session lows after the latest data showed consumer sentiment in the U.S. improving more than expected, while inflation expectations ticked lower. The University of Michigan announced on Friday that the final reading of its Consumer Sentiment survey for December was 56.4. The data was better than expectations, as the consensus forecast of economists called for a reading of 55.8, and it was also higher than the preliminary reading of 55.7. November’s final reading was 51.5. “Consumer sentiment lifted for the second consecutive month, rising about five index points from November with increases seen across groups by income, education, homeownership, and geographic region,” said Surveys of Consumers Director Joanne Hsu in the report. “Overall sentiment is still subdued, remaining below February 2026 just prior to the Iran conflict. Expectations for business conditions improved in December: for the first time this year, consumers expressing uncertainty over year-ahead expected business conditions outnumber those expecting poor conditions ahead. Still, consumers are hardly sanguine: only 8% expect good times in the year ahead for business conditions, unchanged from last month and down from 16% in February.”",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-18/gold-price-slides-session-low-3630oz-after-final-consumer-sentiment-rises",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ea7f93d908860c98",
+      "titleEn": "VOO ETF: S&amp;P 500 forms bullish pattern ahead of quadruple witching",
+      "summaryEn": "The Vanguard S&P 500 ETF VOO has done well in the past few days, moving from this month’s low of $632 to the current $660. This rally has coincided with the ongoing technology stocks rebound that has pushed companies like Google and Anthropic higher. So, will the blue-chip S&P 500 Index continue rising ahead of the biggest quadruple-witching event later today? The S&P 500 Index and its top ETFs like VOO, SPY, and IVV will be in the spotlight today as the stock market goes through the biggest quadruple-witching event. Estimates are that the notional value of stocks, ETFs, and indexes set to expire today are worth over $7.6 trillion, the biggest figure on record. In a statement, a top analyst said: \"In our view, quad witching may be best read as a positioning reset. The expiry is large, its biggest block sits right at the index, and past expiry days have mostly been quieter than their reputation.\"",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/18/voo-etf-sp-500-forms-bullish-pattern-ahead-of-quadruple-witching/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ae9a1622ab9ed104",
+      "titleEn": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in early U.S. trading Friday, giving back much of Thursday&#x27;s gains as the U.S. dollar firms, crude oil prices retreat and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. The Bank of Japan delivered another interest rate increase overnight, while investors are awaiting this morning&#x27;s U.S. consumer sentiment and inflation expectations data. Spot gold was last trading at $3,642.50 an ounce, down $51.00, or 1.38%, while silver was trading at $42.180 an ounce, down $1.100, or 2.54%. The gold price in Canadian dollars was trading at C$5,264.44 and the silver price in Canadian dollars was trading at C$61.110 as of 8:45 a.m. ET. The Bank of Japan raised its benchmark interest rate by 25 basis points to 1.50% Friday, as widely expected, marking its third interest rate increase this year. The central bank&#x27;s policy board voted 7-2 in favor of the increase and indicated that further monetary policy tightening would be appropriate if economic activity and inflation evolve in line with its projections. However, Bank of Japan Governor Kazuo Ueda refrained from providing specific guidance regarding the timing of the next interest rate increase. The Japanese central bank&#x27;s decision follows Thursday&#x27;s quarter-point interest rate increase by the European Central Bank and the Bank of England&#x27;s unexpected decision to leave borrowing costs unchanged. Meanwhile, financial markets are pricing in an approximately 85% probability of another quarter-point Federal Reserve interest rate increase in January, according to the CME FedWatch Tool.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:1a9656f9dbb51499",
+      "titleEn": "Value Stocks to buy in 2027 that JPMorgan likes: Microsoft, Broadcom, CVS and more",
+      "summaryEn": "Value stocks have done well this year and are beating their growth counterparts. The Vanguard Russell 1000 Value ETF (VONV) jumped by 15% this year, while the Vanguard Russell 1000 Growth ETF (VONG) has slumped by over 6% this year. This article highlights some of the top value stocks that JPMorgan is recommending for 2027. JPMorgan analysts are recommending that investors should buy Broadcom, a top company in the artificial intelligence (AI) industry. The bank has a target of $600, a 56% surge from the current level. Other analysts are largely bullish on AVGO shares, with Baird and Cantor Fitzgerald having targets of $690 and $600, respectively. The average target among analysts is at $519, much higher than where it is today. Broadcom has some of the best fundamentals as evidenced by the last earnings report, which showed that its revenue surged by 97% to $35.4 billion, with its AI semiconductor soaring by a whopping 245% to $22.2 billion. This division is made up of its large partnerships with some of the top hyperscalers like Microsoft and Google.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/18/value-stocks-to-buy-in-2027-that-jpmorgan-likes-microsoft-broadcom-cvs-and-more/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:68da2955658e9917",
+      "titleEn": "Will Tilray Brands stock rebound in 2027 after buying Carlsberg's Canadian brands?",
+      "summaryEn": "Tilray Brands (TLRY) stock has had a brutal year. The shares have plunged 80% since January and are down more than 97% over the past five years. The company's market capitalization has dropped from more than $8.8 billion to $271 million, far below what it spent on acquisitions, including the $3.9 billion Aphria deal, the $317 million Manitoba Harvest purchase, and the $300 million Sweetwater Brewing buyout. Now, the question among investors is whether TLRY stock will bounce back next year or crash further, especially now that it has announced a big acquisition of Carlsberg’s brands in Canada?",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/18/will-tilray-brands-stock-rebound-in-2027-after-buying-carlsbergs-canadian-brands/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:362a6eb5d5d9569f",
+      "titleEn": "Netflix stock nears a death cross as analysts slash price targets for 2027",
+      "summaryEn": "Netflix stock has plunged over the past few months, falling from its all-time high of $134.60 in June 2025 to $60.48. The shares are down more than 55% from that peak and are about to form a death cross, a pattern that points to more downside in 2027 as revenue growth slows. Technicals suggest that the NFLX stock has more downside to go. On the weekly chart, we see that the spread between the 50-week and 200-week Exponential Moving Averages (EMA) has continued to narrow. The 50-EMA is at $77.37, while the 200-EMA is at $75.77. A full crossover will confirm a death cross pattern, which is one of the riskiest signs in technical analysis. The stock is also hovering along the 61.8% Fibonacci Retracement level. This tool is drawn by connecting the lowest level in 2022 and the highest point this year. In most cases, rebounds tends to happen in this retracement level.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/18/netflix-stock-nears-a-death-cross-as-analysts-slash-price-targets-for-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:98a49c8134b1b9a1",
+      "titleEn": "Robinhood stock analysis: good fundamentals, but technicals point to a drop to $50",
+      "summaryEn": "Robinhood Markets stock has underperformed the broader market this year. The shares have fallen more than 37% since January and over 40% in the past 12 months. They are also down more than 50% from their all-time high, with the company's market capitalization shrinking from $132 billion to $65.2 billion. The retreat has come even as the company has reached several major milestones. HOOD stock has dropped sharply this year because of the ongoing crypto winter that has affected Bitcoin and most altcoins. Bitcoin has fallen by over 60% from its all-time high, while the market capitalization of all coins fell to $1.6 trillion. Robinhood is highly exposed to the crypto industry in two main ways. First, it has a platform that makes it possible for people to invest and trade cryptocurrencies. It also owns Bitpanda, the crypto exchange it acquired last year.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/18/robinhood-stock-analysis-good-fundamentals-but-technicals-point-to-a-drop-to-50/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b03449824d6dd09b",
+      "titleEn": "Big Tech faces a bruising week as TikTok, Google and Meta get hit with fresh fines",
+      "summaryEn": "Big Tech faced a fresh wave of regulatory pressure this week, with authorities on both sides of the Atlantic targeting social media addiction, child safety, artificial intelligence policies and digital advertising practices through record fines and tougher compliance requirements. The European Union on Thursday fined TikTok a record €1.91 billion ($2.04 billion) and ordered the video-sharing platform to change features regulators said encouraged addictive behaviour, particularly among younger users. The action followed a $1 billion settlement agreed by Google with the US Federal Trade Commission over child safety and AI features, and a €275 million penalty imposed on Meta by France's competition watchdog over its social media advertising business.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/18/big-tech-faces-a-bruising-week-as-tiktok-google-and-meta-get-hit-with-fresh-fines/",
+      "published": null
+    },
+    {
       "id": "stockanalysis:3d05b1ebb9fbd578",
       "titleEn": "SanDisk stock faces a reality check after a 39% price target cut",
-      "summaryEn": "SanDisk stock NASDAQ:SNDK came under pressure in extended trading on Thursday after Micron Technology's earnings reinforced concerns about the sustainability of the memory chip industry's profit growth. The flash memory specialist closed 4.93% higher at $96.55 before falling 4.2% to $92.50. Earlier on Thursday, Wells Fargo cut its price target on SanDisk by nearly 39% from $163 to $100, maintaining its Equal Weight rating. The revised target implies upside of just 3.6% from Thursday's close.",
+      "summaryEn": "SanDisk stock NASDAQ:SNDK came under pressure in extended trading on Thursday after Micron Technology's earnings reinforced concerns about the sustainability of the memory chip industry's profit growth. The flash memory specialist closed 4.93% higher at $96.55 before falling 4.2% to $92.50. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/18/sandisk-stock-faces-a-reality-check-after-a-39-price-target-cut/",
@@ -19,96 +109,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/18/why-microsoft-stock-is-becoming-a-wall-street-favourite-for-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f3964571021770b0",
-      "titleEn": "Micron's earnings expose a new risk for Samsung and SK Hynix stocks",
-      "summaryEn": "Samsung Electronics and SK Hynix stocks struggled for direction on Friday after US memory chipmaker Micron Technology reported record quarterly earnings but disappointed investors with its sales outlook. Both Korean stocks came under pressure in early trading, despite the Philadelphia Semiconductor Index surging 8.65% overnight. Micron had gained 7.24% during Thursday's trading session before falling more than 7% at one point after releasing its results. The subdued reaction in Seoul highlights a growing dilemma for memory chip investors. Demand remains exceptionally strong, but semiconductor companies are finding it increasingly difficult to exceed the expectations their success has created.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/18/micron-earnings-samsung-sk-hynix-stock-outlook/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:3c287f43d727b3ff",
-      "titleEn": "JPMorgan likes just two Magnificent 7 stocks for 2027",
-      "summaryEn": "JPMorgan is heading into 2027 with a surprisingly selective approach to investing in “Big Tech” following a brutal selloff in artificial intelligence (AI) stocks. Of the Magnificent Seven, only Microsoft (MSFT) and Meta Platforms (META) made the investment bank’s latest cross-sector list of top stock picks. More striking, however, is the omission of Nvidia (NVDA), even as the semiconductor giant has lost more than 48% from its October highs as of Wednesday’s close.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/18/jpmorgan-likes-just-two-magnificent-7-stocks-for-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:213efe057a2f1e49",
-      "titleEn": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in late-afternoon U.S. trading Thursday, recovering from Wednesday&#x27;s losses as the U.S. dollar retreats from a 21-month high and bargain hunters return to the precious metals market. Silver is outperforming gold amid a dramatic rebound in technology stocks and industrial commodities, despite rising Treasury yields and renewed inflation concerns stemming from escalating Middle East tensions. Spot gold was last trading at $3,693.20 an ounce, up $36.30, or 0.99%, while silver was trading at $43.370 an ounce, up $1.090, or 2.58%. The gold price in Canadian dollars was trading at C$5,339.81 an ounce and the silver price in Canadian dollars was trading at C$62.630 an ounce, up C$1.390, or 2.27%, at 4:39 p.m. ET. Thursday&#x27;s U.S. economic data presented a mixed picture of the world&#x27;s largest economy. Initial weekly jobless claims declined by 14,000 to 181,000 in the week ending December 12, significantly below economists&#x27; expectations for approximately 194,000 claims. The continued resilience of the U.S. labor market reinforces expectations for further Federal Reserve monetary policy tightening in early 2027. However, manufacturing activity in the Philadelphia Fed&#x27;s district expanded at a considerably slower pace in December, with the headline manufacturing index declining to 2.3 from 6.3 in November , its lowest reading since May. The employment index fell to 5.3 from 11.6, although the new orders index rebounded sharply to 21.5 from -0.4. Inflationary pressures moderated, with the prices paid index declining to 51.3 from 58.2 and the prices received index falling to 23.2 from 47.0.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:2d389f82bdd5e0be",
-      "titleEn": "Micron stock falls despite strong earnings, $68B revenue outlook and buyback",
-      "summaryEn": "Micron Technology (NASDAQ: MU) reported stronger-than-expected quarterly earnings and issued an upbeat revenue forecast on Thursday, supported by robust demand for memory chips used in artificial intelligence data centres. The company also announced a $36 billion increase in its share repurchase authorization, although its shares fell 6% in extended trading as investors weighed record profitability against concerns about the sustainability of memory prices. The largest US memory-chip maker expects revenue of $68 billion in the February quarter, at the midpoint of its guidance, compared with the FactSet consensus estimate of $67.4 billion.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/micron-stock-falls-despite-strong-earnings-68b-revenue-outlook-and-buyback/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:99f3e837f0281a11",
-      "titleEn": "Nike's revenue miss was just $80M: its real problem is much bigger",
-      "summaryEn": "Nike NKE shares are slipping in extended trading on Thursday after the footwear giant recorded $11.02 billion in Q2 revenue, down about 11% year-on-year and below the $11.1 billion consensus. However, the relatively modest revenue miss masks a much bigger problem – Nike is dismantling parts of the business that once made it a growth powerhouse without having adequately developed their replacements. Perhaps the most revealing figure behind Nike’s earnings disappointment was already indicated at its investor day last month.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/17/nikes-revenue-miss-was-just-80m-its-real-problem-is-much-bigger/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:15980c366e6294c1",
-      "titleEn": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge",
-      "summaryEn": "US stocks rallied sharply on Thursday, extending gains for a second consecutive session as technology and semiconductor shares rebounded from a prolonged selloff. The Nasdaq Composite jumped 4.16%, while the S&P 500 and Dow Jones Industrial Average gained 3.20% and 2.22%, respectively, as investors bought beaten-down stocks amid improving market sentiment. The rally followed weeks of pressure on equities from concerns over artificial intelligence spending, rising interest rates and heightened scrutiny of major technology companies.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/nasdaq-jumps-4-1-as-nvidia-leads-wall-street-rally-chip-stocks-surge/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:266fe0c5fa6d19f5",
-      "titleEn": "General Mills Puts One Team in Charge of Winning AI Shoppers",
-      "summaryEn": "General Mills is bringing marketing, sales and eCommerce together as it prepares for a grocery aisle that shoppers may navigate by talking to an artificial intelligence assistant. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Incoming General Mills CEO Dana McNabb told analysts Thursday (Dec. 17) during a second-quarter 2027 earnings call that putting these functions on one team would help the maker of Cheerios and Pillsbury compete as AI agents influence what goes into a shopping cart.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/general-mills-makes-one-team-responsible-winning-ai-shoppers/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f78d704861084da9",
-      "titleEn": "Nebius stock rises amid AI comeback, but technicals show the crash is not over",
-      "summaryEn": "Nebius Group stock has rebounded over the past few days, rising from this month's low of $76 to $102.45. The recovery has coincided with gains among other neocloud companies, including IREN and CoreWeave. Is this the start of a new bull run, or just a dead-cat bounce? Nebius Group is a top company in the neocloud industry, where it provides services to companies like Microsoft and Meta Platforms. Like other neocloud companies, its stock has been in a relentless bear market that has erased billions of dollars in value. Its valuation has plunged from over $70 billion to $30 billion today.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/nebius-stock-rises-amid-ai-comeback-but-technicals-show-the-crash-is-not-over/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b6100ef89c417152",
-      "titleEn": "Why is AMD stock rallying more than 10% on Thursday?",
-      "summaryEn": "AMD stock surged on Thursday as semiconductor shares rallied for a second day following reports that President Donald Trump told Chinese President Xi Jinping the US was willing to export more chips to China. AMD shares were up more than 10% by 2:38 p.m., while the Nasdaq climbed nearly 4% and the Philadelphia Semiconductor Index advanced about 7.5%, reflecting renewed investor appetite for chipmakers after recent market volatility. According to an account of the leaders' meeting published by Chinese state news agency Xinhua, Trump and Xi agreed to cooperate on chips during a private dinner at Trump's Doral resort near Miami.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/17/why-is-amd-stock-rallying-more-than-10-on-thursday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:960d0b0f943120ec",
-      "titleEn": "Investors shouldn't want to wait too long to buy gold in 2027 - Britannia Bullion",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - Global gold prices continue to consolidate around $3,700 an ounce ahead of the new year, and while it could take some time before the precious metal finds its feet again, one market analyst warned investors that waiting too long could be a major investment misstep. In his 2027 outlook, Matthew Jones, Co-founder and Precious Metals Analyst at Britannia Bullion, said he expects gold prices to rally between 14% and 23% from their early December levels, with the bulk of those gains coming in the second half of the year.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-17/investors-shouldnt-want-wait-too-long-buy-gold-2027-britannia-bullion",
       "published": null
     }
   ]
