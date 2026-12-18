@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-18T04:06:09.891673Z",
+  "generatedAt": "2026-12-18T10:29:10.012326Z",
   "sourceCount": 1,
-  "count": 10,
+  "count": 12,
   "items": [
+    {
+      "id": "stockanalysis:3d05b1ebb9fbd578",
+      "titleEn": "SanDisk stock faces a reality check after a 39% price target cut",
+      "summaryEn": "SanDisk stock NASDAQ:SNDK came under pressure in extended trading on Thursday after Micron Technology's earnings reinforced concerns about the sustainability of the memory chip industry's profit growth. The flash memory specialist closed 4.93% higher at $96.55 before falling 4.2% to $92.50. Earlier on Thursday, Wells Fargo cut its price target on SanDisk by nearly 39% from $163 to $100, maintaining its Equal Weight rating. The revised target implies upside of just 3.6% from Thursday's close.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/18/sandisk-stock-faces-a-reality-check-after-a-39-price-target-cut/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:4a55ca423fd3d1d9",
+      "titleEn": "Why Microsoft stock is becoming a Wall Street favourite for 2027",
+      "summaryEn": "Software stocks could face a difficult start to 2027, with analysts warning that upcoming earnings reports may disappoint investors as enterprise technology budgets come under pressure. Microsoft, however, is emerging as a potential exception, supported by strong cloud demand, expanding artificial intelligence offerings and growing cybersecurity opportunities. Morgan Stanley analyst Adam Wood on Thursday warned of a “real risk of disappointment” when software companies report December-quarter results and provide forward guidance that could reflect more cautious enterprise spending.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/18/why-microsoft-stock-is-becoming-a-wall-street-favourite-for-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f3964571021770b0",
+      "titleEn": "Micron's earnings expose a new risk for Samsung and SK Hynix stocks",
+      "summaryEn": "Samsung Electronics and SK Hynix stocks struggled for direction on Friday after US memory chipmaker Micron Technology reported record quarterly earnings but disappointed investors with its sales outlook. Both Korean stocks came under pressure in early trading, despite the Philadelphia Semiconductor Index surging 8.65% overnight. Micron had gained 7.24% during Thursday's trading session before falling more than 7% at one point after releasing its results. The subdued reaction in Seoul highlights a growing dilemma for memory chip investors. Demand remains exceptionally strong, but semiconductor companies are finding it increasingly difficult to exceed the expectations their success has created.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/18/micron-earnings-samsung-sk-hynix-stock-outlook/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:3c287f43d727b3ff",
+      "titleEn": "JPMorgan likes just two Magnificent 7 stocks for 2027",
+      "summaryEn": "JPMorgan is heading into 2027 with a surprisingly selective approach to investing in “Big Tech” following a brutal selloff in artificial intelligence (AI) stocks. Of the Magnificent Seven, only Microsoft (MSFT) and Meta Platforms (META) made the investment bank’s latest cross-sector list of top stock picks. More striking, however, is the omission of Nvidia (NVDA), even as the semiconductor giant has lost more than 48% from its October highs as of Wednesday’s close.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/18/jpmorgan-likes-just-two-magnificent-7-stocks-for-2027/",
+      "published": null
+    },
     {
       "id": "stockanalysis:213efe057a2f1e49",
       "titleEn": "Gold and silver rebound as U.S. dollar eases, Wall Street surges despite elevated Treasury yields – Kitco PM Report",
@@ -73,24 +109,6 @@
       "source": "Stock Analysis",
       "topic": "CRYPTO",
       "link": "https://www.kitco.com/news/article/2026-12-17/investors-shouldnt-want-wait-too-long-buy-gold-2027-britannia-bullion",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b9fb2e59d5e5bfef",
-      "titleEn": "Gold could reach $5,000/oz in 2027, silver could reclaim $75/oz, but PGMs will remain under pressure – Heraeus",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – Gold has the potential to get close to this year’s all-time high next year, and if investors return to the precious metals complex, silver prices could nearly double from their recent lows, but platinum and palladium likely face consolidation or further declines in 2027, according to Heraeus Precious Metals. After the extraordinary rallies and subsequent corrections of 2026, analysts at the Swiss precious metal firm expect prices to remain volatile next year.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-17/gold-could-reach-5000oz-2027-silver-could-reclaim-75oz-pgms-will-remain",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:fdc605816318d596",
-      "titleEn": "Alphabet stock rebounds as Gemini launch offsets concerns over AI spending slowdown",
-      "summaryEn": "Alphabet GOOGL shares rose on Thursday, extending a rebound after the stock touched a 52-week low earlier this week, as a broader recovery in technology stocks and the launch of a new artificial intelligence cybersecurity model lifted sentiment. The shares gained 5% on Thursday, following a rally that ended a six-session losing streak in the previous session. At one point on Wednesday, Alphabet shares were heading towards their lowest closing level since October 24, 2025.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/17/alphabet-stock-rebounds-as-gemini-launch-offsets-concerns-over-ai-spending-slowdown/",
       "published": null
     }
   ]
