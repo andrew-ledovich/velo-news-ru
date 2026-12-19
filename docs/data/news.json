@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T23:53:33.902979Z",
+  "generatedAt": "2026-12-19T02:57:55.616090Z",
   "sourceCount": 1,
-  "count": 6,
+  "count": 5,
   "items": [
     {
       "id": "stockanalysis:c1cce168ae0c525c",
@@ -24,7 +24,7 @@
     {
       "id": "stockanalysis:5456acf34b5532ca",
       "titleEn": "Why are Intel and AMD stocks falling on Friday?",
-      "summaryEn": null,
+      "summaryEn": "Intel and AMD stocks opened lower on Friday as a Micron Technology-led selloff swept through the semiconductor sector, erasing part of the chipmakers' sharp gains from the previous session. Intel also faced additional pressure from analysts cutting their price targets, with concerns over PC demand, profitability and the pace of progress in its foundry business weighing on sentiment. Intel INTC shares fell about 4% by 10 am, while AMD traded more than 2% lower even as Micron's shares fell over 10% .",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/18/why-are-intel-and-amd-stocks-falling-on-friday/",
@@ -33,7 +33,7 @@
     {
       "id": "stockanalysis:55a503bec2f60788",
       "titleEn": "JPMorgan names Palantir, Shopify, Cloudflare top growth stocks for 2027",
-      "summaryEn": null,
+      "summaryEn": "JPMorgan analysts are highly bullish on the stock market as we enter 2027. The overall target for the S&P 500 Index is 8,200, much higher than where it is today. The bank has identified a list of several growth stocks that will likely do well next year, including companies like Palantir Technologies (PLTR), Cloudflare (NET), and Shopify (SHOP). Others in its list include names like Carvana, Intuitive Surgery, and Mastercard. JPMorgan is long Palantir Technologies with a price target of $262, representing a 35% surge from the current $194. This bullish view aligns with that of other companies, who expect the shares to continue rising. The average estimate among analysts is $216, with Bernstein’s Peter Weed having the most bullish outlook with a target of $274. Palantir’s business is doing well this year, with its US revenue soaring by 119%to $1.94 billion in the last quarter. Notably, its US commercial revenue of $984 million was higher than the government revenue of $953. It was the first time that this happened and is a sign that its growth is accelerating.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/18/jpmorgan-names-palantir-shopify-cloudflare-top-growth-stocks-for-2027/",
@@ -46,15 +46,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-18/gold-price-slides-session-low-3630oz-after-final-consumer-sentiment-rises",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ea7f93d908860c98",
-      "titleEn": "VOO ETF: S&amp;P 500 forms bullish pattern ahead of quadruple witching",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/18/voo-etf-sp-500-forms-bullish-pattern-ahead-of-quadruple-witching/",
       "published": null
     }
   ]
