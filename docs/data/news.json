@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T08:52:13.082341Z",
+  "generatedAt": "2026-12-19T14:47:21.855491Z",
   "sourceCount": 1,
-  "count": 6,
+  "count": 5,
   "items": [
     {
       "id": "stockanalysis:1ac879b042a2b014",
@@ -46,15 +46,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/18/jpmorgan-names-palantir-shopify-cloudflare-top-growth-stocks-for-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:363b04aee875d101",
-      "titleEn": "Gold price slides to session low $3,630/oz after final Consumer Sentiment rises to 56.4, inflation expectations drop",
-      "summaryEn": "(Kitco News) - The gold market is trading at session lows after the latest data showed consumer sentiment in the U.S. improving more than expected, while inflation expectations ticked lower. The University of Michigan announced on Friday that the final reading of its Consumer Sentiment survey for December was 56.4. The data was better than expectations, as the consensus forecast of economists called for a reading of 55.8, and it was also higher than the preliminary reading of 55.7. November’s final reading was 51.5. “Consumer sentiment lifted for the second consecutive month, rising about five index points from November with increases seen across groups by income, education, homeownership, and geographic region,” said Surveys of Consumers Director Joanne Hsu in the report. “Overall sentiment is still subdued, remaining below February 2026 just prior to the Iran conflict. Expectations for business conditions improved in December: for the first time this year, consumers expressing uncertainty over year-ahead expected business conditions outnumber those expecting poor conditions ahead. Still, consumers are hardly sanguine: only 8% expect good times in the year ahead for business conditions, unchanged from last month and down from 16% in February.”",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-18/gold-price-slides-session-low-3630oz-after-final-consumer-sentiment-rises",
       "published": null
     }
   ]
