@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T05:25:07.796623Z",
+  "generatedAt": "2026-12-20T10:58:23.044294Z",
   "sourceCount": 1,
-  "count": 4,
+  "count": 3,
   "items": [
     {
       "id": "stockanalysis:1ac879b042a2b014",
@@ -28,15 +28,6 @@
       "source": "Stock Analysis",
       "topic": "CRYPTO",
       "link": "https://www.kitco.com/news/article/2026-12-18/gold-could-return-5000-2027-pent-demand-unleashed-everbanks-gaffney",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:5456acf34b5532ca",
-      "titleEn": "Why are Intel and AMD stocks falling on Friday?",
-      "summaryEn": "Intel and AMD stocks opened lower on Friday as a Micron Technology-led selloff swept through the semiconductor sector, erasing part of the chipmakers' sharp gains from the previous session. Intel also faced additional pressure from analysts cutting their price targets, with concerns over PC demand, profitability and the pace of progress in its foundry business weighing on sentiment. Intel INTC shares fell about 4% by 10 am, while AMD traded more than 2% lower even as Micron's shares fell over 10% .",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/18/why-are-intel-and-amd-stocks-falling-on-friday/",
       "published": null
     }
   ]
