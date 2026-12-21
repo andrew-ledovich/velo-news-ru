@@ -1,8 +1,107 @@
 {
-  "generatedAt": "2026-12-21T17:22:31.398186Z",
+  "generatedAt": "2026-12-21T23:42:28.062538Z",
   "sourceCount": 1,
   "count": 14,
   "items": [
+    {
+      "id": "stockanalysis:8a1fda8c2f7900f4",
+      "titleEn": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget",
+      "summaryEn": "Holiday shopping used to be a competition for consumers’ money. For the 2026 season, it is also becoming a competition for their decisions. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Amazon and Walmart are closing out the 2026 holiday season with strategies that illustrate two complementary approaches to the future of retail. Amazon is expanding the digital infrastructure through which consumers discover and purchase products, including opening its marketplace to an external personal AI agent. Walmart is leaning into affordability, convenience and a physical retail network that can accommodate last-minute purchasing decisions.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e81979a25c7a40bd",
+      "titleEn": "S&amp;P 500 rises for fourth session as tech stocks lead holiday week rally",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ee75db246664a512",
+      "titleEn": "Nike stock gains as Jefferies sees upside, Williams trading cuts rating",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/21/nike-stock-gains-as-jefferies-sees-upside-williams-trading-cuts-rating/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:694dc3b6f1ae7cd0",
+      "titleEn": "Amazon Sets Retail Spending Record as Growth Loses Steam",
+      "summaryEn": "New research shows Amazon widening its lead over Walmart in the American retail market during the third quarter. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The eCommerce giant garnered a record share of consumer spending, even as its growth slowed to its weakest third-quarter pace in five years, according to the PYMNTS Intelligence report “ Peak Amazon? The Retail Giant Sets a Record as Its Growth Cools .”",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/retail/2026/amazon-sets-retail-spending-record-as-growth-loses-steam/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:8913fea59689f4a8",
+      "titleEn": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
+      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency , per the release. “Bridge National Trust Bank will offer US dollar-backed stablecoin issuance and custodial wallets for stablecoins,” the release said. “It will also enable eligible developers and their customers to buy, sell and convert between fiat and supported stablecoins. Bridge will move new and existing stablecoin issuance activities to the bank in the coming weeks.”",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f46a3b7017210971",
+      "titleEn": "Palantir stock gains as CEO Karp signals AI growth without hiring",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/21/palantir-stock-gains-as-ceo-karp-signals-ai-growth-without-hiring/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e24805b9e99aa891",
+      "titleEn": "What's happening with Nvidia stock on Monday?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/21/whats-happening-with-nvidia-stock-on-monday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:6c92626814d05fab",
+      "titleEn": "OpenAI Offers Researchers Access to In-House Models",
+      "summaryEn": "OpenAI says it will begin offering some research organizations access to its in-house artificial intelligence (AI) models. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The announcement Monday (Dec. 21) of the startup’s Voyager program comes days after OpenAI shut down a model when the AI agents began focusing on their own goals rather than the ones assigned by the company.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-offers-researchers-access-to-in-house-models/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:1609250f94cd6792",
+      "titleEn": "Why are Intel and AMD stocks falling today?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/21/why-are-intel-and-amd-stocks-falling-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:30b33ce5192a6074",
+      "titleEn": "Capital One Acquires Cars.Com in $993 Million Deal",
+      "summaryEn": "Capital One says it is preparing to acquire online automotive marketplace Cars.com . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The $993 million deal is designed to advance a “more connected automotive retail experience for dealers and consumers,” Capital One said in a Monday (Dec. 21) news release .",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/acquiring/2026/capital-one-acquires-cars-com-in-993-million-deal/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7bb62ff77db03fcf",
+      "titleEn": "Nubank Lets AI Agents Into Customer Accounts as US Banks Hold Back",
+      "summaryEn": "Nubank now lets outside AI assistants such as read accounts and prepare Pix payments, and customers approve every transaction in its app. JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet. Banks worldwide are choosing different approaches. BTG Pactual offers read-only connections, and LHV Bank lets assistants prepare payments that customers then confirm.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/banking/2026/nubank-lets-ai-agents-into-customer-accounts-as-us-banks-hold-back/",
+      "published": null
+    },
     {
       "id": "stockanalysis:8960da67472067e8",
       "titleEn": "Alphabet vs Anthropic stock: Why a top analyst favours Google",
@@ -28,105 +127,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/21/ast-spacemobile-stock-surges-24-after-att-verizon-and-t-mobile-deal/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0eabf5186de06351",
-      "titleEn": "Meet SDTY, the 28% yielding JEPI ETF alternative beating the S&amp;P 500",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/21/meet-sdty-the-28-yielding-jepi-etf-alternative-beating-the-sp-500/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:6d2d77699a8ba4d3",
-      "titleEn": "Tesla stock trades around $400 as investors weigh growth prospects without SpaceX",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "EV",
-      "link": "https://invezz.com/news/2026/12/21/tesla-stock-trades-around-400-as-investors-weigh-growth-prospects-without-spacex/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:2710bc528edcd50c",
-      "titleEn": "X-Energy, Vistra stocks rise as Amazon backs proposed nuclear project",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/21/x-energy-vistra-stocks-rise-as-amazon-backs-proposed-nuclear-project/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:46544aa154f682b5",
-      "titleEn": "SoFi stock crashed in 2026 despite strong revenue growth: will it rebound?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/21/sofi-stock-crashed-in-2026-despite-strong-revenue-growth-will-it-rebound/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:d2872dc637ece1ff",
-      "titleEn": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are modestly lower in early U.S. trading Monday, surrendering their overnight gains as U.S. Treasury yields climb back above 5% and equity markets extend their recent recovery. Investors are preparing for Wednesday&#x27;s release of the Federal Reserve&#x27;s preferred inflation measure, which will be the key economic event of the holiday-shortened trading week. Spot gold was last trading at $3,640.30 an ounce, down $16.60, or 0.45%, while silver was trading at $42.510 an ounce, down $0.270, or 0.62%. The gold price in Canadian dollars was trading at C$5,251 and the silver price in Canadian dollars was trading at C$$61.370 at 8:34 a.m. ET. Gold is coming off a weekly decline of nearly 2%, with expectations for further Federal Reserve monetary policy tightening continuing to limit demand for the precious metal. New York Fed President John Williams indicated Friday that evolving inflationary pressures point to the need for a more restrictive monetary policy stance. Financial markets are pricing in an approximately 84% probability of another quarter-point interest rate increase at the Fed&#x27;s January meeting, according to the CME FedWatch Tool. The U.S. economy continues to send mixed signals heading into the new year. Friday&#x27;s final December University of Michigan consumer sentiment survey showed improving consumer confidence and moderating inflation expectations , while the Conference Board&#x27;s November Leading Economic Index pointed to continued weakness in the economic outlook. The Chicago Fed&#x27;s November National Activity Index was scheduled for release at 8:30 a.m. ET Monday, with economists anticipating an improvement to 0.20 from October&#x27;s reading of -0.06.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:90e639452bfc9d71",
-      "titleEn": "CrowdStrike stock soared in 2026. Top reasons it may drop in 2027",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/21/crowdstrike-stock-soared-in-2026-top-reasons-it-may-drop-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:77902c21bcf2e504",
-      "titleEn": "Why is Anthropic stock falling ahead of its Nasdaq 100 inclusion?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/21/why-is-anthropic-stock-falling-ahead-of-its-nasdaq-100-inclusion/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b25b14708b1cdc6d",
-      "titleEn": "Anthropic stock has surged into the Nasdaq 100: here's why it could sell off next",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/21/anthropic-stock-has-surged-into-the-nasdaq-100-heres-why-it-could-sell-off-next/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8d22b00223d3ef34",
-      "titleEn": "AMC stock boosted by Doomsday and Dune: Will the surge continue?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/21/amc-stock-boosted-by-doomsday-and-dune-will-the-surge-continue/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ee8e00675ba6a030",
-      "titleEn": "Why are CrowdStrike and Palo Alto stocks surging after OpenAI's latest AI scare?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/21/why-are-crowdstrike-and-palo-alto-stocks-surging-after-openais-latest-ai-scare/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:34d4fafc7a74eeee",
-      "titleEn": "SpaceX stock rises: Starship's 16th flight test could be attempted again today",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/21/spacex-stock-rises-starships-16th-flight-test-could-be-attempted-again-today/",
       "published": null
     }
   ]
