@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-20T22:50:11.205375Z",
+  "generatedAt": "2026-12-21T01:40:17.363688Z",
   "sourceCount": 1,
-  "count": 3,
+  "count": 4,
   "items": [
+    {
+      "id": "stockanalysis:7cbf241d4e9ddc70",
+      "titleEn": "Amazon Taps Zipline to Scale Drone Deliveries in 2027",
+      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Zipline will make deliveries from Amazon Now and select Same-Day Delivery locations, which are Amazon’s smaller-footprint locations, while Amazon will continue to operate Prime Air drone delivery from its Same-Day Delivery and larger fulfillment sites, according to the release. The Zipline agreement complements the momentum of Prime Air, which now offers drone delivery in 13 states, has delivered hundreds of thousands of packages by drone this year and has the capacity to deliver millions per year, the release said.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/delivery/2026/amazon-taps-zipline-to-scale-drone-deliveries-in-2027/",
+      "published": null
+    },
     {
       "id": "stockanalysis:1ac879b042a2b014",
       "titleEn": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report",
