@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-21T01:40:17.363688Z",
+  "generatedAt": "2026-12-21T07:52:24.194977Z",
   "sourceCount": 1,
-  "count": 4,
+  "count": 5,
   "items": [
+    {
+      "id": "stockanalysis:22f72565afc15333",
+      "titleEn": "Top 4 ASX 200 stocks to watch in 2027: Qantas, Commonwealth Bank, Macquarie, BHP",
+      "summaryEn": "The ASX 200 Index moved sideways in 2026 as the Reserve Bank of Australia (RBA) delivered several interest rate hikes. It was trading at 8,853 on Monday, a few points below the all-time high of 9,323. This article looks at some of the top shares to watch next year, including companies like Qantas, Commonwealth Bank (CBA), BHP Group, and Macquarie Group Qantas Airways stock has bounced back in the past few months, moving from $8.04 in October to the current $9.75. The stock will be in the spotlight next year because it has already formed a golden cross pattern, which happens when the 50-day and 200-day Exponential Moving Averages (EMA) cross each other. That pattern suggests that the stock will do well during the year. Further, the stock will benefit from the ongoing jet fuel prices. Data compiled by IATA shows that the average jet fuel price was at $311, down by 18.5% from a month earlier. This retreat will likely continue if the US-Iran war ends.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/21/top-4-asx-200-stocks-to-watch-in-2027-qantas-commonwealth-bank-macquarie-bhp/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ca289377317c7113",
+      "titleEn": "Why is SoftBank stock soaring over 8% on Monday?",
+      "summaryEn": "SoftBank Group shares surged more than 8% in Tokyo on Monday as a recovery in US technology stocks and renewed enthusiasm for artificial intelligence investments extended the Japanese conglomerate's rally. The stock rose 8.3% in morning trading, after a 27.5% gain last week . That put SoftBank roughly 73% above its November low of 2,652 yen, although it remained nearly 50% below its June record. The rebound comes despite fresh reports that OpenAI, one of SoftBank's largest investments, faces tougher financing conditions as lenders grow concerned about its ability to fund expansion.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/21/why-is-softbank-stock-soaring-over-8-on-monday/",
+      "published": null
+    },
     {
       "id": "stockanalysis:7cbf241d4e9ddc70",
       "titleEn": "Amazon Taps Zipline to Scale Drone Deliveries in 2027",
@@ -28,15 +46,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:47daf08b75c01b65",
-      "titleEn": "Gold could return to $5,000 in 2027 as pent-up demand is unleashed – EverBank's Gaffney",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - The gold market faces an uphill battle in the first half of the year; however, according to one fund manager, the precious metal could regain much of its lost ground in the second half of 2027 after the Federal Reserve’s tightening cycle runs its course. In a recent interview with Kitco News, Chris Gaffney, President of World Markets at EverBank, said that although higher interest rates and a stronger U.S. dollar will continue to create headwinds for gold through the first half of the year, he sees limited downside for the precious metal as many of the worst-case monetary policy scenarios have already been priced into the market.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-18/gold-could-return-5000-2027-pent-demand-unleashed-everbanks-gaffney",
       "published": null
     }
   ]
