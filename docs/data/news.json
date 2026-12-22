@@ -1,141 +1,159 @@
 {
-  "generatedAt": "2026-12-22T11:34:26.312531Z",
+  "generatedAt": "2026-12-22T18:15:06.583099Z",
   "sourceCount": 1,
-  "count": 15,
+  "count": 17,
   "items": [
     {
-      "id": "stockanalysis:19ce08cce19b66b9",
-      "titleEn": "Anthropic, OpenAI and Chinese labs launch new models as AI race intensifies",
-      "summaryEn": "The artificial intelligence race continues as leading US and Chinese AI labs unveiled new models this week. United States' Anthropic and OpenAI and China's Moonshot AI and Tencent announced new models as the industry evolves rapidly despite concerns over safety standards. The launches also highlight how American and Chinese AI companies are taking different directions with respect to their development in the industry.",
+      "id": "stockanalysis:8b2a93d9d9a70fd1",
+      "titleEn": "CoreWeave shares slide after stark warning: 'company could go bankrupt'",
+      "summaryEn": "CoreWeave shares are tumbling on Tuesday as investors reassess the risks surrounding the AI cloud provider's debt-heavy expansion. CRWV stock was down around 6.5% in midday trading, extending losses after the company was removed from the Nasdaq-100 index on Monday. The decline comes despite a recent rally and a fresh price-target increase from Cantor Fitzgerald.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/anthropic-openai-and-chinese-labs-launch-new-models-as-ai-race-intensifies/",
+      "link": "https://invezz.com/news/2026/12/22/coreweave-shares-slide-after-stark-warning-company-could-go-bankrupt/",
       "published": null
     },
     {
-      "id": "stockanalysis:727190a58b206a51",
-      "titleEn": "Why is Reckitt Benckiser stock crashing 7% today?",
-      "summaryEn": "Reckitt Benckiser stock fell around 7% in early London trading on Tuesday after the consumer goods group lowered its annual sales growth forecast for the second time in less than two months. The owner of Dettol, Durex and Nurofen warned that tighter restrictions on online marketing in China had disrupted its ability to reach consumers, threatening sales in one of its most important growth markets. Although Reckitt maintained its full-year profitability guidance, the latest warning raises questions about chief executive Kris Licht's ability to deliver consistent revenue growth heading into 2027.",
+      "id": "stockanalysis:9cc613ec36524f3c",
+      "titleEn": "What's driven Xerox stock higher and can it retain gains?",
+      "summaryEn": "Xerox Holdings XRX shares opened higher on Tuesday morning as investors continued betting on an unlikely beneficiary of the growing cybersecurity threat – the humble office printer. While XRX has since surrendered its entire intraday gains, unusually high short interest suggests the volatility could persist heading into 2027. Despite the recent rally, however, Xerox stock remains down some 70% versus its year-to-date high of $3.62 in mid-September.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/why-is-reckitt-benckiser-stock-crashing-7-today/",
+      "link": "https://invezz.com/news/2026/12/22/whats-driven-xerox-stock-higher-and-can-it-retain-gains/",
       "published": null
     },
     {
-      "id": "stockanalysis:adf517ea0b44f28e",
-      "titleEn": "ASML stock falls nearly 3% as US chip export curbs threaten China sales",
-      "summaryEn": "Shares of Dutch semiconductor equipment giant ASML fell close to 3% in Amsterdam on Tuesday after the US Congress passed legislation tightening export controls on advanced chipmaking equipment, raising concerns over the company's ability to sell and service machines in China. The US House of Representatives passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously approved the package. The overwhelming support gives Congress a veto-proof majority, potentially allowing lawmakers to override a presidential veto.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/asml-stock-falls-nearly-3-as-us-chip-export-curbs-threaten-china-sales/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0f1eadb790405e27",
-      "titleEn": "Micron stock faces another setback as analyst slashes price target by $300",
-      "summaryEn": "Micron Technology stock NASDAQ:MU extended their post-earnings decline on Monday after Argus Research became the latest brokerage to slash its price target on the memory chipmaker. Analyst Jim Kelleher lowered his target from $1,500 to $1,200, a reduction of 20%, while maintaining his Buy rating. Micron closed 0.8% lower at $800, following Friday's 6.22% decline. The stock remains approximately 36% below its 52-week high of $1,255.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/micron-stock-faces-another-setback-as-analyst-slashes-price-target-by-300/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:d8ba493f72c7e413",
-      "titleEn": "Intel stock: could Nvidia's China crisis unlock a $20 billion windfall?",
-      "summaryEn": "Intel has reportedly secured purchase commitments for more than two million artificial intelligence chips from Chinese technology companies, potentially opening a market worth more than $20 billion as rival Nvidia faces regulatory troubles. ByteDance, Alibaba and Tencent are among the prospective customers for Intel's Crescent Island accelerators, citing people familiar with the matter. Intel stock NASDAQ:INTC closed Monday at $59.20 , up 0.7%, before news of the commitments emerged.",
+      "id": "stockanalysis:7c9efb757f595548",
+      "titleEn": "Why Oracle shares are falling on Tuesday?",
+      "summaryEn": "Oracle shares are falling on Tuesday as renewed concerns about the sustainability of AI infrastructure spending weigh on technology stocks. ORCL stock was down around 3.8% in midday trading, extending pressure on a company that has increasingly tied its growth prospects to AI data centres. The wider technology sector was also weak, with semiconductor shares slumping after fresh US export-control legislation targeting China's access to advanced chips.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/intel-stock-could-nvidias-china-crisis-unlock-a-20-billion-windfall/",
+      "link": "https://invezz.com/news/2026/12/22/why-oracle-shares-are-falling-on-tuesday/",
       "published": null
     },
     {
-      "id": "stockanalysis:f39c8d7a570a1de4",
-      "titleEn": "Top 4 DAX stocks to watch in 2027: SAP, Deutsche Bank, Siemens Energy, Rheinmetall",
-      "summaryEn": "The German DAX Index has moved sideways in the past few months, ending the strong momentum it had earlier this year. It was trading at 25,785 on Tuesday, a few points below the year-to-date high of 26,957. This article highlights some of the top constituents to watch next year, including SAP, Deutsche Bank, Siemens Energy, and Rheinmetall. SAP, the biggest software company in Europe, has come under pressure in the past few months. It has slipped by over 33% from its highest point in 2025. The company is investing aggressively in the artificial intelligence industry. It is also integrating AI into its operations, which explains why it is planning to lay off about 10,000 workers , representing 9% of its total workforce.",
+      "id": "stockanalysis:973aef26f8847939",
+      "titleEn": "Why is Tesla stock falling despite Europe sales growth?",
+      "summaryEn": "Tesla stock fell on Tuesday despite strong November sales growth in Europe and the UK, as investors weighed the electric-vehicle maker's improving regional performance against broader concerns about deliveries and its future growth drivers. Meanwhile, Piper Sandler raised its price target on Tesla to $490 from $475, maintaining an Overweight rating. The brokerage cited an improved regional sales mix and a more favorable margin outlook, even as it lowered its near-term delivery forecast.",
       "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/top-4-dax-stocks-to-watch-in-2027-sap-deutsche-bank-siemens-energy-rheinmetall/",
+      "topic": "EV",
+      "link": "https://invezz.com/news/2026/12/22/why-is-tesla-stock-falling-despite-europe-sales-growth/",
       "published": null
     },
     {
-      "id": "stockanalysis:1b0d076a5fc1ffd3",
-      "titleEn": "Why are Samsung and SK Hynix stocks plunging over 4% today?",
-      "summaryEn": "Samsung Electronics and SK Hynix stocks fell sharply on Tuesday after the US Congress approved sweeping legislation tightening China's access to advanced semiconductors and chipmaking equipment. Samsung was down 3.3% and SK Hynix had dropped 4.5%, while South Korea's benchmark KOSPI fell 1.7% to 5,198.18. The declines followed Monday's gains, when Samsung rose 4.21% to 185,600 won and SK Hynix advanced 1.8% to 1,247,000 won.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/why-are-samsung-and-sk-hynix-stocks-plunging-over-4-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:09711531b47252a4",
-      "titleEn": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%, Wall Street extends rally – Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in late-afternoon U.S. trading Monday, extending Friday&#x27;s losses as the yield on the benchmark 10-year U.S. Treasury note climbs above 5% and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals despite a modest retreat in the U.S. dollar. Investors are positioning themselves ahead of Wednesday&#x27;s key U.S. inflation data, while equity markets extended their recent recovery. Spot gold was last trading at $3,617.10 an ounce, down $39.80, or 1.09%, while silver was trading at $41.980 an ounce, down $0.790, or 1.86%. The gold price in Canadian dollars was trading at C$5,198.40 and the silver price in Canadian dollars was trading at C$60.340 at 5:12 p.m. ET. The latest U.S. economic data pointed to weakening economic momentum heading into the final month of 2026. The Chicago Fed&#x27;s National Activity Index declined to -0.15 in November from a revised reading of 0.00 in October, indicating that the U.S. economy was growing at a below-trend pace last month. Production-related indicators contributed -0.12 to the index, compared with -0.05 in October, while employment-related indicators also turned negative. Personal consumption and housing was the only one of the four major categories to register an improvement, although its overall contribution remained negative. Monday&#x27;s economic release follows Friday&#x27;s mixed U.S. data, which showed improving consumer sentiment and moderating household inflation expectations, but further deterioration in the Conference Board&#x27;s Leading Economic Index. Evidence of slowing economic growth has yet to significantly undermine expectations for additional Federal Reserve monetary policy tightening in early 2027.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:45c8d4e59f511b0e",
-      "titleEn": "Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing – ING",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – Gold and silver prices will spend the early months of 2027 in consolidation mode, but the precious metals will steqadily gain momentum as the year progresses, and once market participants see Fed rate cuts on the horizon, prices will surge higher later in the year, according to commodity strategists at ING. After commodities markets were buffeted by kinetic and trade wars, regional and global supply constraints, tariffs and extreme price volatility in 2026, the Dutch banking giant is predicting a return to normalcy in 2027, albeit a fragile one.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-21/gold-will-reach-4500oz-silver-54oz-q4-2027-markets-price-fed-easing-ing",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8a1fda8c2f7900f4",
-      "titleEn": "Amazon Targets Shopping Decisions While Walmart Eyes the Household Budget",
-      "summaryEn": "Holiday shopping used to be a competition for consumers’ money. For the 2026 season, it is also becoming a competition for their decisions. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Amazon and Walmart are closing out the 2026 holiday season with strategies that illustrate two complementary approaches to the future of retail. Amazon is expanding the digital infrastructure through which consumers discover and purchase products, including opening its marketplace to an external personal AI agent. Walmart is leaning into affordability, convenience and a physical retail network that can accommodate last-minute purchasing decisions.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e81979a25c7a40bd",
-      "titleEn": "S&amp;P 500 rises for fourth session as tech stocks lead holiday week rally",
-      "summaryEn": "Wall Street stocks rose on Monday as the S&P 500 and Nasdaq extended their winning streak to four sessions, with gains in megacap technology and growth stocks offsetting weakness in semiconductor shares. The S&P 500 advanced 0.66% to 7,349.16, while the Nasdaq Composite gained 0.52% to close at 25,017.28. The Dow Jones Industrial Average rose 225.20 points, or 0.45%, to settle at 49,799.83.",
+      "id": "stockanalysis:5bef60ce41ed5bab",
+      "titleEn": "Why US chip export restrictions are driving MP Materials stock higher?",
+      "summaryEn": "MP Materials (MP) shares are ripping higher on Tuesday morning as Washington’s latest push to tighten semiconductor export restrictions on China put an unlikely winner in the spotlight. While the proposed measures threaten to complicate business for American chipmakers, investors are betting Beijing’s potential retaliation could prove lucrative for the Nevada-headquartered rare earths specialist. MP stock traded as high as $39.58 this morning, extending a recovery from its recent 52-week low.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally/",
+      "link": "https://invezz.com/news/2026/12/22/why-us-chip-export-restrictions-are-driving-mp-materials-stock-higher/",
       "published": null
     },
     {
-      "id": "stockanalysis:ee75db246664a512",
-      "titleEn": "Nike stock gains as Jefferies sees upside, Williams trading cuts rating",
-      "summaryEn": "Nike NYSE:NKE stock gained more than 2% on Monday as investors weighed optimism about its running and outdoor businesses against growing concerns over the sportswear giant's turnaround. Jefferies maintained its Buy rating and $60 price target following a visit to Nike's Fifth Avenue flagship store in New York, highlighting opportunities to increase apparel sales alongside footwear. However, Williams Trading downgraded Nike to Sell from Hold, lowering its price target to $21 from $28, citing mounting headwinds that could threaten the company's fiscal 2027 targets.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/21/nike-stock-gains-as-jefferies-sees-upside-williams-trading-cuts-rating/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:694dc3b6f1ae7cd0",
-      "titleEn": "Amazon Sets Retail Spending Record as Growth Loses Steam",
-      "summaryEn": "New research shows Amazon widening its lead over Walmart in the American retail market during the third quarter. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The eCommerce giant garnered a record share of consumer spending, even as its growth slowed to its weakest third-quarter pace in five years, according to the PYMNTS Intelligence report “ Peak Amazon? The Retail Giant Sets a Record as Its Growth Cools .”",
+      "id": "stockanalysis:39274381532d18bd",
+      "titleEn": "Why Intel, AMD shares are tumbling on Tuesday?",
+      "summaryEn": "Intel and AMD shares are tumbling on Tuesday as a sweeping US export-control bill targeting China's access to advanced semiconductor technology triggered a sharp sell-off across the chip sector. Advanced Micro Devices shares fell around 8%, while INTC declined about 6% in morning trading. The broader market also remained under pressure with the Philadelphia Semiconductor Index dropping 6.2%, putting it on track for its steepest one-day decline since December 4.",
       "source": "Stock Analysis",
       "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/retail/2026/amazon-sets-retail-spending-record-as-growth-loses-steam/",
+      "link": "https://invezz.com/news/2026/12/22/why-intel-amd-shares-are-tumbling-on-tuesday/",
       "published": null
     },
     {
-      "id": "stockanalysis:8913fea59689f4a8",
-      "titleEn": "Stripe-Owned Bridge Gets OCC Clearance to Launch Bank",
-      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Bridge is now a federally chartered national trust bank under the supervision of the Office of the Comptroller of the Currency , per the release. “Bridge National Trust Bank will offer US dollar-backed stablecoin issuance and custodial wallets for stablecoins,” the release said. “It will also enable eligible developers and their customers to buy, sell and convert between fiat and supported stablecoins. Bridge will move new and existing stablecoin issuance activities to the bank in the coming weeks.”",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.pymnts.com/news/banking/2026/stripe-owned-bridge-gets-occ-clearance-launch-bank/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f46a3b7017210971",
-      "titleEn": "Palantir stock gains as CEO Karp signals AI growth without hiring",
-      "summaryEn": "Palantir Technologies (PLTR) stock gained around 2% on Monday as CEO Alex Karp expressed confidence in the company's artificial intelligence (AI) platform, highlighting shorter customer contracts and plans to expand operations without significantly increasing headcount. Karp's comments during the company's year-end employee address offered investors insight into Palantir's approach to scaling its business, maintaining operating efficiency and strengthening its competitive position as AI adoption expands. The company's strategy could help improve operating leverage if revenue continues to grow without a corresponding increase in employee costs.",
+      "id": "stockanalysis:bea7d74caa2c980f",
+      "titleEn": "Why is SpaceX stock falling on Tuesday?",
+      "summaryEn": "SpaceX stock fell at market open on Tuesday even as the company's latest Starship test flight approached a potentially historic milestone, while a major stock donation to American children through Trump Accounts added to the focus on the company. Shares of SpaceX SPCX were down close to 1.5% on Tuesday following Nasdaq's fall of over 1% as investors moved out of chip stocks following the US Senate and House passing a package of chip export control bills to stem sales of the country's most advanced AI chips to China following the Nvidia scandal. SpaceX currently does not manufacture chips on its own and relies heavily on Nvidia.",
       "source": "Stock Analysis",
       "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/21/palantir-stock-gains-as-ceo-karp-signals-ai-growth-without-hiring/",
+      "link": "https://invezz.com/news/2026/12/22/why-is-spacex-stock-falling-on-tuesday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f2371ed74de439fa",
+      "titleEn": "Top reasons why Delta Airlines stock is set to soar in 2027",
+      "summaryEn": "Delta Airlines stock did fairly well this year, even as the company faced substantial challenges after the US-Iran war that pushed jet fuel prices higher. It has jumped by 14.2% this year, beating the S&P 500, which rose by 5.8%. This article highlights why the stock may soar in the coming year. Technicals suggest that DAL shares are on the verge of a multi-month bullish breakout. It has formed a descending channel, which formed after a strong rally. As a result, this rebound is part of the bullish flag pattern. This pattern normally leads to a strong breakout, initially to the all-time high of $95.8. A move above that level will point to more gains, potentially to above $100. Other technicals point to more gains in the coming months. For one, it has remained above the 50-week and 200-week Exponential Moving Averages (EMA). Also, despite the recent weakness, the stock has remained above the Supertrend indicator.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/22/top-reasons-why-delta-airlines-stock-is-set-to-soar-in-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:8e43b53cc02167da",
+      "titleEn": "Spot gold price reclaims $3,600/oz after Consumer Confidence falls to 92.2",
+      "summaryEn": "(Kitco News) - Gold prices are paring their losses after the latest data showed a worsening picture of the attitudes of U.S. consumers this month. The Consumer Confidence Index fell to 92.2 in December, below economists’ consensus forecast for a 101.6 reading and also below the downwardly revised 102.4 print from November, the Conference Board announced on Tuesday. The Present Situation Index—based on consumers&#x27; assessment of current business and labor market conditions—fell by 11.4 points to 119.9, the report said. The Expectations Index—based on consumers&#x27; short-term outlook for income, business, and labor market conditions—fell by 9.2 points to 73.8. The survey period for this month&#x27;s preliminary results was December 1-16.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:537844adca81e8e9",
+      "titleEn": "This chipmaker is best positioned to navigate new US export restrictions",
+      "summaryEn": "Washington’s latest crackdown on semiconductor exports to China could give investors another reason to favour Broadcom AVGO heading into 2027. On Monday, the House of Representatives voted 331-0 to approve the Export Controls Modernization Act, sending the legislation to President Donald Trump for his signature. While tighter restrictions threaten to complicate international expansion for some of America’s biggest semiconductor companies, AVGO’s business model makes it particularly well-equipped to weather the regulatory storm.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/22/this-chipmaker-is-best-positioned-to-navigate-new-us-export-restrictions/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b89fd468564af8ff",
+      "titleEn": "Why Nvidia stock is down 5% on Tuesday?",
+      "summaryEn": "Nvidia shares are sliding on Tuesday as fresh US restrictions on semiconductor exports to China revived concerns about the chipmaker's business in the world's second-largest economy. NVDA stock opened 5% lower to $134.26, with losses spreading across the semiconductor sector. The decline comes after the chipmaker rallied for four straight sessions that included an 11.75% jump last Thursday.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/22/why-nvidia-stock-is-down-5-on-tuesday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:9737e47e7c4872fe",
+      "titleEn": "Astera Labs stock falls on China chip bill: Is a rebound ahead?",
+      "summaryEn": "Astera Labs' stock has seen a sharp reversal this week as investors assess the impact of the recently passed chip export control act. It dropped to $212.50 in extended hours, down sharply from this month’s high of $243. It also remains well below the year-to-date high of $499.60. So, will the stock continue falling or will it bounce back? ALAB stock dropped sharply after the US passed a package of export-control legislation aimed at limiting China’s access to advanced AI chips. The package was sent to the White House, where President Donald Trump is expected to sign it into law. This package is made up of three parts, including the AI Overwatch Act, the Chip Security Act, and Match Act. All these bills are aimed at tightening US controls of advanced chips and chipmaking equipment.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/astera-labs-stock-falls-on-china-chip-bill-is-a-rebound-ahead/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:4cef2fb46bfe0079",
+      "titleEn": "Gold breaks below $3,600, silver sheds 2.5% as Treasury yields climb, Fed rate hike bets persist – Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in early U.S. trading Tuesday, with gold falling below $3,600 an ounce to its lowest level in nearly three weeks as elevated Treasury yields and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. Silver is under even greater selling pressure, while technology stocks are tumbling following the passage of legislation tightening U.S. semiconductor export restrictions on China. Spot gold was last trading at $3,580.10 an ounce, down $37.60, or 1.04%, while silver was trading at $40.930 an ounce, down $1.050, or 2.49%. The gold price in Canadian dollars was trading at C$5,136.90 an ounce and the silver price in Canadian dollars was trading at C$58.560 an ounce at 8:38 a.m. ET. Financial markets continue to price in an approximately 85% probability of another quarter-point interest rate increase at the Federal Reserve&#x27;s January meeting, according to the CME FedWatch Tool. The U.S. central bank raised its benchmark interest rate to a range of 4.00% to 4.25% on December 9, and expectations for at least two additional rate increases in 2027 are keeping Treasury yields elevated and increasing the opportunity cost of holding non-yielding precious metals. Monday&#x27;s U.S. economic data pointed to deteriorating economic momentum, with the Chicago Fed&#x27;s National Activity Index declining to -0.15 in November from a revised reading of 0.00 in October. Investors are also assessing the Philadelphia Fed&#x27;s December Nonmanufacturing Business Outlook Survey, which was scheduled for release at 8:30 a.m. ET Tuesday.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:fb85bc9513d96d58",
+      "titleEn": "Anthropic expects AI self-improvement to arrive by mid-2027, raising safety concerns",
+      "summaryEn": "Anthropic expects artificial intelligence systems capable of improving themselves with limited human intervention to emerge as soon as next summer, said a Financial Times report, raising questions about the pace of AI development, safety oversight and the technology's potential economic impact. The San Francisco-based AI company has told employees in internal projections that recursive self-improvement (RSI) could produce models capable of performing work equivalent to white-collar jobs by the middle of 2027, the report said, citing people familiar with the targets. The development could accelerate advances in AI as companies increasingly use their own models to improve research, develop new systems and expand technological capabilities.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/anthropic-expects-ai-self-improvement-to-arrive-by-mid-2027-raising-safety-concerns/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:23bdcde840161c83",
+      "titleEn": "Why is Nebius stock falling despite $780 million Israel deal?",
+      "summaryEn": "Nebius shares fell around 4.32% in premarket trading on Tuesday despite announcing a $780 million agreement with the Israeli government. NBIS stock had already dropped 6.4% on Monday to close at $99.37, following a powerful five-session winning streak . Investors remain concerned about Nebius' substantial funding requirements amid renewed uncertainty surrounding the AI industry.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/why-is-nebius-stock-falling-despite-780-million-israel-deal/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e6776a55f0f4b042",
+      "titleEn": "Why Anthropic shares are down 3% in premarket trading on Tuesday?",
+      "summaryEn": "Anthropic shares remained under pressure in premarket trading on Tuesday after falling sharply in the previous session. ANT stock closed Monday down 4.24% at $148.50 after falling as much as 11.2% intraday. It subsequently slipped close to 3% ahead of the bell, further extending its losses. The decline comes amid growing criticism of Anthropic's decision to limit research capabilities in its latest models, a move criticized by Elon Musk and Nvidia.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/why-anthropic-shares-are-down-3-in-premarket-trading-on-tuesday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ed2bf82034d0587f",
+      "titleEn": "SPY and VOO ETFs: Morgan Stanley, Goldman Sachs, Citi targets for S&amp;P 500 in 2027",
+      "summaryEn": "The S&P 500 Index has staged a strong comeback in the past few days, moving from this month’s low of 6,888 to the current 7,349. It has risen by over 6% this year, its worst-performance in years, and top analysts believe that it, and its ETFs like State Street’s SPY and Vanguard’s VOO will do well next year. Most Wall Street analysts are bullish on the S&P 500, even as they express concerns about key issues, such as the potential bursting of the artificial intelligence (AI) bubble. In a statement on Monday, Mike Wilson, a top analyst at Morgan Stanley, said that he was highly bullish on US equities. He believes that the recent pullback cleared the path for a robust rally into 2027.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/spy-and-voo-etfs-morgan-stanley-goldman-sachs-citi-targets-for-sp-500-in-2027/",
       "published": null
     }
   ]
