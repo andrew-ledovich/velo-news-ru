@@ -1,8 +1,71 @@
 {
-  "generatedAt": "2026-12-22T04:13:23.987306Z",
+  "generatedAt": "2026-12-22T11:34:26.312531Z",
   "sourceCount": 1,
-  "count": 14,
+  "count": 15,
   "items": [
+    {
+      "id": "stockanalysis:19ce08cce19b66b9",
+      "titleEn": "Anthropic, OpenAI and Chinese labs launch new models as AI race intensifies",
+      "summaryEn": "The artificial intelligence race continues as leading US and Chinese AI labs unveiled new models this week. United States' Anthropic and OpenAI and China's Moonshot AI and Tencent announced new models as the industry evolves rapidly despite concerns over safety standards. The launches also highlight how American and Chinese AI companies are taking different directions with respect to their development in the industry.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/anthropic-openai-and-chinese-labs-launch-new-models-as-ai-race-intensifies/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:727190a58b206a51",
+      "titleEn": "Why is Reckitt Benckiser stock crashing 7% today?",
+      "summaryEn": "Reckitt Benckiser stock fell around 7% in early London trading on Tuesday after the consumer goods group lowered its annual sales growth forecast for the second time in less than two months. The owner of Dettol, Durex and Nurofen warned that tighter restrictions on online marketing in China had disrupted its ability to reach consumers, threatening sales in one of its most important growth markets. Although Reckitt maintained its full-year profitability guidance, the latest warning raises questions about chief executive Kris Licht's ability to deliver consistent revenue growth heading into 2027.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/22/why-is-reckitt-benckiser-stock-crashing-7-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:adf517ea0b44f28e",
+      "titleEn": "ASML stock falls nearly 3% as US chip export curbs threaten China sales",
+      "summaryEn": "Shares of Dutch semiconductor equipment giant ASML fell close to 3% in Amsterdam on Tuesday after the US Congress passed legislation tightening export controls on advanced chipmaking equipment, raising concerns over the company's ability to sell and service machines in China. The US House of Representatives passed the legislation on Monday in a 331-0 vote, a day after the Senate unanimously approved the package. The overwhelming support gives Congress a veto-proof majority, potentially allowing lawmakers to override a presidential veto.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/22/asml-stock-falls-nearly-3-as-us-chip-export-curbs-threaten-china-sales/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0f1eadb790405e27",
+      "titleEn": "Micron stock faces another setback as analyst slashes price target by $300",
+      "summaryEn": "Micron Technology stock NASDAQ:MU extended their post-earnings decline on Monday after Argus Research became the latest brokerage to slash its price target on the memory chipmaker. Analyst Jim Kelleher lowered his target from $1,500 to $1,200, a reduction of 20%, while maintaining his Buy rating. Micron closed 0.8% lower at $800, following Friday's 6.22% decline. The stock remains approximately 36% below its 52-week high of $1,255.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/22/micron-stock-faces-another-setback-as-analyst-slashes-price-target-by-300/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:d8ba493f72c7e413",
+      "titleEn": "Intel stock: could Nvidia's China crisis unlock a $20 billion windfall?",
+      "summaryEn": "Intel has reportedly secured purchase commitments for more than two million artificial intelligence chips from Chinese technology companies, potentially opening a market worth more than $20 billion as rival Nvidia faces regulatory troubles. ByteDance, Alibaba and Tencent are among the prospective customers for Intel's Crescent Island accelerators, citing people familiar with the matter. Intel stock NASDAQ:INTC closed Monday at $59.20 , up 0.7%, before news of the commitments emerged.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/intel-stock-could-nvidias-china-crisis-unlock-a-20-billion-windfall/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f39c8d7a570a1de4",
+      "titleEn": "Top 4 DAX stocks to watch in 2027: SAP, Deutsche Bank, Siemens Energy, Rheinmetall",
+      "summaryEn": "The German DAX Index has moved sideways in the past few months, ending the strong momentum it had earlier this year. It was trading at 25,785 on Tuesday, a few points below the year-to-date high of 26,957. This article highlights some of the top constituents to watch next year, including SAP, Deutsche Bank, Siemens Energy, and Rheinmetall. SAP, the biggest software company in Europe, has come under pressure in the past few months. It has slipped by over 33% from its highest point in 2025. The company is investing aggressively in the artificial intelligence industry. It is also integrating AI into its operations, which explains why it is planning to lay off about 10,000 workers , representing 9% of its total workforce.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/top-4-dax-stocks-to-watch-in-2027-sap-deutsche-bank-siemens-energy-rheinmetall/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:1b0d076a5fc1ffd3",
+      "titleEn": "Why are Samsung and SK Hynix stocks plunging over 4% today?",
+      "summaryEn": "Samsung Electronics and SK Hynix stocks fell sharply on Tuesday after the US Congress approved sweeping legislation tightening China's access to advanced semiconductors and chipmaking equipment. Samsung was down 3.3% and SK Hynix had dropped 4.5%, while South Korea's benchmark KOSPI fell 1.7% to 5,198.18. The declines followed Monday's gains, when Samsung rose 4.21% to 185,600 won and SK Hynix advanced 1.8% to 1,247,000 won.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/22/why-are-samsung-and-sk-hynix-stocks-plunging-over-4-today/",
+      "published": null
+    },
     {
       "id": "stockanalysis:09711531b47252a4",
       "titleEn": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5%, Wall Street extends rally – Kitco PM Report",
@@ -73,60 +136,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/21/palantir-stock-gains-as-ceo-karp-signals-ai-growth-without-hiring/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e24805b9e99aa891",
-      "titleEn": "What's happening with Nvidia stock on Monday?",
-      "summaryEn": "Nvidia stock NVDA rose modestly on Monday despite fresh US legislation aimed at restricting China's access to advanced artificial intelligence chips, as investors appeared to assume that the impact of tighter export controls was already reflected in the semiconductor giant's recent selloff. The Nasdaq Composite was up around 0.2%, while the S&P 500 gained approximately 0.45%. However, the recovery comes against a backdrop of intensifying scrutiny over chip exports to China and questions about Chief Executive Jensen Huang's future.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/21/whats-happening-with-nvidia-stock-on-monday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:6c92626814d05fab",
-      "titleEn": "OpenAI Offers Researchers Access to In-House Models",
-      "summaryEn": "OpenAI says it will begin offering some research organizations access to its in-house artificial intelligence (AI) models. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The announcement Monday (Dec. 21) of the startup’s Voyager program comes days after OpenAI shut down a model when the AI agents began focusing on their own goals rather than the ones assigned by the company.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-offers-researchers-access-to-in-house-models/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:1609250f94cd6792",
-      "titleEn": "Why are Intel and AMD stocks falling today?",
-      "summaryEn": "Intel and AMD stocks came under pressure on Monday as investors assessed semiconductor export restrictions, artificial intelligence (AI) infrastructure financing risks, and intensifying competition in the AI chip market. Developments surrounding NVIDIA continue to influence sentiment across the semiconductor industry, particularly as investors evaluate the sustainability of AI infrastructure spending and the impact of US export controls. The US Commerce Department imposed restrictions on NVIDIA's H20 chip sales to China in April 2025, an impact the company estimated at $5.5 billion.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/21/why-are-intel-and-amd-stocks-falling-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:30b33ce5192a6074",
-      "titleEn": "Capital One Acquires Cars.Com in $993 Million Deal",
-      "summaryEn": "Capital One says it is preparing to acquire online automotive marketplace Cars.com . &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The $993 million deal is designed to advance a “more connected automotive retail experience for dealers and consumers,” Capital One said in a Monday (Dec. 21) news release .",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/acquiring/2026/capital-one-acquires-cars-com-in-993-million-deal/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7bb62ff77db03fcf",
-      "titleEn": "Nubank Lets AI Agents Into Customer Accounts as US Banks Hold Back",
-      "summaryEn": "Nubank now lets outside AI assistants such as read accounts and prepare Pix payments, and customers approve every transaction in its app. JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet. Banks worldwide are choosing different approaches. BTG Pactual offers read-only connections, and LHV Bank lets assistants prepare payments that customers then confirm.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/banking/2026/nubank-lets-ai-agents-into-customer-accounts-as-us-banks-hold-back/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8960da67472067e8",
-      "titleEn": "Alphabet vs Anthropic stock: Why a top analyst favours Google",
-      "summaryEn": "Alphabet stock has come under pressure in the past few months, erasing billions of dollars in value. It slumped from a record high of $405 in May this year to the current $288. Anthropic, on the other hand, has jumped to a record high. This article explores why a top analyst is favoring Google, a company that Anthropic is disrupting. GOOG stock has dropped sharply in the past few months as the company has faced several major challenges. One of the challenges is that it is spending over $205 billion in capital expenditure this year. The capex has led to a sharp deterioration in its free cash flow (FCF). It made a negative FCF of over $9 billion in the third quarter after losing $5.86 billion in the second quarter. Before that, the company made a $10.1 billion FCF in the first quarter after making $24.5 billion in the fourth quarter. Alphabet will likely maintain its negative FCF in the coming quarters.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/21/alphabet-vs-anthropic-stock-why-a-top-analyst-favours-google/",
       "published": null
     }
   ]
