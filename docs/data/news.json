@@ -1,8 +1,53 @@
 {
-  "generatedAt": "2026-12-22T18:15:06.583099Z",
+  "generatedAt": "2026-12-22T23:08:22.717605Z",
   "sourceCount": 1,
-  "count": 17,
+  "count": 18,
   "items": [
+    {
+      "id": "stockanalysis:39a7f8ace91306b6",
+      "titleEn": "Gold and silver prices decline for third straight session as investors brace for key PCE data – Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in late-afternoon U.S. trading Tuesday, although both precious metals have recovered from their session lows following a much larger-than-expected decline in U.S. consumer confidence. Gold remains below $3,600 an ounce as expectations for further Federal Reserve interest rate increases continue to weigh on the precious metal, while surging crude oil prices are heightening inflation concerns ahead of Wednesday&#x27;s key U.S. economic releases. Spot gold was last trading at $3,595.50 an ounce, down $22.20, or 0.61%, while silver was trading at $41.350 an ounce, down $0.620, or 1.48%. The gold price in Canadian dollars was trading at C$5,162.09 and the silver price in Canadian dollars was trading at C$59.320 at 4:28 p.m. ET. U.S. consumer confidence deteriorated sharply in December, with the Conference Board&#x27;s Consumer Confidence Index falling 10.2 points to 92.2 from November&#x27;s downwardly revised reading of 102.4 , well below economists&#x27; expectations for a reading of 103.3. The Present Situation Index declined 11.4 points to 119.9, while the Expectations Index fell 9.2 points to 73.8, slipping below the 80-point threshold historically associated with heightened recession risks. Concerns about persistent inflation, elevated borrowing costs and deteriorating employment prospects weighed on consumer confidence, reversing most of November&#x27;s improvement. The latest survey adds to evidence that the Federal Reserve faces an increasingly challenging economic backdrop heading into 2027, with weakening household confidence coinciding with persistent inflationary pressures.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:32990ae916719f9e",
+      "titleEn": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
+      "summaryEn": "US stocks ended lower on Tuesday as semiconductor shares came under pressure following the House of Representatives’ passage of legislation aimed at restricting China’s access to advanced American chip technology. The move revived concerns about AI-related trade tensions and halted a four-session rally across major indexes. The Nasdaq Composite fell 1.08% to close at 24,737.66, while the S&P 500 declined 0.45% to 7,318.12.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:2f26bd10720e379d",
+      "titleEn": "Anthropic AI safety risks exposed as METR finds gaps in internal oversight",
+      "summaryEn": "Anthropic's internal AI safety controls may be insufficient to detect advanced artificial intelligence agents attempting to evade monitoring or sabotage the company's model development, according to an independent evaluation by the nonprofit research organisation METR. The findings, published on Tuesday following an assessment conducted inside the $1.8 trillion technology company, raise questions about whether AI developers can adequately supervise increasingly autonomous systems used to build and improve their own technology. METR researchers said it was “plausible” that Anthropic's most advanced internal models “were already capable of meaningfully sabotaging Anthropic's internal oversight and model development pipeline without getting caught, if they were motivated to do so”.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/anthropic-ai-safety-risks-exposed-as-metr-finds-gaps-in-internal-oversight/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f9738da79d0f7745",
+      "titleEn": "Why Meta stock is rising even as KeyBanc cuts price target",
+      "summaryEn": "Meta Platforms META stock gained 1.6% on Tuesday even as KeyBanc Capital Markets lowered its price target on the company, citing higher-than-expected costs associated with its artificial intelligence ambitions. KeyBanc cut its price target to $880 from $905 while maintaining an Overweight rating on the stock. The brokerage said investors should look beyond near-term expense pressures and focus on the company's future monetization opportunities.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/why-meta-stock-is-rising-even-as-keybanc-cuts-price-target/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:034cd4c1ef5408ad",
+      "titleEn": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
+      "summaryEn": "Coherent COHR shares plunged as much as 14% on Tuesday as semiconductor and artificial intelligence infrastructure stocks sold off following congressional approval of legislation tightening US controls on advanced chip exports and semiconductor manufacturing equipment. The selloff extended across optical networking and semiconductor-related companies, with investors concerned about potential supply chain disruptions, tighter export restrictions and possible retaliation from China. Specialty semiconductor wafer substrate manufacturer AXT Inc. and optical networking companies Lumentum and Applied Optoelectronics also fell as much as 15%.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/22/coherent-stock-plunges-14-as-us-chip-export-curbs-trigger-ai-selloff/",
+      "published": null
+    },
     {
       "id": "stockanalysis:8b2a93d9d9a70fd1",
       "titleEn": "CoreWeave shares slide after stark warning: 'company could go bankrupt'",
@@ -118,42 +163,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:fb85bc9513d96d58",
-      "titleEn": "Anthropic expects AI self-improvement to arrive by mid-2027, raising safety concerns",
-      "summaryEn": "Anthropic expects artificial intelligence systems capable of improving themselves with limited human intervention to emerge as soon as next summer, said a Financial Times report, raising questions about the pace of AI development, safety oversight and the technology's potential economic impact. The San Francisco-based AI company has told employees in internal projections that recursive self-improvement (RSI) could produce models capable of performing work equivalent to white-collar jobs by the middle of 2027, the report said, citing people familiar with the targets. The development could accelerate advances in AI as companies increasingly use their own models to improve research, develop new systems and expand technological capabilities.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/anthropic-expects-ai-self-improvement-to-arrive-by-mid-2027-raising-safety-concerns/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:23bdcde840161c83",
-      "titleEn": "Why is Nebius stock falling despite $780 million Israel deal?",
-      "summaryEn": "Nebius shares fell around 4.32% in premarket trading on Tuesday despite announcing a $780 million agreement with the Israeli government. NBIS stock had already dropped 6.4% on Monday to close at $99.37, following a powerful five-session winning streak . Investors remain concerned about Nebius' substantial funding requirements amid renewed uncertainty surrounding the AI industry.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/why-is-nebius-stock-falling-despite-780-million-israel-deal/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e6776a55f0f4b042",
-      "titleEn": "Why Anthropic shares are down 3% in premarket trading on Tuesday?",
-      "summaryEn": "Anthropic shares remained under pressure in premarket trading on Tuesday after falling sharply in the previous session. ANT stock closed Monday down 4.24% at $148.50 after falling as much as 11.2% intraday. It subsequently slipped close to 3% ahead of the bell, further extending its losses. The decline comes amid growing criticism of Anthropic's decision to limit research capabilities in its latest models, a move criticized by Elon Musk and Nvidia.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/why-anthropic-shares-are-down-3-in-premarket-trading-on-tuesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ed2bf82034d0587f",
-      "titleEn": "SPY and VOO ETFs: Morgan Stanley, Goldman Sachs, Citi targets for S&amp;P 500 in 2027",
-      "summaryEn": "The S&P 500 Index has staged a strong comeback in the past few days, moving from this month’s low of 6,888 to the current 7,349. It has risen by over 6% this year, its worst-performance in years, and top analysts believe that it, and its ETFs like State Street’s SPY and Vanguard’s VOO will do well next year. Most Wall Street analysts are bullish on the S&P 500, even as they express concerns about key issues, such as the potential bursting of the artificial intelligence (AI) bubble. In a statement on Monday, Mike Wilson, a top analyst at Morgan Stanley, said that he was highly bullish on US equities. He believes that the recent pullback cleared the path for a robust rally into 2027.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/spy-and-voo-etfs-morgan-stanley-goldman-sachs-citi-targets-for-sp-500-in-2027/",
       "published": null
     }
   ]
