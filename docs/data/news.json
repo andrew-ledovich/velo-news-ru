@@ -1,8 +1,62 @@
 {
-  "generatedAt": "2026-12-23T03:17:35.218566Z",
+  "generatedAt": "2026-12-23T10:34:19.147661Z",
   "sourceCount": 1,
-  "count": 15,
+  "count": 14,
   "items": [
+    {
+      "id": "stockanalysis:59661e40bc4c9124",
+      "titleEn": "SanDisk stock faces a fresh threat heading into 2027",
+      "summaryEn": "SanDisk stock NASDAQ:SNDK fell 6% to $86.34 on Tuesday after the US Congress approved tougher semiconductor export restrictions, adding to concerns about the flash memory specialist's growth prospects heading into 2027. The stock underperformed semiconductor peers, with Micron Technology falling 3.3% and Nvidia losing 4.6%. The sell-off comes just days after Wells Fargo slashed its SanDisk price target by nearly 39%, questioning the sustainability of the company's earnings.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/23/sandisk-stock-faces-a-fresh-threat-heading-into-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a3793b9a59f4af17",
+      "titleEn": "Stripe's Bridge Reworks Its Business Model to Become a Bank",
+      "summaryEn": "Stripe ’s new bank, Bridge National Trust Bank , will start with fewer activities and more executives than it originally planned. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); In the 10 months between receiving preliminary approval for a national trust bank charter and securing final authorization, Stripe-owned Bridge revised some of the fundamental assumptions about how it would operate, acquire customers and make money.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/banking/2026/stripes-bridge-reworks-its-business-model-to-become-a-bank/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:fdadae002ed69f00",
+      "titleEn": "Top 4 FTSE 100 stock picks 2027: Rolls-Royce, IAG, Barclays, Legal &amp; General",
+      "summaryEn": "The FTSE 100 Index has jumped by 9% this year and is hovering around its all-time high of 11,026. It has soared by over 11.75% from its lowest point this year, and analysts are largely bullish on the index. Citigroup expects that it will jump 11,800, while UBS sees it rising to 11,500. This article looks at some of the top stock picks for next year. IAG, the parent company of British Airways, Aer Lingus, and Iberia, has jumped by 10% this year, bringing its five-year gains to 230%. These gains happened even as the company went through major challenges as jet fuel prices surged and as it faced travel disruptions. IAG stock will likely continue doing well next year because of the falling jet fuel prices. IATA data shows that the average jet fuel price has dropped by 22.6% on a month-on-month basis.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/23/top-4-ftse-100-stock-picks-2027-rolls-royce-iag-barclays-legal-general/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a84e8668d246935f",
+      "titleEn": "Nvidia stock: Huang hands NVDA shareholders a reason to be optimistic",
+      "summaryEn": "Nvidia CEO Jensen Huang struck a bullish tone heading into 2027, saying the company's plan to rent out advanced AI chips rather than sell them outright could prove “fantastic” for shareholders and create one of the world's largest recurring revenue businesses. The proposal, which aims to curb chip smuggling into China while tightening oversight of Nvidia's technology, could mark a significant shift in the company's business model. Huang first outlined the approach in his opening statement for a closed-door briefing with the House Intelligence Committee, his third appearance before Congress this month.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/nvidia-stock-huang-hands-nvda-shareholders-a-reason-to-be-optimistic/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c1fc7ce05747d2ad",
+      "titleEn": "Tencent stock flashes death cross, bearish flag patterns as AI spending continues",
+      "summaryEn": "Tencent Holdings stock has remained in a bear market this year as concerns about its spending continued. It has dropped by over 47% from its highest point last year. Notably, it has formed a death cross pattern, pointing to more downside in the near term. Tencent Holdings is the second-biggest Chinese company after China Construction Bank, which has a market capitalization of over $455 billion. Tencent is valued at $400 billion, thanks to its many holdings, including Riot Games, Miniclip, Tencent Music Group, WeChat, and Tencent Pictures, among others. Like other large Chinese technology companies, its stock has plunged this year because of the slowing revenue growth and its substantial spending on AI. It is spending billions of dollars in the AI space, with its AI models gaining market share. Third-party data shows that Hy4, its AI model is beating some other AI models.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/tencent-stock-flashes-death-cross-bearish-flag-patterns-as-ai-spending-continues/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c0db434a882af53c",
+      "titleEn": "Why is South Korea's KOSPI surging despite another US chip stock rout?",
+      "summaryEn": "South Korea's KOSPI surged more than 2% in early trading on Wednesday as overseas investors returned to the buying side and semiconductor shares recovered from Tuesday's sharp sell-off. The benchmark opened 0.53% higher at 5,200.64 and climbed to 5,312.77 by 9:39 am local time, following a 2.21% decline to 5,173.41 in the previous session. The rebound came despite heavy losses across US semiconductor stocks and mounting uncertainty surrounding Washington's proposed export restrictions on China.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/23/why-is-south-koreas-kospi-surging-despite-another-us-chip-stock-rout/",
+      "published": null
+    },
     {
       "id": "stockanalysis:39a7f8ace91306b6",
       "titleEn": "Gold and silver prices decline for third straight session as investors brace for key PCE data – Kitco PM Report",
@@ -15,7 +69,7 @@
     {
       "id": "stockanalysis:32990ae916719f9e",
       "titleEn": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
-      "summaryEn": null,
+      "summaryEn": "US stocks ended lower on Tuesday as semiconductor shares came under pressure following the House of Representatives’ passage of legislation aimed at restricting China’s access to advanced American chip technology. The move revived concerns about AI-related trade tensions and halted a four-session rally across major indexes. The Nasdaq Composite fell 1.08% to close at 24,737.66, while the S&P 500 declined 0.45% to 7,318.12.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/",
@@ -33,7 +87,7 @@
     {
       "id": "stockanalysis:2f26bd10720e379d",
       "titleEn": "Anthropic AI safety risks exposed as METR finds gaps in internal oversight",
-      "summaryEn": null,
+      "summaryEn": "Anthropic's internal AI safety controls may be insufficient to detect advanced artificial intelligence agents attempting to evade monitoring or sabotage the company's model development, according to an independent evaluation by the nonprofit research organisation METR. The findings, published on Tuesday following an assessment conducted inside the $1.8 trillion technology company, raise questions about whether AI developers can adequately supervise increasingly autonomous systems used to build and improve their own technology. METR researchers said it was “plausible” that Anthropic's most advanced internal models “were already capable of meaningfully sabotaging Anthropic's internal oversight and model development pipeline without getting caught, if they were motivated to do so”.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/22/anthropic-ai-safety-risks-exposed-as-metr-finds-gaps-in-internal-oversight/",
@@ -42,16 +96,16 @@
     {
       "id": "stockanalysis:f9738da79d0f7745",
       "titleEn": "Why Meta stock is rising even as KeyBanc cuts price target",
-      "summaryEn": null,
+      "summaryEn": "Meta Platforms META stock gained 1.6% on Tuesday even as KeyBanc Capital Markets lowered its price target on the company, citing higher-than-expected costs associated with its artificial intelligence ambitions. KeyBanc cut its price target to $880 from $905 while maintaining an Overweight rating on the stock. The brokerage said investors should look beyond near-term expense pressures and focus on the company's future monetization opportunities.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/22/why-meta-stock-is-rising-even-as-keybanc-cuts-price-target/",
       "published": null
     },
     {
       "id": "stockanalysis:034cd4c1ef5408ad",
       "titleEn": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
-      "summaryEn": null,
+      "summaryEn": "Coherent COHR shares plunged as much as 14% on Tuesday as semiconductor and artificial intelligence infrastructure stocks sold off following congressional approval of legislation tightening US controls on advanced chip exports and semiconductor manufacturing equipment. The selloff extended across optical networking and semiconductor-related companies, with investors concerned about potential supply chain disruptions, tighter export restrictions and possible retaliation from China. Specialty semiconductor wafer substrate manufacturer AXT Inc. and optical networking companies Lumentum and Applied Optoelectronics also fell as much as 15%.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/22/coherent-stock-plunges-14-as-us-chip-export-curbs-trigger-ai-selloff/",
@@ -60,82 +114,19 @@
     {
       "id": "stockanalysis:8b2a93d9d9a70fd1",
       "titleEn": "CoreWeave shares slide after stark warning: 'company could go bankrupt'",
-      "summaryEn": null,
+      "summaryEn": "CoreWeave shares are tumbling on Tuesday as investors reassess the risks surrounding the AI cloud provider's debt-heavy expansion. CRWV stock was down around 6.5% in midday trading, extending losses after the company was removed from the Nasdaq-100 index on Monday. The decline comes despite a recent rally and a fresh price-target increase from Cantor Fitzgerald.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/22/coreweave-shares-slide-after-stark-warning-company-could-go-bankrupt/",
       "published": null
     },
     {
       "id": "stockanalysis:9cc613ec36524f3c",
       "titleEn": "What's driven Xerox stock higher and can it retain gains?",
-      "summaryEn": null,
+      "summaryEn": "Xerox Holdings XRX shares opened higher on Tuesday morning as investors continued betting on an unlikely beneficiary of the growing cybersecurity threat – the humble office printer. While XRX has since surrendered its entire intraday gains, unusually high short interest suggests the volatility could persist heading into 2027. Despite the recent rally, however, Xerox stock remains down some 70% versus its year-to-date high of $3.62 in mid-September.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/whats-driven-xerox-stock-higher-and-can-it-retain-gains/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7c9efb757f595548",
-      "titleEn": "Why Oracle shares are falling on Tuesday?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/why-oracle-shares-are-falling-on-tuesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:973aef26f8847939",
-      "titleEn": "Why is Tesla stock falling despite Europe sales growth?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "EV",
-      "link": "https://invezz.com/news/2026/12/22/why-is-tesla-stock-falling-despite-europe-sales-growth/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:5bef60ce41ed5bab",
-      "titleEn": "Why US chip export restrictions are driving MP Materials stock higher?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/why-us-chip-export-restrictions-are-driving-mp-materials-stock-higher/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:39274381532d18bd",
-      "titleEn": "Why Intel, AMD shares are tumbling on Tuesday?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/why-intel-amd-shares-are-tumbling-on-tuesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:bea7d74caa2c980f",
-      "titleEn": "Why is SpaceX stock falling on Tuesday?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/why-is-spacex-stock-falling-on-tuesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f2371ed74de439fa",
-      "titleEn": "Top reasons why Delta Airlines stock is set to soar in 2027",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/top-reasons-why-delta-airlines-stock-is-set-to-soar-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8e43b53cc02167da",
-      "titleEn": "Spot gold price reclaims $3,600/oz after Consumer Confidence falls to 92.2",
-      "summaryEn": "(Kitco News) - Gold prices are paring their losses after the latest data showed a worsening picture of the attitudes of U.S. consumers this month. The Consumer Confidence Index fell to 92.2 in December, below economists’ consensus forecast for a 101.6 reading and also below the downwardly revised 102.4 print from November, the Conference Board announced on Tuesday. The Present Situation Index—based on consumers&#x27; assessment of current business and labor market conditions—fell by 11.4 points to 119.9, the report said. The Expectations Index—based on consumers&#x27; short-term outlook for income, business, and labor market conditions—fell by 9.2 points to 73.8. The survey period for this month&#x27;s preliminary results was December 1-16.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922",
       "published": null
     }
   ]
