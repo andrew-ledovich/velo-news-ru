@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T23:08:22.717605Z",
+  "generatedAt": "2026-12-23T03:17:35.218566Z",
   "sourceCount": 1,
-  "count": 18,
+  "count": 15,
   "items": [
     {
       "id": "stockanalysis:39a7f8ace91306b6",
@@ -15,16 +15,25 @@
     {
       "id": "stockanalysis:32990ae916719f9e",
       "titleEn": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
-      "summaryEn": "US stocks ended lower on Tuesday as semiconductor shares came under pressure following the House of Representatives’ passage of legislation aimed at restricting China’s access to advanced American chip technology. The move revived concerns about AI-related trade tensions and halted a four-session rally across major indexes. The Nasdaq Composite fell 1.08% to close at 24,737.66, while the S&P 500 declined 0.45% to 7,318.12.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/",
       "published": null
     },
     {
+      "id": "stockanalysis:cdda83f87ee46796",
+      "titleEn": "Shopify Gives Merchants AI Agents to Build Custom Software",
+      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Dubbed “ Shell ,” the app is the first release from Shopify’s incubator for experimental, early products, Shopify Labs, according to the release. Because software built with the app can take any shape, the launch of Shell also marks Shopify’s first step in expanding its core infrastructure beyond merchants that offer physical products and toward businesses offering services, membership, digital products and courses, the release said.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/retail/2026/shopify-gives-merchants-ai-agents-to-build-custom-software/",
+      "published": null
+    },
+    {
       "id": "stockanalysis:2f26bd10720e379d",
       "titleEn": "Anthropic AI safety risks exposed as METR finds gaps in internal oversight",
-      "summaryEn": "Anthropic's internal AI safety controls may be insufficient to detect advanced artificial intelligence agents attempting to evade monitoring or sabotage the company's model development, according to an independent evaluation by the nonprofit research organisation METR. The findings, published on Tuesday following an assessment conducted inside the $1.8 trillion technology company, raise questions about whether AI developers can adequately supervise increasingly autonomous systems used to build and improve their own technology. METR researchers said it was “plausible” that Anthropic's most advanced internal models “were already capable of meaningfully sabotaging Anthropic's internal oversight and model development pipeline without getting caught, if they were motivated to do so”.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/22/anthropic-ai-safety-risks-exposed-as-metr-finds-gaps-in-internal-oversight/",
@@ -33,16 +42,16 @@
     {
       "id": "stockanalysis:f9738da79d0f7745",
       "titleEn": "Why Meta stock is rising even as KeyBanc cuts price target",
-      "summaryEn": "Meta Platforms META stock gained 1.6% on Tuesday even as KeyBanc Capital Markets lowered its price target on the company, citing higher-than-expected costs associated with its artificial intelligence ambitions. KeyBanc cut its price target to $880 from $905 while maintaining an Overweight rating on the stock. The brokerage said investors should look beyond near-term expense pressures and focus on the company's future monetization opportunities.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "AI",
+      "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/why-meta-stock-is-rising-even-as-keybanc-cuts-price-target/",
       "published": null
     },
     {
       "id": "stockanalysis:034cd4c1ef5408ad",
       "titleEn": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
-      "summaryEn": "Coherent COHR shares plunged as much as 14% on Tuesday as semiconductor and artificial intelligence infrastructure stocks sold off following congressional approval of legislation tightening US controls on advanced chip exports and semiconductor manufacturing equipment. The selloff extended across optical networking and semiconductor-related companies, with investors concerned about potential supply chain disruptions, tighter export restrictions and possible retaliation from China. Specialty semiconductor wafer substrate manufacturer AXT Inc. and optical networking companies Lumentum and Applied Optoelectronics also fell as much as 15%.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/22/coherent-stock-plunges-14-as-us-chip-export-curbs-trigger-ai-selloff/",
@@ -51,16 +60,16 @@
     {
       "id": "stockanalysis:8b2a93d9d9a70fd1",
       "titleEn": "CoreWeave shares slide after stark warning: 'company could go bankrupt'",
-      "summaryEn": "CoreWeave shares are tumbling on Tuesday as investors reassess the risks surrounding the AI cloud provider's debt-heavy expansion. CRWV stock was down around 6.5% in midday trading, extending losses after the company was removed from the Nasdaq-100 index on Monday. The decline comes despite a recent rally and a fresh price-target increase from Cantor Fitzgerald.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "AI",
+      "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/coreweave-shares-slide-after-stark-warning-company-could-go-bankrupt/",
       "published": null
     },
     {
       "id": "stockanalysis:9cc613ec36524f3c",
       "titleEn": "What's driven Xerox stock higher and can it retain gains?",
-      "summaryEn": "Xerox Holdings XRX shares opened higher on Tuesday morning as investors continued betting on an unlikely beneficiary of the growing cybersecurity threat – the humble office printer. While XRX has since surrendered its entire intraday gains, unusually high short interest suggests the volatility could persist heading into 2027. Despite the recent rally, however, Xerox stock remains down some 70% versus its year-to-date high of $3.62 in mid-September.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/whats-driven-xerox-stock-higher-and-can-it-retain-gains/",
@@ -69,16 +78,16 @@
     {
       "id": "stockanalysis:7c9efb757f595548",
       "titleEn": "Why Oracle shares are falling on Tuesday?",
-      "summaryEn": "Oracle shares are falling on Tuesday as renewed concerns about the sustainability of AI infrastructure spending weigh on technology stocks. ORCL stock was down around 3.8% in midday trading, extending pressure on a company that has increasingly tied its growth prospects to AI data centres. The wider technology sector was also weak, with semiconductor shares slumping after fresh US export-control legislation targeting China's access to advanced chips.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "AI",
+      "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/why-oracle-shares-are-falling-on-tuesday/",
       "published": null
     },
     {
       "id": "stockanalysis:973aef26f8847939",
       "titleEn": "Why is Tesla stock falling despite Europe sales growth?",
-      "summaryEn": "Tesla stock fell on Tuesday despite strong November sales growth in Europe and the UK, as investors weighed the electric-vehicle maker's improving regional performance against broader concerns about deliveries and its future growth drivers. Meanwhile, Piper Sandler raised its price target on Tesla to $490 from $475, maintaining an Overweight rating. The brokerage cited an improved regional sales mix and a more favorable margin outlook, even as it lowered its near-term delivery forecast.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "EV",
       "link": "https://invezz.com/news/2026/12/22/why-is-tesla-stock-falling-despite-europe-sales-growth/",
@@ -87,7 +96,7 @@
     {
       "id": "stockanalysis:5bef60ce41ed5bab",
       "titleEn": "Why US chip export restrictions are driving MP Materials stock higher?",
-      "summaryEn": "MP Materials (MP) shares are ripping higher on Tuesday morning as Washington’s latest push to tighten semiconductor export restrictions on China put an unlikely winner in the spotlight. While the proposed measures threaten to complicate business for American chipmakers, investors are betting Beijing’s potential retaliation could prove lucrative for the Nevada-headquartered rare earths specialist. MP stock traded as high as $39.58 this morning, extending a recovery from its recent 52-week low.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/why-us-chip-export-restrictions-are-driving-mp-materials-stock-higher/",
@@ -96,7 +105,7 @@
     {
       "id": "stockanalysis:39274381532d18bd",
       "titleEn": "Why Intel, AMD shares are tumbling on Tuesday?",
-      "summaryEn": "Intel and AMD shares are tumbling on Tuesday as a sweeping US export-control bill targeting China's access to advanced semiconductor technology triggered a sharp sell-off across the chip sector. Advanced Micro Devices shares fell around 8%, while INTC declined about 6% in morning trading. The broader market also remained under pressure with the Philadelphia Semiconductor Index dropping 6.2%, putting it on track for its steepest one-day decline since December 4.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/why-intel-amd-shares-are-tumbling-on-tuesday/",
@@ -105,16 +114,16 @@
     {
       "id": "stockanalysis:bea7d74caa2c980f",
       "titleEn": "Why is SpaceX stock falling on Tuesday?",
-      "summaryEn": "SpaceX stock fell at market open on Tuesday even as the company's latest Starship test flight approached a potentially historic milestone, while a major stock donation to American children through Trump Accounts added to the focus on the company. Shares of SpaceX SPCX were down close to 1.5% on Tuesday following Nasdaq's fall of over 1% as investors moved out of chip stocks following the US Senate and House passing a package of chip export control bills to stem sales of the country's most advanced AI chips to China following the Nvidia scandal. SpaceX currently does not manufacture chips on its own and relies heavily on Nvidia.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "AI",
+      "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/why-is-spacex-stock-falling-on-tuesday/",
       "published": null
     },
     {
       "id": "stockanalysis:f2371ed74de439fa",
       "titleEn": "Top reasons why Delta Airlines stock is set to soar in 2027",
-      "summaryEn": "Delta Airlines stock did fairly well this year, even as the company faced substantial challenges after the US-Iran war that pushed jet fuel prices higher. It has jumped by 14.2% this year, beating the S&P 500, which rose by 5.8%. This article highlights why the stock may soar in the coming year. Technicals suggest that DAL shares are on the verge of a multi-month bullish breakout. It has formed a descending channel, which formed after a strong rally. As a result, this rebound is part of the bullish flag pattern. This pattern normally leads to a strong breakout, initially to the all-time high of $95.8. A move above that level will point to more gains, potentially to above $100. Other technicals point to more gains in the coming months. For one, it has remained above the 50-week and 200-week Exponential Moving Averages (EMA). Also, despite the recent weakness, the stock has remained above the Supertrend indicator.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/22/top-reasons-why-delta-airlines-stock-is-set-to-soar-in-2027/",
@@ -127,42 +136,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-22/spot-gold-price-reclaims-3600oz-after-consumer-confidence-falls-922",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:537844adca81e8e9",
-      "titleEn": "This chipmaker is best positioned to navigate new US export restrictions",
-      "summaryEn": "Washington’s latest crackdown on semiconductor exports to China could give investors another reason to favour Broadcom AVGO heading into 2027. On Monday, the House of Representatives voted 331-0 to approve the Export Controls Modernization Act, sending the legislation to President Donald Trump for his signature. While tighter restrictions threaten to complicate international expansion for some of America’s biggest semiconductor companies, AVGO’s business model makes it particularly well-equipped to weather the regulatory storm.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/this-chipmaker-is-best-positioned-to-navigate-new-us-export-restrictions/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b89fd468564af8ff",
-      "titleEn": "Why Nvidia stock is down 5% on Tuesday?",
-      "summaryEn": "Nvidia shares are sliding on Tuesday as fresh US restrictions on semiconductor exports to China revived concerns about the chipmaker's business in the world's second-largest economy. NVDA stock opened 5% lower to $134.26, with losses spreading across the semiconductor sector. The decline comes after the chipmaker rallied for four straight sessions that included an 11.75% jump last Thursday.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/why-nvidia-stock-is-down-5-on-tuesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:9737e47e7c4872fe",
-      "titleEn": "Astera Labs stock falls on China chip bill: Is a rebound ahead?",
-      "summaryEn": "Astera Labs' stock has seen a sharp reversal this week as investors assess the impact of the recently passed chip export control act. It dropped to $212.50 in extended hours, down sharply from this month’s high of $243. It also remains well below the year-to-date high of $499.60. So, will the stock continue falling or will it bounce back? ALAB stock dropped sharply after the US passed a package of export-control legislation aimed at limiting China’s access to advanced AI chips. The package was sent to the White House, where President Donald Trump is expected to sign it into law. This package is made up of three parts, including the AI Overwatch Act, the Chip Security Act, and Match Act. All these bills are aimed at tightening US controls of advanced chips and chipmaking equipment.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/astera-labs-stock-falls-on-china-chip-bill-is-a-rebound-ahead/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:4cef2fb46bfe0079",
-      "titleEn": "Gold breaks below $3,600, silver sheds 2.5% as Treasury yields climb, Fed rate hike bets persist – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in early U.S. trading Tuesday, with gold falling below $3,600 an ounce to its lowest level in nearly three weeks as elevated Treasury yields and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. Silver is under even greater selling pressure, while technology stocks are tumbling following the passage of legislation tightening U.S. semiconductor export restrictions on China. Spot gold was last trading at $3,580.10 an ounce, down $37.60, or 1.04%, while silver was trading at $40.930 an ounce, down $1.050, or 2.49%. The gold price in Canadian dollars was trading at C$5,136.90 an ounce and the silver price in Canadian dollars was trading at C$58.560 an ounce at 8:38 a.m. ET. Financial markets continue to price in an approximately 85% probability of another quarter-point interest rate increase at the Federal Reserve&#x27;s January meeting, according to the CME FedWatch Tool. The U.S. central bank raised its benchmark interest rate to a range of 4.00% to 4.25% on December 9, and expectations for at least two additional rate increases in 2027 are keeping Treasury yields elevated and increasing the opportunity cost of holding non-yielding precious metals. Monday&#x27;s U.S. economic data pointed to deteriorating economic momentum, with the Chicago Fed&#x27;s National Activity Index declining to -0.15 in November from a revised reading of 0.00 in October. Investors are also assessing the Philadelphia Fed&#x27;s December Nonmanufacturing Business Outlook Survey, which was scheduled for release at 8:30 a.m. ET Tuesday.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-22/gold-breaks-below-3600-silver-sheds-25-treasury-yields-climb-fed-rate-hike",
       "published": null
     }
   ]
