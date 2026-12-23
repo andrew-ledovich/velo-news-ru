@@ -1,8 +1,53 @@
 {
-  "generatedAt": "2026-12-23T17:33:07.537854Z",
+  "generatedAt": "2026-12-23T22:10:09.220982Z",
   "sourceCount": 1,
-  "count": 24,
+  "count": 20,
   "items": [
+    {
+      "id": "stockanalysis:20fb9cd54345700c",
+      "titleEn": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in late-afternoon U.S. trading Wednesday, reversing their morning losses despite persistent inflationary pressures and elevated Treasury yields. A sharp decline in crude oil prices, weaker-than-expected U.S. housing and durable goods data and renewed buying interest in precious metals have helped both metals recover ahead of the Christmas holiday. Spot gold was last trading at $3,621.10 an ounce, up $22.60, or 0.63%, while silver was trading at $41.910 an ounce, up $0.450, or 1.09%. The gold price in Canadian dollars was trading at C$5,203.76 and the silver price in Canadian dollars was trading at C$60.230 at 4:32 p.m. ET. The latest U.S. inflation data showed that underlying price pressures remain stubbornly elevated. The Bureau of Economic Analysis reported Wednesday that the personal consumption expenditures (PCE) price index increased 0.1% in November and 3.8% from a year earlier. Core PCE inflation, which excludes volatile food and energy prices and is closely monitored by Federal Reserve policymakers , increased 0.2% during the month and 3.4% year-over-year, with the annual rate reaching its highest level in three years. Personal income increased 0.3% in November, while personal consumption expenditures rose 0.4%. Disposable personal income also increased 0.3%, while the personal saving rate stood at 4.2%. The combination of continued consumer spending growth and persistent underlying inflation reinforces expectations for further Federal Reserve monetary policy tightening in early 2027.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b3a54a6885fa2281",
+      "titleEn": "FTAI Aviation stock rises 5% as SpaceX link boosts power business prospects",
+      "summaryEn": "FTAI Aviation stock (FTAI) gained nearly 5% on Wednesday after a Jefferies analyst pointed out that SpaceX is a potential client for the company's emerging power business. Jefferies aerospace and defense analyst Sheila Kahyaoglu pointed to a November 9 air permit application as evidence for the claim. The permit is filed on behalf of Recycled Resources LLC, a SpaceX-linked company.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/23/ftai-aviation-stock-rises-5-as-spacex-link-boosts-power-business-prospects/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c4eb796759b3a84a",
+      "titleEn": "Apple stock: Why Yorkville Ives backs stock to hit $400",
+      "summaryEn": "Apple AAPL was in focus on Wednesday after investment firm Yorkville Ives & Co. reiterated its Outperform rating and $400 price target. The research firm cited the company's hardware momentum and potential to generate recurring revenue from artificial intelligence as its reason for the bullish outlook. Shares were fractionally higher on Wednesday at $342. The target price represents a 16% upside from current levels.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/apple-stock-why-yorkville-ives-backs-stock-to-hit-400/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:752a42d3008f92e3",
+      "titleEn": "Why Nvidia shares are rebounding on Wednesday?",
+      "summaryEn": "Nvidia shares are recovering on Wednesday as a potential multibillion-dollar chip purchase by Elon Musk's SpaceX and President Donald Trump's reservations about new semiconductor export restrictions helped improve sentiment. NVDA stock rose around 3% in Wednesday's trading, rebounding after losing 4.6% on Tuesday. The stock had staged a recovery last week but the four-session rally came to a halt in the previous session. The decline followed the US House of Representatives' approval of legislation tightening controls on advanced chip exports to China, alongside a credit-rating downgrade from S&P Global Ratings.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/23/why-nvidia-shares-are-rebounding-on-wednesday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:84d95b5c3d2f2f90",
+      "titleEn": "Why Nvidia's credit downgrade is bad news for OpenAI",
+      "summaryEn": "Nvidia Corp’s NVDA latest credit downgrade may prove particularly painful for one of its largest customers, OpenAI, which is already facing growing skepticism on Wall Street over its ability to finance its artificial intelligence ambitions. On Tuesday, S&P Global Ratings lowered the AI chips specialist’s long-term credit rating by one notch to AA- from AA, citing “corporate governance concerns” and ongoing investigations into potential export control violations. For the ChatGPT maker, the timing could hardly have been worse, given its increasing reliance on Nvidia’s financial muscle to fund its infrastructure expansion.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/why-nvidias-credit-downgrade-is-bad-news-for-openai/",
+      "published": null
+    },
     {
       "id": "stockanalysis:6a7d24f0e733554d",
       "titleEn": "Broadcom stock rises as this analyst upgrades AVGO to Buy",
@@ -136,87 +181,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/23/nu-holdings-stock-analysis-time-to-buy-a-growth-company-at-bargain-prices/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e4b16d97919c4569",
-      "titleEn": "Micron, SanDisk and SK Hynix stocks: why the memory-chip trade is back in focus",
-      "summaryEn": "Micron Technology (NASDAQ: MU) and SanDisk (NASDAQ: SNDK) surrendered early premarket gains on Wednesday as investors weighed President Donald Trump's reservations about sweeping semiconductor export restrictions against renewed signs of strength in artificial intelligence spending. Both stocks were down around 0.4% at approximately 7:03 am ET, following Tuesday's respective declines of 3.3% and 6%. SK Hynix's US-listed shares also edged lower after the South Korean chipmaker closed 0.42% down in Seoul.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/23/micron-sandisk-and-sk-hynix-stocks-why-the-memory-chip-trade-is-back-in-focus/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:bc7e10a463d1c5e1",
-      "titleEn": "After a brutal 2026, can Alibaba stock bounce back in 2027?",
-      "summaryEn": "Alibaba stock has slumped over the past 15 months as the company has continued its spending spree and competition in the industry has intensified. BABA has fallen to $84.65, its lowest level since January last year and 55% below its highest point in September last year. Its market capitalization has also dropped from over $450 billion to $209 billion. So, will the stock rebound or fall further next year? BABA stock has plunged in the past 15 months as the company has faced several headwinds, including its soaring capital expenditures and free cash outflows.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/23/after-a-brutal-2026-can-alibaba-stock-bounce-back-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:12b73b07a29332dc",
-      "titleEn": "Why are MP Materials, USA Rare Earth stocks rallying again on Wednesday?",
-      "summaryEn": "US rare earth-linked stocks extended their rally for a second day in premarket trading on Wednesday after a Reuters report said China was considering broad new restrictions on rare earth exports in retaliation for US legislation tightening controls on artificial intelligence chips. US Rare Earth stock rose 5.5% after closing 7% higher on Tuesday, while MP Materials gained more than 5% following a jump of nearly 14% in the previous session . American Resources Corp shares climbed about 4% after rallying 20% a day earlier.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/23/why-are-mp-materials-usa-rare-earth-stocks-rallying-again-on-wednesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:59661e40bc4c9124",
-      "titleEn": "SanDisk stock faces a fresh threat heading into 2027",
-      "summaryEn": "SanDisk stock NASDAQ:SNDK fell 6% to $86.34 on Tuesday after the US Congress approved tougher semiconductor export restrictions, adding to concerns about the flash memory specialist's growth prospects heading into 2027. The stock underperformed semiconductor peers, with Micron Technology falling 3.3% and Nvidia losing 4.6%. The sell-off comes just days after Wells Fargo slashed its SanDisk price target by nearly 39%, questioning the sustainability of the company's earnings.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/23/sandisk-stock-faces-a-fresh-threat-heading-into-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a3793b9a59f4af17",
-      "titleEn": "Stripe's Bridge Reworks Its Business Model to Become a Bank",
-      "summaryEn": "Stripe ’s new bank, Bridge National Trust Bank , will start with fewer activities and more executives than it originally planned. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); In the 10 months between receiving preliminary approval for a national trust bank charter and securing final authorization, Stripe-owned Bridge revised some of the fundamental assumptions about how it would operate, acquire customers and make money.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/banking/2026/stripes-bridge-reworks-its-business-model-to-become-a-bank/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b876992bcbe740a2",
-      "titleEn": "Jim Cramer names 5 stocks that could build generational wealth",
-      "summaryEn": "CNBC's Jim Cramer has identified five stocks that he believes could help investors build wealth over the next 10 to 20 years, spanning several fast-growing industries. Speaking on Tuesday's Mad Money, Cramer named SpaceX, Anthropic, Eli Lilly, Amazon and Apple as companies with compelling long-term prospects. The host suggested holding the stocks alongside an S&P 500 index fund, dividing the money earmarked for individual shares equally among the five companies and gradually adding to those positions.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/23/jim-cramer-names-5-stocks-that-could-build-generational-wealth/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:fdadae002ed69f00",
-      "titleEn": "Top 4 FTSE 100 stock picks 2027: Rolls-Royce, IAG, Barclays, Legal &amp; General",
-      "summaryEn": "The FTSE 100 Index has jumped by 9% this year and is hovering around its all-time high of 11,026. It has soared by over 11.75% from its lowest point this year, and analysts are largely bullish on the index. Citigroup expects that it will jump 11,800, while UBS sees it rising to 11,500. This article looks at some of the top stock picks for next year. IAG, the parent company of British Airways, Aer Lingus, and Iberia, has jumped by 10% this year, bringing its five-year gains to 230%. These gains happened even as the company went through major challenges as jet fuel prices surged and as it faced travel disruptions. IAG stock will likely continue doing well next year because of the falling jet fuel prices. IATA data shows that the average jet fuel price has dropped by 22.6% on a month-on-month basis.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/23/top-4-ftse-100-stock-picks-2027-rolls-royce-iag-barclays-legal-general/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a84e8668d246935f",
-      "titleEn": "Nvidia stock: Huang hands NVDA shareholders a reason to be optimistic",
-      "summaryEn": "Nvidia CEO Jensen Huang struck a bullish tone heading into 2027, saying the company's plan to rent out advanced AI chips rather than sell them outright could prove “fantastic” for shareholders and create one of the world's largest recurring revenue businesses. The proposal, which aims to curb chip smuggling into China while tightening oversight of Nvidia's technology, could mark a significant shift in the company's business model. Huang first outlined the approach in his opening statement for a closed-door briefing with the House Intelligence Committee, his third appearance before Congress this month.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/23/nvidia-stock-huang-hands-nvda-shareholders-a-reason-to-be-optimistic/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c1fc7ce05747d2ad",
-      "titleEn": "Tencent stock flashes death cross, bearish flag patterns as AI spending continues",
-      "summaryEn": "Tencent Holdings stock has remained in a bear market this year as concerns about its spending continued. It has dropped by over 47% from its highest point last year. Notably, it has formed a death cross pattern, pointing to more downside in the near term. Tencent Holdings is the second-biggest Chinese company after China Construction Bank, which has a market capitalization of over $455 billion. Tencent is valued at $400 billion, thanks to its many holdings, including Riot Games, Miniclip, Tencent Music Group, WeChat, and Tencent Pictures, among others. Like other large Chinese technology companies, its stock has plunged this year because of the slowing revenue growth and its substantial spending on AI. It is spending billions of dollars in the AI space, with its AI models gaining market share. Third-party data shows that Hy4, its AI model is beating some other AI models.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/23/tencent-stock-flashes-death-cross-bearish-flag-patterns-as-ai-spending-continues/",
       "published": null
     }
   ]
