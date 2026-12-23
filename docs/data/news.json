@@ -1,8 +1,170 @@
 {
-  "generatedAt": "2026-12-23T10:34:19.147661Z",
+  "generatedAt": "2026-12-23T17:33:07.537854Z",
   "sourceCount": 1,
-  "count": 14,
+  "count": 24,
   "items": [
+    {
+      "id": "stockanalysis:6a7d24f0e733554d",
+      "titleEn": "Broadcom stock rises as this analyst upgrades AVGO to Buy",
+      "summaryEn": "Broadcom shares are rising on Wednesday as fresh analyst backing and continued optimism about its artificial intelligence business help the chipmaker recover from the previous session's sell-off. AVGO stock gained around 1.6% to $395.22 at 12:08 AM ET, after falling 2.7% on Tuesday amid a broader semiconductor sell-off triggered by proposed US restrictions on advanced chip exports to China. An upgrade from Erste Group and improving sentiment across the semiconductor sector are supporting the rebound.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/broadcom-stock-rises-as-this-analyst-upgrades-to-buy/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:852d11bea0fa9e58",
+      "titleEn": "What SAP's $3 Billion Pigment Pursuit Says About ERP's Year of Rapid Change",
+      "summaryEn": "The money is moving upstream. SAP’s Pigment pursuit signals that ERP providers see growing commercial value in shaping financial decisions, not just managing transactions. Embedded finance is getting a new front door. AI-enabled planning could make payments, credit and treasury products inputs into business decisions rather than services sourced after the fact. Banks risk losing influence without losing transactions. Financial institutions could retain the balance sheets and infrastructure that power financial services while ERP providers increasingly control product discovery, selection and distribution.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.pymnts.com/news/b2b-payments/2026/what-sap-3-billion-dollar-pigment-pursuit-says-about-erp-year-rapid-change/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:9ce4108f2267c1db",
+      "titleEn": "What's happening with New Era Energy stock today?",
+      "summaryEn": "New Era Energy & Digital NUAI stock soared on Dec. 23 after the digital infrastructure specialist announced a multibillion-dollar agreement with a leading artificial intelligence (AI) company. The landmark deal represents a significant breakthrough for NUAI as it looks to capitalize on the seemingly insatiable demand for computing capacity. Note that New Era Energy shares are now trading at more than 3x their price in early November.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/whats-happening-with-new-era-energy-stock-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c0292d2828041cd8",
+      "titleEn": "Heavily shorted and beaten down: Are Archer and Joby ripe for a short squeeze?",
+      "summaryEn": "Electric Vertical Take-Off and Landing (eVTOL) stocks like Joby Aviation JOBY and Archer Aviation (ACHR) have had a rough performance this year as they continued their cash burn, and as they expanded their businesses to the defense sector. Joby has plunged by 73% this year, while ACHR is down by 63%. So, will these stocks rebound or crash further next year? eVTOL stocks like Archer and Joby Aviation slumped this year, even as they expanded their businesses to the defense sector. Joby, which is backed by Toyota, acquired Resonant Sciences in a $500 million deal, with $450 million of this being in cash. This deal gave it access to solutions like Radio Frequency, sensors, radar, and electronic warfare systems. In its last earnings, Joby said that Radiant had crossed $100 million in trailing twelve months' revenue. Archer Aviation has also expanded to this industry, a move it accelerated after acquiring Boeing’s Insitu business recently. This is a profitable uncrewed aircraft systems business with over $200 million in annual revenue and deployments in over 35 countries.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/23/heavily-shorted-and-beaten-down-are-archer-and-joby-ripe-for-a-short-squeeze/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b3b8eaf12296a1ad",
+      "titleEn": "Why Anthropic shares are rallying over 9% on Wednesday?",
+      "summaryEn": "Anthropic shares are rallying on Wednesday, recovering from a sharp two-session sell-off following the company's inclusion in the Nasdaq-100 index. ANT stock rose 9.3% to $150.66 at 10:32 AM ET, putting it among the strongest performers in the technology sector. The rebound followed a 7.17% decline on Tuesday and a 4.24% drop on Monday, when Anthropic began trading as part of the Nasdaq-100.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:839636e8f9e18585",
+      "titleEn": "Why is SpaceX stock gaining 5% today?",
+      "summaryEn": "SpaceX stock SPCX gained 5% on Wednesday after a report that Elon Musk's company will become Nvidia's largest revenue source in 2027, alongside renewed analyst optimism following the successful Starship Flight 16 mission. According to a New York Times report citing sources familiar with both companies, SpaceX has $250 billion worth of Nvidia chips on order . The reported deal could provide Nvidia with a significant source of demand as investors assess the chipmaker's sales outlook amid export restrictions and other uncertainties.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/23/why-is-spacex-stock-gaining-5-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0b562e043c9e5d61",
+      "titleEn": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
+      "summaryEn": "(Kitco News) - Spot gold fell to fresh session lows on Wednesday morning after the latest data showed the U.S. housing market declining beyond expectations in November. New home sales fell 11.1% last month, nearly double the expected 5.8% decrease, the U.S. Census Bureau and the U.S. Department of Housing and Urban Development announced. New home sales came in at a seasonally adjusted annualized rate of 562,000 in November. The numbers were far worse than forecasts, as the market consensus expected sales of 652,000 units. October’s sales were also revised down to 632,000 from 643,000 units.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-23/gold-price-dips-3574oz-us-new-home-sales-fall-111-november",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ea86cf76a42059fa",
+      "titleEn": "Michael Burry shorts Palo Alto Networks and CrowdStrike: Will the bet pay off?",
+      "summaryEn": "Palo Alto Networks PANW and CrowdStrike (CRWD) stocks have had a spectacular year, rising by 166% and 114%, respectively. In contrast, the S&P 500 and Nasdaq 100 indices have risen by less than 10%. These cybersecurity stocks have jumped for a good reason: concerns about hacking have soared to a record high, with many large companies like Allstate and Binance becoming victims. Also, there are concerns that the ongoing AI and quantum advancement will lead to more vulnerabilities. Most analysts expect that cybersecurity spending will keep surging in the foreseeable future. According to IDC, global cybersecurity spending is expected to surge to $361 billion next year, up by 12.1% from this year. Gartner predicts the figure to hit $276 billion. In a report, GlobalX said that AI may trigger a major cybersecurity upgrade next year.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/michael-burry-shorts-palo-alto-networks-and-crowdstrike-will-the-bet-pay-off/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:88dac5af3cc01181",
+      "titleEn": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in early U.S. trading Wednesday, with gold surrendering its overnight gains and silver approaching $40 an ounce as investors digest the final major U.S. economic releases of the year. Elevated Treasury yields and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals, while crude oil prices have fallen sharply. Spot gold was last trading at $3,576.20 an ounce, down $22.30, or 0.62%, while silver was trading at $40.740 an ounce, down $0.720, or 1.74%. The gold price in Canadian dollars was trading at C$5,154.03 an ounce and the silver price in Canadian dollars was trading at C$58.470 an ounce at 8:59 a.m. ET. The U.S. economy expanded at an annualized rate of 4.3% in the third quarter, according to the Commerce Department&#x27;s third GDP estimate released Wednesday morning . The growth rate was unchanged from the second estimate but remained substantially above the initial estimate of 3.4%, representing the strongest quarterly economic expansion since the third quarter of 2023. Upward revisions to investment and exports offset a downward revision to consumer spending growth, which was revised to 3.9% from 4.2%. The latest U.S. inflation data showed that price pressures remain stubbornly elevated. The Bureau of Economic Analysis reported Wednesday that the personal consumption expenditures (PCE) price index increased 0.1% in November and 3.8% from a year earlier. While the monthly increase was in line with expectations, annual headline inflation exceeded economists&#x27; forecasts of 3.7%.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a6da2e26f517faff",
+      "titleEn": "Spot gold at $3,582/oz after U.S. weekly jobless claims hold at 181k",
+      "summaryEn": "(Kitco News) - Gold prices are trading below $3,600 this morning following the release of better than expected labor market data after the number of Americans filing new claims for unemployment benefits came in below economists’ forecasts. Initial claims for state unemployment benefits came in at a seasonally adjusted 181,000 for the week ending December 19, the Labor Department announced on Wednesday. The number was below expectations, as consensus estimates forecasted a reading of 190,000 claims. The previous week’s figure was unrevised at 181,000. The gold market slipped into negative territory following the 8:30 a.m. ET release, with the spot price dropping below $3,600 and last trading at $3,582.03 per ounce for a loss of 0.47% on the session.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-23/spot-gold-3582oz-after-us-weekly-jobless-claims-hold-181k",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:bbfca4600d678897",
+      "titleEn": "Mastercard Says Electronics Spending Powers Holiday Sales",
+      "summaryEn": "American shoppers have set their sights on new gadgets this holiday season, new Mastercard research shows. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The company’s latest SpendingPulse figures show American retail sales up 5.7% — a figure not adjusted for inflation — between Nov. 1 and Dec. 20, driven by strong spending on electronics.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.pymnts.com/news/retail/2026/mastercard-says-electronics-spending-powers-holiday-sales/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:69ac022cc4b9cade",
+      "titleEn": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November",
+      "summaryEn": "(Kitco News) - The gold market is trading at session lows after the latest economic data showed sales of durable goods last month declined well beyond expectations. The Commerce Department announced Wednesday that U.S. durable goods orders fell 1.6% in November, following October’s revised increase of 0.1%. The data was far worse than expectations, as the consensus view of economists called for a decrease of 0.6%. Core durable goods, which strip out the volatile transportation sector, fell 0.2% in November, also well below the consensus forecast for a 0.5% increase, while October’s core print was unrevised at 0.5%.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-23/gold-price-3582oz-after-us-durable-goods-surprise-16-drop-november",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:73258f2f987cf2b1",
+      "titleEn": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3",
+      "summaryEn": "(Kitco News) - Gold prices fell below $3,600 support after the latest data showed November PCE in line with forecasts while the U.S. economy showed continued strength in Q3 as growth increased in line with expectations. The Bureau of Economic Analysis announced that November core PCE came in at 0.2% in line with the consensus forecast for a 0.2% increase and following the 0.3% print in October. Headline PCE rose 0.1% last month against the expectation for a 0.1% rise and following October’s 0.3% increase. Meanwhile, the final reading of the third-quarter Gross Domestic Product showed the economy grew 4.3% between July and September, up from 2.2% in the second quarter. The data was in line with economists&#x27; expectations, as consensus forecasts were looking for a growth rate of 4.3%.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e817e46772c901f4",
+      "titleEn": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2%in November, final GDP rises 4.3% in Q3",
+      "summaryEn": "(Kitco News) - Gold prices fell below $3,600 support after the latest data showed November PCE in line with forecasts while the U.S. economy showed continued strength in Q3 as growth increased in line with expectations. The Bureau of Economic Analysis announced that November core PCE came in at 0.2% in line with the consensus forecast for a 0.2% increase and following the 0.3% print in October. Headline PCE rose 0.1% last month against the expectation for a 0.1% rise and following October’s 0.3% increase. Meanwhile, the final reading of the third-quarter Gross Domestic Product showed the economy grew 4.3% between July and September, up from 2.2% in the second quarter. The data was in line with economists&#x27; expectations, as consensus forecasts were looking for a growth rate of 4.3%.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02in-november-final-gdp",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:33b04f81b6bbd3cd",
+      "titleEn": "Nu Holdings stock analysis: time to buy a growth company at bargain prices?",
+      "summaryEn": "Nu Holdings stock has underperformed the market this year. It has fallen by over 23% this year, with most of the selling happening after the recent Brazilian election. It was trading at $13.12 on Tuesday, up by over 17% from its lowest level this year. So, is this a good buying opportunity for one of the fastest-growing fintech companies? Nu Holdings, a top Brazilian fintech company, has done well this year as its growth in Brazil, Mexico, and other Latin American markets accelerated. Its last earnings report showed that Nu’s business is growing, with its revenue hitting $6.3 billion in the third quarter. This revenue was up by 37% from a year earlier. The company’s growth has happened as more users entered its ecosystem. Its customers soared to 143 million from 127 million in the second quarter. This growth was much higher than the 89 million it had in the same period last year. Notably, it has become the biggest digital bank in Mexico with 16.6 million customers, up by 27% from a year earlier. The same trend happened in Colombia, where its customers rose to 6.1 million.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/23/nu-holdings-stock-analysis-time-to-buy-a-growth-company-at-bargain-prices/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e4b16d97919c4569",
+      "titleEn": "Micron, SanDisk and SK Hynix stocks: why the memory-chip trade is back in focus",
+      "summaryEn": "Micron Technology (NASDAQ: MU) and SanDisk (NASDAQ: SNDK) surrendered early premarket gains on Wednesday as investors weighed President Donald Trump's reservations about sweeping semiconductor export restrictions against renewed signs of strength in artificial intelligence spending. Both stocks were down around 0.4% at approximately 7:03 am ET, following Tuesday's respective declines of 3.3% and 6%. SK Hynix's US-listed shares also edged lower after the South Korean chipmaker closed 0.42% down in Seoul.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/micron-sandisk-and-sk-hynix-stocks-why-the-memory-chip-trade-is-back-in-focus/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:bc7e10a463d1c5e1",
+      "titleEn": "After a brutal 2026, can Alibaba stock bounce back in 2027?",
+      "summaryEn": "Alibaba stock has slumped over the past 15 months as the company has continued its spending spree and competition in the industry has intensified. BABA has fallen to $84.65, its lowest level since January last year and 55% below its highest point in September last year. Its market capitalization has also dropped from over $450 billion to $209 billion. So, will the stock rebound or fall further next year? BABA stock has plunged in the past 15 months as the company has faced several headwinds, including its soaring capital expenditures and free cash outflows.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/23/after-a-brutal-2026-can-alibaba-stock-bounce-back-in-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:12b73b07a29332dc",
+      "titleEn": "Why are MP Materials, USA Rare Earth stocks rallying again on Wednesday?",
+      "summaryEn": "US rare earth-linked stocks extended their rally for a second day in premarket trading on Wednesday after a Reuters report said China was considering broad new restrictions on rare earth exports in retaliation for US legislation tightening controls on artificial intelligence chips. US Rare Earth stock rose 5.5% after closing 7% higher on Tuesday, while MP Materials gained more than 5% following a jump of nearly 14% in the previous session . American Resources Corp shares climbed about 4% after rallying 20% a day earlier.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/why-are-mp-materials-usa-rare-earth-stocks-rallying-again-on-wednesday/",
+      "published": null
+    },
     {
       "id": "stockanalysis:59661e40bc4c9124",
       "titleEn": "SanDisk stock faces a fresh threat heading into 2027",
@@ -19,6 +181,15 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.pymnts.com/news/banking/2026/stripes-bridge-reworks-its-business-model-to-become-a-bank/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:b876992bcbe740a2",
+      "titleEn": "Jim Cramer names 5 stocks that could build generational wealth",
+      "summaryEn": "CNBC's Jim Cramer has identified five stocks that he believes could help investors build wealth over the next 10 to 20 years, spanning several fast-growing industries. Speaking on Tuesday's Mad Money, Cramer named SpaceX, Anthropic, Eli Lilly, Amazon and Apple as companies with compelling long-term prospects. The host suggested holding the stocks alongside an S&P 500 index fund, dividing the money earmarked for individual shares equally among the five companies and gradually adding to those positions.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/23/jim-cramer-names-5-stocks-that-could-build-generational-wealth/",
       "published": null
     },
     {
@@ -46,87 +217,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/23/tencent-stock-flashes-death-cross-bearish-flag-patterns-as-ai-spending-continues/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c0db434a882af53c",
-      "titleEn": "Why is South Korea's KOSPI surging despite another US chip stock rout?",
-      "summaryEn": "South Korea's KOSPI surged more than 2% in early trading on Wednesday as overseas investors returned to the buying side and semiconductor shares recovered from Tuesday's sharp sell-off. The benchmark opened 0.53% higher at 5,200.64 and climbed to 5,312.77 by 9:39 am local time, following a 2.21% decline to 5,173.41 in the previous session. The rebound came despite heavy losses across US semiconductor stocks and mounting uncertainty surrounding Washington's proposed export restrictions on China.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/23/why-is-south-koreas-kospi-surging-despite-another-us-chip-stock-rout/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:39a7f8ace91306b6",
-      "titleEn": "Gold and silver prices decline for third straight session as investors brace for key PCE data – Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in late-afternoon U.S. trading Tuesday, although both precious metals have recovered from their session lows following a much larger-than-expected decline in U.S. consumer confidence. Gold remains below $3,600 an ounce as expectations for further Federal Reserve interest rate increases continue to weigh on the precious metal, while surging crude oil prices are heightening inflation concerns ahead of Wednesday&#x27;s key U.S. economic releases. Spot gold was last trading at $3,595.50 an ounce, down $22.20, or 0.61%, while silver was trading at $41.350 an ounce, down $0.620, or 1.48%. The gold price in Canadian dollars was trading at C$5,162.09 and the silver price in Canadian dollars was trading at C$59.320 at 4:28 p.m. ET. U.S. consumer confidence deteriorated sharply in December, with the Conference Board&#x27;s Consumer Confidence Index falling 10.2 points to 92.2 from November&#x27;s downwardly revised reading of 102.4 , well below economists&#x27; expectations for a reading of 103.3. The Present Situation Index declined 11.4 points to 119.9, while the Expectations Index fell 9.2 points to 73.8, slipping below the 80-point threshold historically associated with heightened recession risks. Concerns about persistent inflation, elevated borrowing costs and deteriorating employment prospects weighed on consumer confidence, reversing most of November&#x27;s improvement. The latest survey adds to evidence that the Federal Reserve faces an increasingly challenging economic backdrop heading into 2027, with weakening household confidence coinciding with persistent inflationary pressures.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:32990ae916719f9e",
-      "titleEn": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
-      "summaryEn": "US stocks ended lower on Tuesday as semiconductor shares came under pressure following the House of Representatives’ passage of legislation aimed at restricting China’s access to advanced American chip technology. The move revived concerns about AI-related trade tensions and halted a four-session rally across major indexes. The Nasdaq Composite fell 1.08% to close at 24,737.66, while the S&P 500 declined 0.45% to 7,318.12.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:cdda83f87ee46796",
-      "titleEn": "Shopify Gives Merchants AI Agents to Build Custom Software",
-      "summaryEn": "&#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); Dubbed “ Shell ,” the app is the first release from Shopify’s incubator for experimental, early products, Shopify Labs, according to the release. Because software built with the app can take any shape, the launch of Shell also marks Shopify’s first step in expanding its core infrastructure beyond merchants that offer physical products and toward businesses offering services, membership, digital products and courses, the release said.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.pymnts.com/news/retail/2026/shopify-gives-merchants-ai-agents-to-build-custom-software/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:2f26bd10720e379d",
-      "titleEn": "Anthropic AI safety risks exposed as METR finds gaps in internal oversight",
-      "summaryEn": "Anthropic's internal AI safety controls may be insufficient to detect advanced artificial intelligence agents attempting to evade monitoring or sabotage the company's model development, according to an independent evaluation by the nonprofit research organisation METR. The findings, published on Tuesday following an assessment conducted inside the $1.8 trillion technology company, raise questions about whether AI developers can adequately supervise increasingly autonomous systems used to build and improve their own technology. METR researchers said it was “plausible” that Anthropic's most advanced internal models “were already capable of meaningfully sabotaging Anthropic's internal oversight and model development pipeline without getting caught, if they were motivated to do so”.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/anthropic-ai-safety-risks-exposed-as-metr-finds-gaps-in-internal-oversight/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f9738da79d0f7745",
-      "titleEn": "Why Meta stock is rising even as KeyBanc cuts price target",
-      "summaryEn": "Meta Platforms META stock gained 1.6% on Tuesday even as KeyBanc Capital Markets lowered its price target on the company, citing higher-than-expected costs associated with its artificial intelligence ambitions. KeyBanc cut its price target to $880 from $905 while maintaining an Overweight rating on the stock. The brokerage said investors should look beyond near-term expense pressures and focus on the company's future monetization opportunities.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/why-meta-stock-is-rising-even-as-keybanc-cuts-price-target/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:034cd4c1ef5408ad",
-      "titleEn": "Coherent stock plunges 14% as US chip export curbs trigger AI selloff",
-      "summaryEn": "Coherent COHR shares plunged as much as 14% on Tuesday as semiconductor and artificial intelligence infrastructure stocks sold off following congressional approval of legislation tightening US controls on advanced chip exports and semiconductor manufacturing equipment. The selloff extended across optical networking and semiconductor-related companies, with investors concerned about potential supply chain disruptions, tighter export restrictions and possible retaliation from China. Specialty semiconductor wafer substrate manufacturer AXT Inc. and optical networking companies Lumentum and Applied Optoelectronics also fell as much as 15%.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/coherent-stock-plunges-14-as-us-chip-export-curbs-trigger-ai-selloff/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8b2a93d9d9a70fd1",
-      "titleEn": "CoreWeave shares slide after stark warning: 'company could go bankrupt'",
-      "summaryEn": "CoreWeave shares are tumbling on Tuesday as investors reassess the risks surrounding the AI cloud provider's debt-heavy expansion. CRWV stock was down around 6.5% in midday trading, extending losses after the company was removed from the Nasdaq-100 index on Monday. The decline comes despite a recent rally and a fresh price-target increase from Cantor Fitzgerald.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/22/coreweave-shares-slide-after-stark-warning-company-could-go-bankrupt/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:9cc613ec36524f3c",
-      "titleEn": "What's driven Xerox stock higher and can it retain gains?",
-      "summaryEn": "Xerox Holdings XRX shares opened higher on Tuesday morning as investors continued betting on an unlikely beneficiary of the growing cybersecurity threat – the humble office printer. While XRX has since surrendered its entire intraday gains, unusually high short interest suggests the volatility could persist heading into 2027. Despite the recent rally, however, Xerox stock remains down some 70% versus its year-to-date high of $3.62 in mid-September.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/22/whats-driven-xerox-stock-higher-and-can-it-retain-gains/",
       "published": null
     }
   ]
