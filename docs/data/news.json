@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-24T02:31:48.038236Z",
+  "generatedAt": "2026-12-24T09:19:54.309657Z",
   "sourceCount": 1,
-  "count": 14,
+  "count": 10,
   "items": [
+    {
+      "id": "stockanalysis:1c8f41f3e11943eb",
+      "titleEn": "Top 4 Nifty 50 stocks to watch in 2027: Infosys, ICICI, Reliance, Jio Financial",
+      "summaryEn": "The Nifty 50 Index has rebounded in the past three months. After bottoming at 22,178 in October, it jumped by 18% to a high of 26,162 on November 30. Recently, however, the benchmark has retreated to 25,325. This article looks at some of the top Indian stocks to watch in 2027, including Infosys, ICICI, Reliance Industries, and Jio Financial. Global IT consulting stocks have been under intense pressure this year. It dropped to ₹1,094 on Thursday, continuing a downward trend that started in 2024 when it peaked at 2,000. Similarly, Tata Consultancy dropped to ₹2,480, down by 45% from its highest point in 2024, while Wipro fell to ₹184 from a high of ₹324 in January 2025. Other global firms like Accenture and Cognizant have had a similar performance. Infosys, one of the top IT consulting firms in the world, is seeing slow growth as the AI disruption continues. Its last earnings report showed that revenue rose by just 1.2% in the third quarter to $5.14 billion, with its free cash flow falling by 15.7% to $928 million.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/24/top-4-nifty-50-stocks-to-watch-in-2027-infosys-icici-reliance-jio-financial/",
+      "published": null
+    },
     {
       "id": "stockanalysis:20fb9cd54345700c",
       "titleEn": "Precious metals recover as Wall Street rallies, investors weigh mixed U.S. economic data – Kitco PM Report",
@@ -82,51 +91,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/23/whats-happening-with-new-era-energy-stock-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c0292d2828041cd8",
-      "titleEn": "Heavily shorted and beaten down: Are Archer and Joby ripe for a short squeeze?",
-      "summaryEn": "Electric Vertical Take-Off and Landing (eVTOL) stocks like Joby Aviation JOBY and Archer Aviation (ACHR) have had a rough performance this year as they continued their cash burn, and as they expanded their businesses to the defense sector. Joby has plunged by 73% this year, while ACHR is down by 63%. So, will these stocks rebound or crash further next year? eVTOL stocks like Archer and Joby Aviation slumped this year, even as they expanded their businesses to the defense sector. Joby, which is backed by Toyota, acquired Resonant Sciences in a $500 million deal, with $450 million of this being in cash. This deal gave it access to solutions like Radio Frequency, sensors, radar, and electronic warfare systems. In its last earnings, Joby said that Radiant had crossed $100 million in trailing twelve months' revenue. Archer Aviation has also expanded to this industry, a move it accelerated after acquiring Boeing’s Insitu business recently. This is a profitable uncrewed aircraft systems business with over $200 million in annual revenue and deployments in over 35 countries.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/23/heavily-shorted-and-beaten-down-are-archer-and-joby-ripe-for-a-short-squeeze/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b3b8eaf12296a1ad",
-      "titleEn": "Why Anthropic shares are rallying over 9% on Wednesday?",
-      "summaryEn": "Anthropic shares are rallying on Wednesday, recovering from a sharp two-session sell-off following the company's inclusion in the Nasdaq-100 index. ANT stock rose 9.3% to $150.66 at 10:32 AM ET, putting it among the strongest performers in the technology sector. The rebound followed a 7.17% decline on Tuesday and a 4.24% drop on Monday, when Anthropic began trading as part of the Nasdaq-100.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/23/why-anthropic-shares-are-rallying-over-9-on-wednesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:839636e8f9e18585",
-      "titleEn": "Why is SpaceX stock gaining 5% today?",
-      "summaryEn": "SpaceX stock SPCX gained 5% on Wednesday after a report that Elon Musk's company will become Nvidia's largest revenue source in 2027, alongside renewed analyst optimism following the successful Starship Flight 16 mission. According to a New York Times report citing sources familiar with both companies, SpaceX has $250 billion worth of Nvidia chips on order . The reported deal could provide Nvidia with a significant source of demand as investors assess the chipmaker's sales outlook amid export restrictions and other uncertainties.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/23/why-is-spacex-stock-gaining-5-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0b562e043c9e5d61",
-      "titleEn": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
-      "summaryEn": "(Kitco News) - Spot gold fell to fresh session lows on Wednesday morning after the latest data showed the U.S. housing market declining beyond expectations in November. New home sales fell 11.1% last month, nearly double the expected 5.8% decrease, the U.S. Census Bureau and the U.S. Department of Housing and Urban Development announced. New home sales came in at a seasonally adjusted annualized rate of 562,000 in November. The numbers were far worse than forecasts, as the market consensus expected sales of 652,000 units. October’s sales were also revised down to 632,000 from 643,000 units.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-23/gold-price-dips-3574oz-us-new-home-sales-fall-111-november",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ea86cf76a42059fa",
-      "titleEn": "Michael Burry shorts Palo Alto Networks and CrowdStrike: Will the bet pay off?",
-      "summaryEn": "Palo Alto Networks PANW and CrowdStrike (CRWD) stocks have had a spectacular year, rising by 166% and 114%, respectively. In contrast, the S&P 500 and Nasdaq 100 indices have risen by less than 10%. These cybersecurity stocks have jumped for a good reason: concerns about hacking have soared to a record high, with many large companies like Allstate and Binance becoming victims. Also, there are concerns that the ongoing AI and quantum advancement will lead to more vulnerabilities. Most analysts expect that cybersecurity spending will keep surging in the foreseeable future. According to IDC, global cybersecurity spending is expected to surge to $361 billion next year, up by 12.1% from this year. Gartner predicts the figure to hit $276 billion. In a report, GlobalX said that AI may trigger a major cybersecurity upgrade next year.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/23/michael-burry-shorts-palo-alto-networks-and-crowdstrike-will-the-bet-pay-off/",
       "published": null
     }
   ]
