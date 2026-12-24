@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T22:10:09.220982Z",
+  "generatedAt": "2026-12-24T02:31:48.038236Z",
   "sourceCount": 1,
-  "count": 20,
+  "count": 14,
   "items": [
     {
       "id": "stockanalysis:20fb9cd54345700c",
@@ -10,6 +10,15 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c1e566f8a656639e",
+      "titleEn": "Gold will rally on currency debasement, silver set to outperform, PGM prices could rebound on supply dip – Sprott's McIntyre",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – Gold investors will begin to take their cues from the money supply in 2027, and silver is poised to outperform the field once again, while supply destruction in platinum -group metals could spur a price rebound, according to Ryan McIntyre, Senior Managing Partner at Sprott Inc. In an exclusive Outlook interview, McIntyre told Kitco News that Sprott expects 2027 will see more milestones within the precious metal’s multi-year structural rally.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-23/gold-will-rally-currency-debasement-silver-set-outperform-pgm-prices-could",
       "published": null
     },
     {
@@ -118,69 +127,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/23/michael-burry-shorts-palo-alto-networks-and-crowdstrike-will-the-bet-pay-off/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:88dac5af3cc01181",
-      "titleEn": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in early U.S. trading Wednesday, with gold surrendering its overnight gains and silver approaching $40 an ounce as investors digest the final major U.S. economic releases of the year. Elevated Treasury yields and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals, while crude oil prices have fallen sharply. Spot gold was last trading at $3,576.20 an ounce, down $22.30, or 0.62%, while silver was trading at $40.740 an ounce, down $0.720, or 1.74%. The gold price in Canadian dollars was trading at C$5,154.03 an ounce and the silver price in Canadian dollars was trading at C$58.470 an ounce at 8:59 a.m. ET. The U.S. economy expanded at an annualized rate of 4.3% in the third quarter, according to the Commerce Department&#x27;s third GDP estimate released Wednesday morning . The growth rate was unchanged from the second estimate but remained substantially above the initial estimate of 3.4%, representing the strongest quarterly economic expansion since the third quarter of 2023. Upward revisions to investment and exports offset a downward revision to consumer spending growth, which was revised to 3.9% from 4.2%. The latest U.S. inflation data showed that price pressures remain stubbornly elevated. The Bureau of Economic Analysis reported Wednesday that the personal consumption expenditures (PCE) price index increased 0.1% in November and 3.8% from a year earlier. While the monthly increase was in line with expectations, annual headline inflation exceeded economists&#x27; forecasts of 3.7%.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a6da2e26f517faff",
-      "titleEn": "Spot gold at $3,582/oz after U.S. weekly jobless claims hold at 181k",
-      "summaryEn": "(Kitco News) - Gold prices are trading below $3,600 this morning following the release of better than expected labor market data after the number of Americans filing new claims for unemployment benefits came in below economists’ forecasts. Initial claims for state unemployment benefits came in at a seasonally adjusted 181,000 for the week ending December 19, the Labor Department announced on Wednesday. The number was below expectations, as consensus estimates forecasted a reading of 190,000 claims. The previous week’s figure was unrevised at 181,000. The gold market slipped into negative territory following the 8:30 a.m. ET release, with the spot price dropping below $3,600 and last trading at $3,582.03 per ounce for a loss of 0.47% on the session.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-23/spot-gold-3582oz-after-us-weekly-jobless-claims-hold-181k",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:bbfca4600d678897",
-      "titleEn": "Mastercard Says Electronics Spending Powers Holiday Sales",
-      "summaryEn": "American shoppers have set their sights on new gadgets this holiday season, new Mastercard research shows. &#916; document.getElementById( \"ak_js_1\" ).setAttribute( \"value\", ( new Date() ).getTime() ); The company’s latest SpendingPulse figures show American retail sales up 5.7% — a figure not adjusted for inflation — between Nov. 1 and Dec. 20, driven by strong spending on electronics.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.pymnts.com/news/retail/2026/mastercard-says-electronics-spending-powers-holiday-sales/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:69ac022cc4b9cade",
-      "titleEn": "Gold price at $3,582/oz after U.S. durable goods surprise with -1.6% drop in November",
-      "summaryEn": "(Kitco News) - The gold market is trading at session lows after the latest economic data showed sales of durable goods last month declined well beyond expectations. The Commerce Department announced Wednesday that U.S. durable goods orders fell 1.6% in November, following October’s revised increase of 0.1%. The data was far worse than expectations, as the consensus view of economists called for a decrease of 0.6%. Core durable goods, which strip out the volatile transportation sector, fell 0.2% in November, also well below the consensus forecast for a 0.5% increase, while October’s core print was unrevised at 0.5%.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-23/gold-price-3582oz-after-us-durable-goods-surprise-16-drop-november",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:73258f2f987cf2b1",
-      "titleEn": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2% in November, final GDP rises 4.3% in Q3",
-      "summaryEn": "(Kitco News) - Gold prices fell below $3,600 support after the latest data showed November PCE in line with forecasts while the U.S. economy showed continued strength in Q3 as growth increased in line with expectations. The Bureau of Economic Analysis announced that November core PCE came in at 0.2% in line with the consensus forecast for a 0.2% increase and following the 0.3% print in October. Headline PCE rose 0.1% last month against the expectation for a 0.1% rise and following October’s 0.3% increase. Meanwhile, the final reading of the third-quarter Gross Domestic Product showed the economy grew 4.3% between July and September, up from 2.2% in the second quarter. The data was in line with economists&#x27; expectations, as consensus forecasts were looking for a growth rate of 4.3%.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02-november-final-gdp-rises",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e817e46772c901f4",
-      "titleEn": "Spot gold slips below $3,600/oz as U.S. Core PCE rises 0.2%in November, final GDP rises 4.3% in Q3",
-      "summaryEn": "(Kitco News) - Gold prices fell below $3,600 support after the latest data showed November PCE in line with forecasts while the U.S. economy showed continued strength in Q3 as growth increased in line with expectations. The Bureau of Economic Analysis announced that November core PCE came in at 0.2% in line with the consensus forecast for a 0.2% increase and following the 0.3% print in October. Headline PCE rose 0.1% last month against the expectation for a 0.1% rise and following October’s 0.3% increase. Meanwhile, the final reading of the third-quarter Gross Domestic Product showed the economy grew 4.3% between July and September, up from 2.2% in the second quarter. The data was in line with economists&#x27; expectations, as consensus forecasts were looking for a growth rate of 4.3%.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-23/spot-gold-slips-below-3600oz-us-core-pce-rises-02in-november-final-gdp",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:33b04f81b6bbd3cd",
-      "titleEn": "Nu Holdings stock analysis: time to buy a growth company at bargain prices?",
-      "summaryEn": "Nu Holdings stock has underperformed the market this year. It has fallen by over 23% this year, with most of the selling happening after the recent Brazilian election. It was trading at $13.12 on Tuesday, up by over 17% from its lowest level this year. So, is this a good buying opportunity for one of the fastest-growing fintech companies? Nu Holdings, a top Brazilian fintech company, has done well this year as its growth in Brazil, Mexico, and other Latin American markets accelerated. Its last earnings report showed that Nu’s business is growing, with its revenue hitting $6.3 billion in the third quarter. This revenue was up by 37% from a year earlier. The company’s growth has happened as more users entered its ecosystem. Its customers soared to 143 million from 127 million in the second quarter. This growth was much higher than the 89 million it had in the same period last year. Notably, it has become the biggest digital bank in Mexico with 16.6 million customers, up by 27% from a year earlier. The same trend happened in Colombia, where its customers rose to 6.1 million.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/23/nu-holdings-stock-analysis-time-to-buy-a-growth-company-at-bargain-prices/",
       "published": null
     }
   ]
