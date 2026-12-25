@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T21:30:30.924818Z",
+  "generatedAt": "2026-12-25T01:47:04.992302Z",
   "sourceCount": 1,
-  "count": 6,
+  "count": 7,
   "items": [
     {
       "id": "stockanalysis:f2bd337e7a0a202a",
@@ -19,6 +19,15 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:a4e2cad171ad0cba",
+      "titleEn": "4 worst performing Dow Jones stocks of 2026: Can they rebound in 2027?",
+      "summaryEn": "The Dow Jones Index has had a muted performance this year, with the gains that happened in the first part of the year fading as technology stocks dropped. It was trading at 50,110, down by 8.64% from its highest point this year. This article looks at some of the top laggards this year and whether they will bounce back next year. Nike is the worst-performing company in the Dow Jones this year as it dropped by 48% this year and by 80% in the last five. This retreat has coincided with the weakness in other similar companies like Lululemon, Under Armour, and Adidas. Nike’s business has lost momentum because of a combination of its internal and external factors. Externally, demand for its products in China has fallen, while President Donald Trump’s tariffs have affected its business. Internally, some of its decisions, including sidelining its wholesale partners has affected its operations.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/24/4-worst-performing-dow-jones-stocks-of-2026-can-they-rebound-in-2027/",
       "published": null
     },
     {
