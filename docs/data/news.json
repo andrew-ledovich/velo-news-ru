@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T06:51:31.767133Z",
+  "generatedAt": "2026-12-26T13:52:18.322739Z",
   "sourceCount": 1,
-  "count": 7,
+  "count": 6,
   "items": [
     {
       "id": "stockanalysis:f2bd337e7a0a202a",
@@ -55,15 +55,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/24/michael-burry-is-short-morgan-stanley-what-next-for-the-stock-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:1c8f41f3e11943eb",
-      "titleEn": "Top 4 Nifty 50 stocks to watch in 2027: Infosys, ICICI, Reliance, Jio Financial",
-      "summaryEn": "The Nifty 50 Index has rebounded in the past three months. After bottoming at 22,178 in October, it jumped by 18% to a high of 26,162 on November 30. Recently, however, the benchmark has retreated to 25,325. This article looks at some of the top Indian stocks to watch in 2027, including Infosys, ICICI, Reliance Industries, and Jio Financial. Global IT consulting stocks have been under intense pressure this year. It dropped to ₹1,094 on Thursday, continuing a downward trend that started in 2024 when it peaked at 2,000. Similarly, Tata Consultancy dropped to ₹2,480, down by 45% from its highest point in 2024, while Wipro fell to ₹184 from a high of ₹324 in January 2025. Other global firms like Accenture and Cognizant have had a similar performance. Infosys, one of the top IT consulting firms in the world, is seeing slow growth as the AI disruption continues. Its last earnings report showed that revenue rose by just 1.2% in the third quarter to $5.14 billion, with its free cash flow falling by 15.7% to $928 million.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/24/top-4-nifty-50-stocks-to-watch-in-2027-infosys-icici-reliance-jio-financial/",
       "published": null
     }
   ]
