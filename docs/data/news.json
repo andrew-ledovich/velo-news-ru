@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2026-12-28T02:48:47.656213Z",
+  "generatedAt": "2026-12-28T10:33:21.931932Z",
   "sourceCount": 1,
-  "count": 6,
+  "count": 5,
   "items": [
+    {
+      "id": "stockanalysis:6d9e80dc7ad58524",
+      "titleEn": "Kospi Index and EWY ETF outlooks for 2027: Will South Korean stocks rebound?",
+      "summaryEn": "The Korea Composite Stock Price Index (Kospi) and the iShares MSCI South Korea ETF EWY have had a rollercoaster ride in 2026. Both surged to record highs in the first half of the year as investors piled into AI companies, before plunging 45% from those peaks. So, what next for these assets in 2027? A key catalyst for South Korean stocks is the potential ending of the US-Iran war, which will lead to lower inflation in the country. There are signs that the US, under President Donald Trump, is not interested in going back to war. Also, Democrats campaigned on ending the war, meaning that they will seek to defund it. There are also signs that, despite the bluster, the US wants out of the war. Axios reported that JD Vance and Scott Bessent wrote another letter to Iranians earlier this month. The letter demanded for more advanced talks directly with the United States. As it did with the first letter, Iran did not respond. Instead, the country insists that the US should address its seven concerns first.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/28/kospi-index-and-ewy-etf-outlooks-for-2027-will-south-korean-stocks-rebound/",
+      "published": null
+    },
     {
       "id": "stockanalysis:f2bd337e7a0a202a",
       "titleEn": "Retail traders see gold as top metal in 2027, Wall Street experts see potential for silver, with platinum and copper under pressure",
@@ -37,24 +46,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:622757e816b04d60",
-      "titleEn": "S&amp;P 500 laggards: What Went Wrong for FICO, Coinbase, Intuit and Lululemon?",
-      "summaryEn": "The S&P 500 Index is on track to have another positive year. It has risen for four consecutive years and is still hovering near its highest level on record. This retreat was driven by several sectors, including real estate, software, and crypto. The index’s performance was affected by the hawkish Federal Reserve and the weakness in the software industry. The Federal Reserve hiked interest rates by 0.50%, bringing the benchmark figure to between 4% and 4.25%. AI stocks also caused the underperformance in the final half of the year, with companies like Nvidia, Micron, SanDisk, and Western Digital being among the top laggards. This article explores why top companies like Fair Isaac, Coinbase, Intuit, and Lululemon were among the top laggards in the S&P 500 Index this year.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/24/sp-500-laggards-what-went-wrong-for-fico-coinbase-intuit-and-lululemon/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:768a332ad93ea61a",
-      "titleEn": "Michael Burry is short Morgan Stanley: What next for the stock in 2027?",
-      "summaryEn": "Michael Burry, the popular analyst and trader, has unveiled a short position on Morgan Stanley, a top US bank. For now, this trade has worked out well as it has dropped by over 27% from its highest point this year. This retreat has coincided with that of other US banks like JPMorgan, Goldman Sachs, and Bank of America. So, what next for the stock in 2027? Morgan Stanley is a top American bank that mostly offers its services to companies, organizations, and high-net-worth individuals. Its main consumer-facing business is E*Trade, which it acquired in a $13 billion deal in 2020. Morgan Stanley makes most of its money in institutional securities, followed by wealth management and investment management. Its stock has dropped recently because of the ongoing weakness in the investment banking division, with the number of deals falling.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/24/michael-burry-is-short-morgan-stanley-what-next-for-the-stock-in-2027/",
       "published": null
     }
   ]
