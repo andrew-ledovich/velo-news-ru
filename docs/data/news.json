@@ -1,8 +1,71 @@
 {
-  "generatedAt": "2026-12-29T03:39:46.254407Z",
+  "generatedAt": "2026-12-29T11:37:46.613310Z",
   "sourceCount": 1,
-  "count": 12,
+  "count": 16,
   "items": [
+    {
+      "id": "stockanalysis:6b22ed125ca5767e",
+      "titleEn": "Michael Burry's 2027 warning: could Nvidia's troubles derail the AI boom?",
+      "summaryEn": "Michael Burry has warned that tightening financing conditions could bring the artificial intelligence investment boom to a turning point in 2027. The investor, known for anticipating the US housing market collapse, told The New Yorker in an interview published on Monday that Nvidia’s troubles could bring forward the peak in AI spending. Nvidia stock (NASDAQ: NVDA) closed broadly unchanged at $141.85 on Monday, having traded above $210 in late October.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/29/michael-burrys-2027-warning-could-nvidias-troubles-derail-the-ai-boom/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f0c3c2982b4ac0ad",
+      "titleEn": "Tesla could face major recall as US widens door handle probe to 3.7M vehicles",
+      "summaryEn": "Tesla could face a potentially massive vehicle recall after US auto safety regulators expanded an investigation into its electronic door handles to cover an estimated 3.7 million vehicles. The National Highway Traffic Safety Administration (NHTSA) widened its investigation on Monday to include several Tesla models fitted with electronic exterior door handles that lack mechanical overrides, Reuters reported. The probe could eventually lead to a recall if the regulator determines that the design poses an unreasonable safety risk.",
+      "source": "Stock Analysis",
+      "topic": "EV",
+      "link": "https://invezz.com/news/2026/12/29/tesla-could-face-major-recall-as-us-widens-door-handle-probe-to-3-7m-vehicles/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ccc1f8c6ab185935",
+      "titleEn": "Why Micron stock faces a fresh threat after a surprise Pentagon decision",
+      "summaryEn": "Micron Technology faces a competitive challenge heading into 2027 after the Pentagon removed China’s largest manufacturer of dynamic random-access memory (DRAM) from its list of companies accused of supporting the Chinese military. Micron stock NASDAQ:MU closed 1.8% lower at $746.26 on Monday, recovering from an intraday low of $725.32. The delisting of ChangXin Memory Technologies (CXMT) comes as memory chip manufacturers benefit from soaring prices and supply shortages fuelled by artificial intelligence investment.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/29/why-micron-stock-faces-a-fresh-threat-after-a-surprise-pentagon-decision/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:78db3579c8cfd461",
+      "titleEn": "Nvidia stock faces a New Year's Day test after Trump's latest China decision",
+      "summaryEn": "Nvidia stock NASDAQ:NVDA recovered from an early sell-off on Monday as investors assessed impending US restrictions on China’s access to advanced artificial intelligence chips. The stock ended 0.01% higher at $141.85, having fallen nearly 3% to $137.71 earlier in the session. Nvidia stock remains down 7% in December . US President Donald Trump said on Sunday he would allow new semiconductor export legislation to become law on 1 January without his signature, despite opposing it.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/29/nvidia-stock-faces-a-new-years-day-test-after-trumps-latest-china-decision/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:6d1fb843509852d9",
+      "titleEn": "Coinbase stock faces fresh trouble after estimated $86 million hack",
+      "summaryEn": "Coinbase stock NASDAQ:COIN fell below $100 on Monday after a security breach on Christmas Day resulted in the theft of an estimated $86 million in corporate funds from the cryptocurrency exchange. The stock closed 3.58% lower at $98.08 in the first regular US trading session following the incident, extending its losses for the year to more than 55%. Coinbase has confirmed the theft but has not disclosed the amount stolen. The estimated figure exceeds the company’s third-quarter operating profit by roughly $24 million.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/29/coinbase-stock-faces-fresh-trouble-after-estimated-86-million-hack/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:9ab1e6eb42299025",
+      "titleEn": "KOSPI surges above 5,200: why investors are ignoring Trump's chip curbs",
+      "summaryEn": "South Korea’s KOSPI rose more than 1% on Tuesday as investors returned to semiconductor stocks despite impending US restrictions on China’s access to advanced artificial intelligence chips. The benchmark climbed 1.37% to 5,209.52 at 1:13 pm in Seoul, recovering much of Monday’s 2.05% decline. Samsung Electronics gained 0.78%, while rival SK Hynix advanced 2.20%. Hyundai Motor and LG Energy Solution also traded higher. The recovery came after US President Donald Trump said he would allow new semiconductor export legislation to become law without his signature.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/29/kospi-surges-above-5200-why-investors-are-ignoring-trumps-chip-curbs/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c3b42bea2b4f9393",
+      "titleEn": "Josh Brown names 2 travel stocks worth owning for 2027",
+      "summaryEn": "Investors looking to capitalize on resilient consumer spending in 2027 may want to take a closer look at two travel stocks that have recently retreated from their respective highs. According to Josh Brown, chief executive of Ritholtz Wealth Management, Marriott International (MAR) and Airbnb ABNB offer investors another opportunity to get in for 2027. Both have retained their broader uptrends despite significant sector rotation in recent months, although Brown sees a different investment case for each.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/29/josh-brown-names-2-travel-stocks-worth-owning-for-2027/",
+      "published": null
+    },
     {
       "id": "stockanalysis:6dc3131e61abf237",
       "titleEn": "Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP",
@@ -82,33 +145,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/28/arkk-trailed-voo-in-2026-is-cathie-woods-flagship-etf-still-worth-buying/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8decbb4e36479cc4",
-      "titleEn": "Alphabet: Why Google the best Magnificent Seven stock for 2027",
-      "summaryEn": "The Magnificent Seven stocks trailed the broader market this year, with the Roundhill Magnificent Seven ETF (MAGS) rising by just 2.27%, compared with an 8.35% gain for the Vanguard S&P 500 ETF (VOO). Most companies in the fund had a difficult year, with Nvidia being the biggest laggard, especially in the last quarter. This article explains why Alphabet is the best Magnificent Seven stock to buy in 2027. One of the top reasons why Alphabet stock will eventually bounce back is that it is a big investor in Anthropic. Together with Amazon, they own about 30% of the company. This is important because Anthropic is seen as one of Google’s competitors, with millions of people using Claude other than Google’s search platform.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/28/alphabet-why-google-the-best-magnificent-seven-stock-for-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7d19f0abe95ce89d",
-      "titleEn": "S&amp;P 500 and Dow Jones futures: Top 3 things driving US stocks today",
-      "summaryEn": "S&P 500 and Dow Jones futures are down today as investors react to North American geopolitical issues. S&P 500 futures have dropped by 35 points, while those tied to the Dow Jones, Nasdaq 100, and Russell 2000 have fallen by 130, 262, and 7 points, respectively. This article looks at some of the top stock market news driving the market today. The stock market is falling today as investors react to the rising geopolitical tensions after President Donald Trump ordered attacks against Cuba . In a statement, he said that the country’s military had launched strikes to target Cuba’s military facilities, where the “regime” was building, assembling, and testing various attack drones. Still, it is unclear whether these attacks will continue or if the US has completed its operation. On the positive side, it is highly unlikely that attacks between the US and Cuba will have an impact on US equities market. Unlike Venezuela and Iran, Cuba does not have oil resources, with its economy being reliant on tourism. It has also been sanctioned for years.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/28/sp-500-and-dow-jones-futures-top-3-things-driving-us-stocks-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:6d9e80dc7ad58524",
-      "titleEn": "Kospi Index and EWY ETF outlooks for 2027: Will South Korean stocks rebound?",
-      "summaryEn": "The Korea Composite Stock Price Index (Kospi) and the iShares MSCI South Korea ETF EWY have had a rollercoaster ride in 2026. Both surged to record highs in the first half of the year as investors piled into AI companies, before plunging 45% from those peaks. So, what next for these assets in 2027? A key catalyst for South Korean stocks is the potential ending of the US-Iran war, which will lead to lower inflation in the country. There are signs that the US, under President Donald Trump, is not interested in going back to war. Also, Democrats campaigned on ending the war, meaning that they will seek to defund it. There are also signs that, despite the bluster, the US wants out of the war. Axios reported that JD Vance and Scott Bessent wrote another letter to Iranians earlier this month. The letter demanded for more advanced talks directly with the United States. As it did with the first letter, Iran did not respond. Instead, the country insists that the US should address its seven concerns first.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/28/kospi-index-and-ewy-etf-outlooks-for-2027-will-south-korean-stocks-rebound/",
       "published": null
     }
   ]
