@@ -1,8 +1,26 @@
 {
-  "generatedAt": "2026-12-28T21:07:47.353192Z",
+  "generatedAt": "2026-12-29T03:39:46.254407Z",
   "sourceCount": 1,
-  "count": 10,
+  "count": 12,
   "items": [
+    {
+      "id": "stockanalysis:6dc3131e61abf237",
+      "titleEn": "Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - Gold and silver investors could face more pain in the first half of 2027 before precious metals regain their bullish momentum, as the Federal Reserve’s tightening cycle continues to weigh on investment demand, according to one international precious metals firm. In its 2027 precious metals outlook, MKS PAMP said it expects gold prices to average $4,300 an ounce next year, down 3% from their 2026 average through Dec. 8. Meanwhile, the firm sees silver prices averaging $53 an ounce, down 23% from this year’s average of $68.70 an ounce.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-28/gold-could-fall-3300-rallying-5000-2027-silver-could-hit-80-mks-pamp",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:4bc550dadb4b663b",
+      "titleEn": "Gold hold below $3,600, silver loses nearly 2% as USD strengthens following strikes on Cuba – Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in late-afternoon U.S. trading Monday, surrendering their Christmas Eve gains as the U.S. dollar strengthens following American military strikes on Cuba and expectations for further Federal Reserve interest rate increases continue to weigh on precious metals. Both metals are trading above their session lows despite a record U.S. goods trade deficit, while technology stocks and crude oil prices are also under pressure. Spot gold was last trading at $3,592.40 an ounce, down $43.40, or 1.19%, while silver was trading at $41.740 an ounce, down $0.760, or 1.78%. The gold price in Canadian dollars was trading at C$5,160.66 and the silver price in Canadian dollars was trading at C$59.890 at 4:32 p.m. ET. Monday&#x27;s U.S. economic data showed a much larger-than-expected widening of the goods trade deficit in November. The U.S. Census Bureau reported that the advance goods trade deficit increased 8.7% to a record $162.7 billion from $149.7 billion in October, compared with economists&#x27; expectations for a narrowing of the deficit. Goods exports declined 3.0% to $210.9 billion, while imports increased 1.8% to $373.6 billion. Meanwhile, preliminary wholesale inventories increased 0.2% in November to $1.028 trillion, while retail inventories declined 0.1% to $891.6 billion. The widening trade deficit and relatively subdued inventory accumulation could weigh on fourth-quarter U.S. GDP growth, although the figures will be subject to revision.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-28/gold-hold-below-3600-silver-loses-nearly-2-usd-strengthens-following",
+      "published": null
+    },
     {
       "id": "stockanalysis:8b9b1337d23ffd6e",
       "titleEn": "Money will flow to metals as US economy and dollar weaken, with silver poised for biggest gains in 2027 – Barchart's Newsom",
@@ -33,16 +51,16 @@
     {
       "id": "stockanalysis:8de45055916c2af2",
       "titleEn": "CoreWeave stock is showing bottoming signs: will this neocloud surge to $75?",
-      "summaryEn": null,
+      "summaryEn": "CoreWeave stock has bounced back in the past few weeks, rising from a year-to-date low of $37.56 in November to $57 today. This rebound has coincided with the ongoing rally in AI companies, including other neoclouds such as IREN and Nebius. So, will these gains hold, or is this a dead cat bounce? Top Wall Street analysts tracking the company have a mixed outlook. Cantor Fitzgerald’s Brett Knoblauch recently hiked his rating of the company to overweight, with its target from $96 to $104. Citizens’s Gregory Miller boosted his rating to market outperform, with a target of $80. Wells Fargo’s Michael Turin also hiked the target to $115, while Citigroup’s Tyler Radke boosted it from $128 to $149. On the other hand, some analysts have slashed the target for the stock, with John McPeake, a Rosenblatt analyst, slashing the target from $160 to $130. Mizuho’s Gregg Moskowitz slashed it from $60 to $50. The average target among analysts is $112, down from $137 three months ago.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/28/coreweave-stock-is-showing-bottoming-signs-will-this-neocloud-surge-to-75/",
       "published": null
     },
     {
       "id": "stockanalysis:29619cbdacd8e4e1",
       "titleEn": "Anthropic stock has jumped after its Nasdaq 100 entry: why it may crash in 2027",
-      "summaryEn": null,
+      "summaryEn": "Anthropic stock has made a strong comeback in the past few weeks, surging from a low of $73.83 on November 25 to a record high of $161.73. This rally has made it one of the biggest companies in the world, with a market capitalization of over $2 trillion. It is now bigger than companies such as Broadcom, Meta Platforms, Tesla, Saudi Aramco, and Berkshire Hathaway, which took many years to become trillion-dollar companies. Still, the company faces some major risks ahead. The most notable catalyst for Anthropic stock is that it was recently added to the blue-chip Nasdaq 100 Index , which is known for tracking the biggest tech companies in the world.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/28/anthropic-stock-has-jumped-after-its-nasdaq-100-entry-why-it-may-crash-in-2027/",
@@ -60,25 +78,25 @@
     {
       "id": "stockanalysis:93cc2ab0e4426f6f",
       "titleEn": "ARKK trailed VOO in 2026: Is Cathie Wood's flagship ETF still worth buying?",
-      "summaryEn": null,
+      "summaryEn": "ARK Innovation ETF ARKK , Cathie Wood's flagship fund, remained under pressure this year and continued to underperform the broader market. Its price return in 2026 is minus 1.4%, well below the 8.35% gain of the Vanguard S&P 500 ETF (VOO). Over the last five years, the fund has dropped by more than 22%, while the S&P 500 Index has jumped by more than 57%. So, is this fund worth investing in today? ARK Innovation Fund, which made headlines by beating the market during the pandemic, has become a top laggard in the past few years. This weakness is mostly because its top companies have come under pressure in this period. Elon Musk’s Tesla remains down by over 23% from its highest point this year, while SpaceX has dropped by 32% from its IPO high. Tempus AI, the third-biggest constituent, has dropped by 38% from its all-time high. Circle Internet has dropped by over 70% from its peak last year as demand for its USDC stablecoin has fallen amid the crypto winter.",
       "source": "Stock Analysis",
-      "topic": "CRYPTO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/28/arkk-trailed-voo-in-2026-is-cathie-woods-flagship-etf-still-worth-buying/",
       "published": null
     },
     {
       "id": "stockanalysis:8decbb4e36479cc4",
       "titleEn": "Alphabet: Why Google the best Magnificent Seven stock for 2027",
-      "summaryEn": null,
+      "summaryEn": "The Magnificent Seven stocks trailed the broader market this year, with the Roundhill Magnificent Seven ETF (MAGS) rising by just 2.27%, compared with an 8.35% gain for the Vanguard S&P 500 ETF (VOO). Most companies in the fund had a difficult year, with Nvidia being the biggest laggard, especially in the last quarter. This article explains why Alphabet is the best Magnificent Seven stock to buy in 2027. One of the top reasons why Alphabet stock will eventually bounce back is that it is a big investor in Anthropic. Together with Amazon, they own about 30% of the company. This is important because Anthropic is seen as one of Google’s competitors, with millions of people using Claude other than Google’s search platform.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/28/alphabet-why-google-the-best-magnificent-seven-stock-for-2027/",
       "published": null
     },
     {
       "id": "stockanalysis:7d19f0abe95ce89d",
       "titleEn": "S&amp;P 500 and Dow Jones futures: Top 3 things driving US stocks today",
-      "summaryEn": null,
+      "summaryEn": "S&P 500 and Dow Jones futures are down today as investors react to North American geopolitical issues. S&P 500 futures have dropped by 35 points, while those tied to the Dow Jones, Nasdaq 100, and Russell 2000 have fallen by 130, 262, and 7 points, respectively. This article looks at some of the top stock market news driving the market today. The stock market is falling today as investors react to the rising geopolitical tensions after President Donald Trump ordered attacks against Cuba . In a statement, he said that the country’s military had launched strikes to target Cuba’s military facilities, where the “regime” was building, assembling, and testing various attack drones. Still, it is unclear whether these attacks will continue or if the US has completed its operation. On the positive side, it is highly unlikely that attacks between the US and Cuba will have an impact on US equities market. Unlike Venezuela and Iran, Cuba does not have oil resources, with its economy being reliant on tourism. It has also been sanctioned for years.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/28/sp-500-and-dow-jones-futures-top-3-things-driving-us-stocks-today/",
@@ -87,9 +105,9 @@
     {
       "id": "stockanalysis:6d9e80dc7ad58524",
       "titleEn": "Kospi Index and EWY ETF outlooks for 2027: Will South Korean stocks rebound?",
-      "summaryEn": null,
+      "summaryEn": "The Korea Composite Stock Price Index (Kospi) and the iShares MSCI South Korea ETF EWY have had a rollercoaster ride in 2026. Both surged to record highs in the first half of the year as investors piled into AI companies, before plunging 45% from those peaks. So, what next for these assets in 2027? A key catalyst for South Korean stocks is the potential ending of the US-Iran war, which will lead to lower inflation in the country. There are signs that the US, under President Donald Trump, is not interested in going back to war. Also, Democrats campaigned on ending the war, meaning that they will seek to defund it. There are also signs that, despite the bluster, the US wants out of the war. Axios reported that JD Vance and Scott Bessent wrote another letter to Iranians earlier this month. The letter demanded for more advanced talks directly with the United States. As it did with the first letter, Iran did not respond. Instead, the country insists that the US should address its seven concerns first.",
       "source": "Stock Analysis",
-      "topic": "CRYPTO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/28/kospi-index-and-ewy-etf-outlooks-for-2027-will-south-korean-stocks-rebound/",
       "published": null
     }
