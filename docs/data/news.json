@@ -1,12 +1,111 @@
 {
-  "generatedAt": "2026-12-30T15:10:38.320062Z",
+  "generatedAt": "2026-12-30T21:17:29.511736Z",
   "sourceCount": 1,
-  "count": 21,
+  "count": 18,
   "items": [
+    {
+      "id": "stockanalysis:d3736a385443f911",
+      "titleEn": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
+      "summaryEn": "(Kitco News) – The AI buildout and ongoing environmental concerns will push the growth of global electrification projects and boost copper prices in the coming year, while the need for diversification and worries over the fiscal position of the United States will drive the gold price $1,000 higher in 2027, according to strategists at Deutsche Bank. In their annual outlook, strategists at the German bank predicted that the central banks of major developed economies will once again fail to reach their inflation targets in 2027. “Sustained falls in oil prices could bring year-on-year rates down, if only temporarily, during the year: life might anyway become slightly easier for central banks simply because the effects of the oil price spike following the start of the Iran conflict fall out of the year-on-year inflation calculation,” they wrote. “Nonetheless there is still a risk that, at the end of 2027, inflation rates in many developed economies are again well above what could be described as their central banks’ comfort zones. Commodity-driven price inflation could be exacerbated by the ongoing El Niño weather cycle.”",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:625bcf408eca908b",
+      "titleEn": "Meta stock falls as AI chief apologizes for belittling remarks",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/30/meta-stock-falls-as-ai-chief-apologizes-for-belittling-remarks/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:887ad72342d4cbfe",
+      "titleEn": "Snap stock rises as $350M settlement brings new Snapchat teen safety rules",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/30/snap-stock-rises-as-350m-settlement-brings-new-snapchat-teen-safety-rules/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e4a6d7a914392e3e",
+      "titleEn": "Gold and silver will gain in 2027 as economic weakness softens Fed hawks and the dollar – Trade Nation's Morrison",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – The Federal Reserve’s renewed hawkishness is adding momentum to the U.S. dollar rally, but the FOMC may be pushing too far with its tightening, and when the economy weakens, the dollar will soften, and gold and silver should see fresh buying as the demand drivers that have dominated over recent years reassert themselves in 2027, according to David Morrison, Senior Market Analyst at Trade Nation. In his look ahead at 2027, Morrison said 2026 may go down as the year the AI trade broke down. “Hyperscalers, neoclouds and chip stocks all got their wings clipped to some degree in the last quarter of the year,” he said. “These are the companies at the foundation of the AI infrastructure buildout.”",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://www.kitco.com/news/article/2026-12-30/gold-and-silver-will-gain-2027-economic-weakness-softens-fed-hawks-and",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:265c517c374def84",
+      "titleEn": "SpaceX stock falls 3% as Anthropic cuts off Grok AI training access",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/30/spacex-stock-falls-3-as-anthropic-cuts-off-grok-ai-training-access/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:148e817626ad873b",
+      "titleEn": "Gold could reclaim $4,500 in 2027 even as silver's recovery potential builds – Saxo Bank",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - The last trading days of 2026 have not been kind to gold and silver as prices look to retest key support levels; however, one market strategist warns investors not to read too much into the holiday price action. Both gold and silver are facing their fourth consecutive weekly loss. Spot gold last traded at $3,542 an ounce, down 2.4% so far this week, while spot silver prices are trading at $41.28 an ounce, down more than 3%.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-30/gold-could-reclaim-4500-2027-even-silvers-recovery-potential-builds-saxo",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f677082ce96f1bd8",
+      "titleEn": "SPY ETF: Is this a good S&amp;P 500 index fund to buy in 2027?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/30/spy-etf-is-this-a-good-sp-500-index-fund-to-buy-in-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e168a47bf83d016d",
+      "titleEn": "Voya Investment sees S&amp;P 500 hitting 8,000 in 2027: find out more",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/30/voya-investment-sees-sp-500-hitting-8000-in-2027-find-out-more/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:fbe07beba775713a",
+      "titleEn": "NRG Energy stock rises as company signs $3.2B Texas power deal",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/30/nrg-energy-stock-rises-as-company-signs-3-2b-texas-power-deal/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ee9d89fb05f1c5ae",
+      "titleEn": "Where Palantir stock sits amidst rising AI cybersecurity risks",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/30/where-palantir-stock-sits-amidst-rising-ai-cybersecurity-risks/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:39f31aee1caa5a2d",
+      "titleEn": "Why rising cybersecurity risks may be a boon for BlackBerry stock",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/30/why-rising-cybersecurity-risks-may-be-a-boon-for-blackberry-stock/",
+      "published": null
+    },
     {
       "id": "stockanalysis:8227f125aebf014f",
       "titleEn": "Top 3 penny stocks to buy in 2027: Icahn Enterprises, Plug Power, Grab Holdings",
-      "summaryEn": "Looking ahead to 2027, some investors are scanning the market for penny stocks, generally defined as shares trading under $5, that could rebound from depressed levels. These speculative names offer the chance of outsized gains if a turnaround takes hold, but they also carry elevated risks, including sharp volatility, thin liquidity, and the threat of dilution from new share issuances or convertible financing. Carl Icahn’s Icahn Enterprises has struggled in the last decade. After peaking at $149.5 in 2013, the stock has been in a strong sell-off to the current $2.87. As a result, Carl Icah, its biggest shareholder, has lost over $25 billion in net worth and is no longer a billionaire.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/top-3-penny-stocks-to-buy-in-2027-icahn-enterprises-plug-power-grab-holdings/",
@@ -24,7 +123,7 @@
     {
       "id": "stockanalysis:dc541b734aefaf14",
       "titleEn": "Cybersecurity stocks jump as FBI investigates Google AI model code theft",
-      "summaryEn": "Cybersecurity stocks are extending their rally on Wednesday as FBI reportedly has opened an investigation into the theft of proprietary code from Google's artificial intelligence models. CrowdStrike, Palo Alto Networks, Fortinet, Zscaler and Okta were among the biggest premarket gainers Wednessday. CrowdStrike was up 3.35%, Palo Alto Networks and Fortinet gained roughly 2.9%, while Zscaler inched up 3% and OKTA rose 3.5% just before the opening bell.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
@@ -33,16 +132,16 @@
     {
       "id": "stockanalysis:ec5660ccf814acb3",
       "titleEn": "Moderna stock eyes record year as cancer vaccine hopes and legal win boost shares",
-      "summaryEn": "Moderna MRNA stock was little changed in premarket trading on Wednesday as investors assessed the biotechnology company's cancer vaccine pipeline, upcoming clinical trial results, and a recent legal victory. The shares have gained more than 750% in 2026, putting Moderna on track to become the S&P 500's best-performing stock of the year. The rally has been driven largely by optimism surrounding its experimental cancer vaccine, intismeran autogene, and improving prospects following a Federal Circuit ruling in a long-running patent dispute.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "CRYPTO",
+      "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/moderna-stock-eyes-record-year-as-cancer-vaccine-hopes-and-legal-win-boost-shares/",
       "published": null
     },
     {
       "id": "stockanalysis:e176b6995b284243",
       "titleEn": "Why Tesla shares are up on Wednesday?",
-      "summaryEn": "Tesla shares edged higher in premarket trading on Wednesday as investors welcomed signs that the electric vehicle maker is finally returning to annual delivery growth after two consecutive years of declining sales. TSLA stock was up around 0.7% at $386.9 ahead of the opening bell, recovering after sliding 0.41% on Tuesday. Tesla shares fell over 7% in December as talks of a mega merger with SpaceX collapsed . However, shares have remained resilient since the news broke out.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "EV",
       "link": "https://invezz.com/news/2026/12/30/why-tesla-shares-are-up-on-wednesday/",
@@ -51,145 +150,19 @@
     {
       "id": "stockanalysis:2704f833e4e84856",
       "titleEn": "Chinese stocks poised to rebound in 2027, expert says",
-      "summaryEn": "Chinese stocks could stage a meaningful recovery in 2027 as mounting pressure on the country’s tech ambitions gives Beijing a compelling reason to intervene, according to Lombard Odier’s Homin Lee. The senior macro strategist expects both mainland and offshore Chinese equities to rebound, at least through the first half of next year. His constructive outlook comes even as Washington prepares to tighten restrictions on China’s access to advanced artificial intelligence (AI) chips, threatening to complicate Beijing’s pursuit of technological self-sufficiency.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "AI",
+      "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/chinese-stocks-poised-to-rebound-in-2027-expert-says/",
       "published": null
     },
     {
       "id": "stockanalysis:8b107fa48a97a57f",
       "titleEn": "SpaceX stock forecast 2027: Jim Cramer and top analysts remain bullish",
-      "summaryEn": "SpaceX stock has bounced back in the past few weeks, moving from the December low of $112.94 to the current $154.50. This rally may continue in the coming months as Jim Cramer and other top Wall Street analysts deliver a highly bullish outlook for the shares, citing several catalysts. In a recent statement, Jim Cramer, the popular CNBC anchor, said that he was extremely bullish on SpaceX shares. He believes that the company was a generational name that may continue doing well over time. In addition to SpaceX, Cramer argued that Anthropic was also in a similar category. Other top Wall Street analysts are highly bullish on SpaceX. For example, Dan Ives, the former Wedbush analyst who started Yorkville Ives, recently reiterated his bullish view of the company. He has an outperform rating.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "AI",
+      "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/spacex-stock-forecast-2027-jim-cramer-and-top-analysts-remain-bullish/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:26ac9d80555b3caa",
-      "titleEn": "SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity",
-      "summaryEn": "SK Hynix stock SKHY rose more than 1% in US pre-market trading on Wednesday after the South Korean chipmaker announced plans to acquire €6.53 billion ($6.94 billion) worth of chipmaking equipment from ASML over the next two years to expand manufacturing capacity amid rising artificial intelligence demand. The equipment purchase will support SK Hynix's longer-term production plans as demand for memory semiconductors increases, particularly from AI data centre operators. The company said the equipment would be acquired by 2028, with payments made as each tool is received.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/sk-hynix-stock-rises-as-6-94b-asml-duv-equipment-deal-boosts-ai-capacity/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a751e2e088b3ec3d",
-      "titleEn": "Apple set to pay Samsung 30% more for DRAM: here's why",
-      "summaryEn": "Apple has agreed to pay Samsung Electronics around 30% more for mobile DRAM as supplies continue to remain tight, according to a Seoul Economic Daily report citing market research firm Sigmaintell. The increase comes as chipmakers redirect production capacity towards more profitable AI server memory, leaving less available for smartphones and other consumer devices. The development highlights the growing challenge facing the companies like Apple as they try to secure sufficient memory for their consumer devices.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/apple-set-to-pay-samsung-30-more-for-dram-heres-why/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:26eb551d64315a35",
-      "titleEn": "Nvidia's China troubles aren't the only worry: report reveals another major threat",
-      "summaryEn": "While scrutiny over its alleged China connections and CEO Jensen Huang's leadership continues to create uncertainty, there is another issue brewing up slowly. Rising competition from Google, AMD and even some of its biggest customers is emerging as a major threat to its dominance in the artificial intelligence chip market. Several major technology companies that have traditionally relied on Nvidia's processors are now exploring alternatives or developing their own AI chips to reduce dependence on the chipmaker and gain greater control over computing costs.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/nvidias-china-troubles-arent-the-only-worry-report-reveals-another-major-threat/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a968f5e826029115",
-      "titleEn": "What Freedom Holding plans to launch in 2027: from a marketplace to AI infrastructure",
-      "summaryEn": "Freedom Holding Corp. is preparing for a busy year in 2027, with plans to launch new services in healthcare, mobile communication, and online shopping. Freedom Holding also plans to invest heavily in artificial intelligence infrastructure. The projects are part of a wider strategy to build a digital ecosystem around the company’s banking and financial services businesses.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/what-freedom-holding-plans-to-launch-in-2027-from-a-marketplace-to-ai-infrastructure/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e16820446d5461a1",
-      "titleEn": "Oracle taps Broadcom for $15.7B to fund OpenAI chip deal: how the financing works",
-      "summaryEn": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase custom-designed artificial intelligence chips developed by OpenAI. The deal, first reported by The Information on Tuesday, involves OpenAI's Jalapeño chips, which were developed in partnership with Broadcom. Oracle would purchase the processors and own them outright before leasing them to OpenAI, according to the report.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/oracle-taps-broadcom-for-15-7b-to-fund-openai-chip-deal-how-the-financing-works/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:41252d10ac8d4079",
-      "titleEn": "Why Shinhan just slashed its Samsung and SK Hynix price targets",
-      "summaryEn": "Samsung Electronics and SK Hynix shares fell on Wednesday after Shinhan Securities sharply reduced its price targets for the two South Korean memory chipmakers. Samsung shares fell nearly 3%, while SK Hynix dropped around 3.2% during Wednesday's session in Seoul. The declines came after Tuesday's rebound , with the larger concerns around the sustainability of the artificial intelligence boom keeping investors worried.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/why-shinhan-just-slashed-its-samsung-and-sk-hynix-price-targets/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:b28d00d94cba785e",
-      "titleEn": "Why RBC recommends buying the dip in bank stocks",
-      "summaryEn": "US bank stocks have endured a particularly bruising few weeks, with concerns surrounding cybersecurity and increasingly restrictive monetary policy pushing the sector into bear market territory. The KBW Bank Index was down nearly 25% from its August peak by mid-December, although financial stocks have since staged a partial recovery. Still, Gerard Cassidy, co-head of global financials research at RBC Capital Markets, sees reasons for investors to reconsider beaten-down banking names heading into 2027.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/30/why-rbc-recommends-buying-the-dip-in-bank-stocks/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:0f9f4555e2b7b606",
-      "titleEn": "What to expect from retail stocks in 2027?",
-      "summaryEn": "American consumers are heading into 2027 in considerably better shape than persistent inflation and elevated borrowing costs might suggest. US retail sales, excluding gasoline and automobiles, climbed 5.7% year-on-year between Nov. 1 and Dec. 20, marking the strongest holiday shopping growth since 2022, according to preliminary Mastercard SpendingPulse data. But beneath those encouraging headline numbers lies a widening divide between retailers successfully adapting to changing shopping habits and those increasingly reliant on discounts to keep customers coming through their doors.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/30/what-to-expect-from-retail-stocks-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e6f02d3fdd1f9520",
-      "titleEn": "Three under-the-radar stocks that stand to win big from rising cyber attacks",
-      "summaryEn": "Wall Street’s enthusiasm for cybersecurity stocks is hardly surprising given the alarming pace at which artificial intelligence (AI) is making digital attacks more sophisticated. But what if some of the biggest beneficiaries of this emerging threat are companies whose products the digital revolution supposedly made obsolete? According to market veterans Ed Yardeni and Ben Emons, the growing possibility of widespread network disruptions could breathe new life into analog technologies.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/three-under-the-radar-stocks-that-stand-to-win-big-from-rising-cyber-attacks/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:fb284c5254e23a84",
-      "titleEn": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in late-afternoon U.S. trading Tuesday, reversing their morning gains as the U.S. dollar strengthens to its highest levels of the year and the yield on the benchmark 10-year U.S. Treasury note remains above 5%. Expectations for further Federal Reserve interest rate increases continue to weigh on precious metals ahead of Wednesday&#x27;s publication of the December FOMC meeting minutes. Spot gold was last trading at $3,542.20 an ounce, down $50.70, or 1.41%, while silver was trading at $41.070 an ounce, down $0.710, or 1.70%. The gold price in Canadian dollars was trading at C$5,104.13 and the silver price in Canadian dollars was trading at C$59.180 at 5:21 p.m. ET. Tuesday&#x27;s U.S. economic data provided further evidence that elevated borrowing costs are weighing on the housing market. The S&P Cotality Case-Shiller National Home Price Index increased 1.9% year-over-year in October, down from 2.1% in September. Inflation-adjusted U.S. home prices declined for a 17th consecutive month, while 30-year mortgage rates reached 7.2% by the end of October, more than a full percentage point higher than a year earlier. Separately, the Federal Housing Finance Agency reported that U.S. house prices declined 0.6% in October following September&#x27;s upwardly revised 0.1% increase. House prices were up 1.5% compared with October 2025. The continued deterioration in housing affordability and slowing price appreciation underscore the challenges facing the interest-rate-sensitive sector as financial markets anticipate further Federal Reserve monetary policy tightening in early 2027.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:03dc5145a7ce0a58",
-      "titleEn": "Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – Crypto industry experts and market analysts struck a cautiously optimistic tone for this year’s Kitco News Crypto Outlook, with many expecting strengthening of security, improvements to infrastructure and steady progress on institutional buy-in and adoption, including on the tokenized gold front. But while most experts expect Bitcoin’s price to reclaim six digits – or even surpass all-time highs – they also caution that a rally for King Crypto might not bring the altcoins along this time. The key narratives for the year ahead were more focused on defense than advancement, with threats to platforms, wallets and protocols top of mind among industry experts.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-29/crypto-outlook-2027-bitcoin-poised-recovery-tokenized-gold-gains-traction",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:904bacf89ce1a0eb",
-      "titleEn": "Gold price faces a mixed monetary policy landscape in 2027",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - Rising interest rates around the world have been the biggest threat to gold in 2026; however, slowing economic growth and geopolitical uncertainty could force some major central banks to abandon their tightening bias. This year, all five central banks representing the Group of Seven developed nations were forced to raise interest rates as rising energy prices ignited a new inflation threat.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-29/gold-price-faces-mixed-monetary-policy-landscape-2027",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7c408e400e9ad20d",
-      "titleEn": "Gold faces a year of two halves in 2027, with $3,300 as the floor to watch – BCA Research",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - Gold investors may need to exercise a little more patience in 2027 as the precious metal continues to face headwinds from a resilient U.S. dollar; however, the current correction could ultimately set the stage for a significant buying opportunity by the middle of the year. In an interview with Kitco News, Roukaya Ibrahim, Chief Commodities Strategist at BCA Research, said that although the Montreal-based firm has stepped back from its bullish gold recommendation, it has not abandoned its long-term positive outlook for the precious metal.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-29/gold-faces-year-two-halves-2027-3300-floor-watch-bca-research",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f32a4c338aa9dd02",
-      "titleEn": "CrowdStrike stock rises as AI cyberattacks boost demand, despite valuation risks",
-      "summaryEn": "CrowdStrike Holdings Inc. CRWD stock rose more than 1% on Tuesday, bucking broader market weakness as investors weighed growing cybersecurity demand against valuation concerns. The cybersecurity company has gained roughly 120% this year, reflecting strong investor interest in the sector. However, Wall Street's average price forecast suggests limited upside from current levels, highlighting concerns over whether the rally can continue.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/29/crowdstrike-stock-rises-as-ai-cyberattacks-boost-demand-despite-valuation-risks/",
       "published": null
     }
   ]
