@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-29T19:06:12.480616Z",
+  "generatedAt": "2026-12-30T00:30:44.166314Z",
   "sourceCount": 1,
-  "count": 23,
+  "count": 17,
   "items": [
+    {
+      "id": "stockanalysis:03dc5145a7ce0a58",
+      "titleEn": "Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – Crypto industry experts and market analysts struck a cautiously optimistic tone for this year’s Kitco News Crypto Outlook, with many expecting strengthening of security, improvements to infrastructure and steady progress on institutional buy-in and adoption, including on the tokenized gold front. But while most experts expect Bitcoin’s price to reclaim six digits – or even surpass all-time highs – they also caution that a rally for King Crypto might not bring the altcoins along this time. The key narratives for the year ahead were more focused on defense than advancement, with threats to platforms, wallets and protocols top of mind among industry experts.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-29/crypto-outlook-2027-bitcoin-poised-recovery-tokenized-gold-gains-traction",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:904bacf89ce1a0eb",
+      "titleEn": "Gold price faces a mixed monetary policy landscape in 2027",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - Rising interest rates around the world have been the biggest threat to gold in 2026; however, slowing economic growth and geopolitical uncertainty could force some major central banks to abandon their tightening bias. This year, all five central banks representing the Group of Seven developed nations were forced to raise interest rates as rising energy prices ignited a new inflation threat.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-29/gold-price-faces-mixed-monetary-policy-landscape-2027",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7c408e400e9ad20d",
+      "titleEn": "Gold faces a year of two halves in 2027, with $3,300 as the floor to watch – BCA Research",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - Gold investors may need to exercise a little more patience in 2027 as the precious metal continues to face headwinds from a resilient U.S. dollar; however, the current correction could ultimately set the stage for a significant buying opportunity by the middle of the year. In an interview with Kitco News, Roukaya Ibrahim, Chief Commodities Strategist at BCA Research, said that although the Montreal-based firm has stepped back from its bullish gold recommendation, it has not abandoned its long-term positive outlook for the precious metal.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-29/gold-faces-year-two-halves-2027-3300-floor-watch-bca-research",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f32a4c338aa9dd02",
+      "titleEn": "CrowdStrike stock rises as AI cyberattacks boost demand, despite valuation risks",
+      "summaryEn": "CrowdStrike Holdings Inc. CRWD stock rose more than 1% on Tuesday, bucking broader market weakness as investors weighed growing cybersecurity demand against valuation concerns. The cybersecurity company has gained roughly 120% this year, reflecting strong investor interest in the sector. However, Wall Street's average price forecast suggests limited upside from current levels, highlighting concerns over whether the rally can continue.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/29/crowdstrike-stock-rises-as-ai-cyberattacks-boost-demand-despite-valuation-risks/",
+      "published": null
+    },
     {
       "id": "stockanalysis:50a9229552b9fd11",
       "titleEn": "Investors will return to gold and silver after late Fed pivot, PGMs will stabilize but won't rally in 2027 – CPM Group's Christian",
@@ -15,7 +51,7 @@
     {
       "id": "stockanalysis:9fb8e028e998fa5e",
       "titleEn": "Alphabet stock falls as Google reveals theft of code from two Gemini AI models",
-      "summaryEn": "Alphabet (GOOGL) shares declined on Tuesday after Google disclosed that a hacker had gained unauthorized access to a cloud testing environment and stolen copies of code from two of its artificial intelligence models. The stock fell around 1.4% during Tuesday's trading session, underperforming the broader market before paring some losses. The incident has raised concerns about cybersecurity risks facing major artificial intelligence developers as competition intensifies across the industry.",
+      "summaryEn": "Alphabet GOOGL shares declined on Tuesday after Google disclosed that a hacker had gained unauthorized access to a cloud testing environment and stolen copies of code from two of its artificial intelligence models. The stock fell around 1.4% during Tuesday's trading session, underperforming the broader market before paring some losses. The incident has raised concerns about cybersecurity risks facing major artificial intelligence developers as competition intensifies across the industry.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/29/alphabet-stock-falls-as-google-reveals-theft-of-code-from-two-gemini-ai-models/",
@@ -118,96 +154,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://www.kitco.com/news/article/2026-12-29/gold-and-silver-recover-bargain-hunters-return-despite-10-year-yield",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7229c73c6619ca95",
-      "titleEn": "Why IonQ stock is climbing on Tuesday?",
-      "summaryEn": "IonQ shares were up in premarket trading on Tuesday, with the stock set to start the session in the green after a bruising past few sessions. After a strong rally to start the month, the stock has been volatile. The Santa Claus rally brought no rewards as shares fell sharply throughout last week and began this week on a weak note. However, shares are rallying today thanks to their upcoming inclusion in the S&P MidCap 400 index, which is expected to generate additional demand from institutional investors and funds tracking the benchmark.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/29/why-ionq-stock-is-climbing-on-tuesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:45f16a4d58dda6e2",
-      "titleEn": "What to expect from tech stocks in 2027?",
-      "summaryEn": "Tech stocks are heading into 2027 with something investors have rarely associated with the sector in recent years – cheaper valuations. Between the end of 2025 and late 2026, forward earnings estimates for the S&P 500 information technology sector climbed 81%, yet its forward price-to-earnings multiple contracted from 26.3 to 16.1, according to KraneShares . That disconnect may set the stage for a meaningful recovery next year, provided corporate America can convince investors that its unprecedented spending on artificial intelligence (AI) will pay off.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/29/what-to-expect-from-tech-stocks-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ea275959e67c0e87",
-      "titleEn": "DJT stock analysis: Will Trump Media crash further or rebound as risks rise?",
-      "summaryEn": "Trump Media & Technology Group (TMTG) stock extended its sell-off and reached its all-time low as the company continues facing major challenges, including its recent merger with TAE Technologies, a company in the nuclear fusion industry. DJT stock plunged to a low of $1.88, bringing the year-to-date losses to 85%, making it one of the top laggards. So, will the stock rebound or fall further in 2027? DJT stock has investors pricing in substantial risks that the company faces in the coming year. One of the risk is the recent merger with TAE Technologies, a company in the nuclear fusion industry. When making the announcement in December last year, the two companies said that the merger would create a $6 billion company. Today, Trump Media has a market capitalization of $985 million.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/29/djt-stock-analysis-will-trump-media-crash-further-or-rebound-as-risks-rise/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:02b34eaceceaddf7",
-      "titleEn": "Musk clarifies after report claims SpaceX getting discount for Nvidia chips",
-      "summaryEn": "SpaceX is not getting any special discounts from Nvidia for buying its chips, CEO Elon Musk said on Tuesday amid report that stated otherwise. The clarification follows a New York Times report that highlighted the increasingly close business relationship between Musk and Nvidia CEO Jensen Huang . The newspaper reported that SpaceX had received substantial rebates and other commercial benefits as it prepares to become one of Nvidia's biggest customers.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/29/musk-clarifies-after-report-claims-spacex-getting-discount-for-nvidia-chips/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:36e985e3cbe0cc70",
-      "titleEn": "SCHD outlook for 2027: Will the Schwab US Dividend Equity rally continue?",
-      "summaryEn": "The Schwab US Dividend Equity ETF SCHD performed strongly this year in terms of both total return and inflows. Despite its modest dividend yield, the fund attracted over $31 billion in inflows, beating other dividend funds. Its performance was also impressive given its limited exposure to artificial intelligence (AI) companies. It outperformed several top funds, including those tracking the blue-chip S&P 500 and Nasdaq 100 indices. The question, therefore, is whether this popular dividend ETF will continue to do well in the coming year. The SCHD ETF had a strong total return this year. Its price return was 26.7%, while the S&P 500 and Nasdaq 100 jumped by 8.3% and 10.5%, respectively. With its dividends included, the total return was 31.50% compared to S&P 500’s 9.58% and Nasdaq 100’s 11.10%.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/29/schd-outlook-for-2027-will-the-schwab-us-dividend-equity-rally-continue/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:209674e3c00b0e32",
-      "titleEn": "Could Google rival Nvidia in AI chip race in 2027? Beth Kindig thinks so",
-      "summaryEn": "Google could match or even surpass Nvidia in AI accelerator shipments next year, as the search giant steps up its efforts to challenge the chipmaker's dominance, according to technology analyst Beth Kindig. In a post on X on Tuesday, the I/O Fund's lead technology analyst estimated that Google could ship between 8.8 million and 10 million tensor processing units (TPUs) in 2027, compared with an estimated 8.8 million Rubin chips from Nvidia, based on UBS projections. \"Google and Nvidia could go neck-and-neck on accelerator volumes in 2027,\" Kindig wrote, warning that the competition for high-bandwidth memory (HBM) could become an even bigger challenge for the industry.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/29/could-google-rival-nvidia-in-ai-chip-race-in-2027-beth-kindig-thinks-so/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:6b22ed125ca5767e",
-      "titleEn": "Michael Burry's 2027 warning: could Nvidia's troubles derail the AI boom?",
-      "summaryEn": "Michael Burry has warned that tightening financing conditions could bring the artificial intelligence investment boom to a turning point in 2027. The investor, known for anticipating the US housing market collapse, told The New Yorker in an interview published on Monday that Nvidia’s troubles could bring forward the peak in AI spending. Nvidia stock (NASDAQ: NVDA) closed broadly unchanged at $141.85 on Monday, having traded above $210 in late October.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/29/michael-burrys-2027-warning-could-nvidias-troubles-derail-the-ai-boom/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f0c3c2982b4ac0ad",
-      "titleEn": "Tesla could face major recall as US widens door handle probe to 3.7M vehicles",
-      "summaryEn": "Tesla could face a potentially massive vehicle recall after US auto safety regulators expanded an investigation into its electronic door handles to cover an estimated 3.7 million vehicles. The National Highway Traffic Safety Administration (NHTSA) widened its investigation on Monday to include several Tesla models fitted with electronic exterior door handles that lack mechanical overrides, Reuters reported. The probe could eventually lead to a recall if the regulator determines that the design poses an unreasonable safety risk.",
-      "source": "Stock Analysis",
-      "topic": "EV",
-      "link": "https://invezz.com/news/2026/12/29/tesla-could-face-major-recall-as-us-widens-door-handle-probe-to-3-7m-vehicles/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ccc1f8c6ab185935",
-      "titleEn": "Why Micron stock faces a fresh threat after a surprise Pentagon decision",
-      "summaryEn": "Micron Technology faces a competitive challenge heading into 2027 after the Pentagon removed China’s largest manufacturer of dynamic random-access memory (DRAM) from its list of companies accused of supporting the Chinese military. Micron stock NASDAQ:MU closed 1.8% lower at $746.26 on Monday, recovering from an intraday low of $725.32. The delisting of ChangXin Memory Technologies (CXMT) comes as memory chip manufacturers benefit from soaring prices and supply shortages fuelled by artificial intelligence investment.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/29/why-micron-stock-faces-a-fresh-threat-after-a-surprise-pentagon-decision/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:78db3579c8cfd461",
-      "titleEn": "Nvidia stock faces a New Year's Day test after Trump's latest China decision",
-      "summaryEn": "Nvidia stock NASDAQ:NVDA recovered from an early sell-off on Monday as investors assessed impending US restrictions on China’s access to advanced artificial intelligence chips. The stock ended 0.01% higher at $141.85, having fallen nearly 3% to $137.71 earlier in the session. Nvidia stock remains down 7% in December . US President Donald Trump said on Sunday he would allow new semiconductor export legislation to become law on 1 January without his signature, despite opposing it.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/29/nvidia-stock-faces-a-new-years-day-test-after-trumps-latest-china-decision/",
       "published": null
     }
   ]
