@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-30T00:30:44.166314Z",
+  "generatedAt": "2026-12-30T07:14:33.412608Z",
   "sourceCount": 1,
-  "count": 17,
+  "count": 13,
   "items": [
+    {
+      "id": "stockanalysis:0f9f4555e2b7b606",
+      "titleEn": "What to expect from retail stocks in 2027?",
+      "summaryEn": "American consumers are heading into 2027 in considerably better shape than persistent inflation and elevated borrowing costs might suggest. US retail sales, excluding gasoline and automobiles, climbed 5.7% year-on-year between Nov. 1 and Dec. 20, marking the strongest holiday shopping growth since 2022, according to preliminary Mastercard SpendingPulse data. But beneath those encouraging headline numbers lies a widening divide between retailers successfully adapting to changing shopping habits and those increasingly reliant on discounts to keep customers coming through their doors.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/30/what-to-expect-from-retail-stocks-in-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e6f02d3fdd1f9520",
+      "titleEn": "Three under-the-radar stocks that stand to win big from rising cyber attacks",
+      "summaryEn": "Wall Street’s enthusiasm for cybersecurity stocks is hardly surprising given the alarming pace at which artificial intelligence (AI) is making digital attacks more sophisticated. But what if some of the biggest beneficiaries of this emerging threat are companies whose products the digital revolution supposedly made obsolete? According to market veterans Ed Yardeni and Ben Emons, the growing possibility of widespread network disruptions could breathe new life into analog technologies.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/30/three-under-the-radar-stocks-that-stand-to-win-big-from-rising-cyber-attacks/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:fb284c5254e23a84",
+      "titleEn": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are sharply lower in late-afternoon U.S. trading Tuesday, reversing their morning gains as the U.S. dollar strengthens to its highest levels of the year and the yield on the benchmark 10-year U.S. Treasury note remains above 5%. Expectations for further Federal Reserve interest rate increases continue to weigh on precious metals ahead of Wednesday&#x27;s publication of the December FOMC meeting minutes. Spot gold was last trading at $3,542.20 an ounce, down $50.70, or 1.41%, while silver was trading at $41.070 an ounce, down $0.710, or 1.70%. The gold price in Canadian dollars was trading at C$5,104.13 and the silver price in Canadian dollars was trading at C$59.180 at 5:21 p.m. ET. Tuesday&#x27;s U.S. economic data provided further evidence that elevated borrowing costs are weighing on the housing market. The S&P Cotality Case-Shiller National Home Price Index increased 1.9% year-over-year in October, down from 2.1% in September. Inflation-adjusted U.S. home prices declined for a 17th consecutive month, while 30-year mortgage rates reached 7.2% by the end of October, more than a full percentage point higher than a year earlier. Separately, the Federal Housing Finance Agency reported that U.S. house prices declined 0.6% in October following September&#x27;s upwardly revised 0.1% increase. House prices were up 1.5% compared with October 2025. The continued deterioration in housing affordability and slowing price appreciation underscore the challenges facing the interest-rate-sensitive sector as financial markets anticipate further Federal Reserve monetary policy tightening in early 2027.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-29/gold-falls-toward-3540-silver-surrenders-gains-us-dollar-strengthens",
+      "published": null
+    },
     {
       "id": "stockanalysis:03dc5145a7ce0a58",
       "titleEn": "Crypto Outlook 2027: Bitcoin poised for recovery, tokenized gold gains traction, but security trumps speculation",
@@ -91,69 +118,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/29/why-data-center-pushback-may-actually-benefit-hyperscalers/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:1c87b593d731d6db",
-      "titleEn": "Why Micron shares are down on Tuesday?",
-      "summaryEn": "Micron shares are falling on Tuesday as investors assess growing competition from China's memory chip industry amid uncertainty surrounding US semiconductor export restrictions. MU stock was down around 2.3% in morning trading, extending a decline that began last week despite the company's record quarterly results and strong outlook for high-bandwidth memory (HBM) demand. Shares are now down for seven straight sessions, falling below $730 at the time of writing.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/29/why-micron-shares-are-down-on-tuesday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7ad4f0ec7df05e07",
-      "titleEn": "China's net gold imports via Hong Kong fall 18% in November, but inventories remain strong",
-      "summaryEn": "(Kitco News) – China’s net gold imports via Hong Kong declined 17.8% from October to November, according to the latest data from the Hong Kong Census and Statistics Department. China imported a net 62.66 tonnes in November, compared with 76.194 tonnes in October, the data showed. China’s total gold imports via Hong Kong were 73.97 tonnes in November compared to October’s 95.646 tonnes, a month-over-month reduction of 22.7%.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-29/chinas-net-gold-imports-hong-kong-fall-18-november-inventories-remain",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:451525a8d3b797f9",
-      "titleEn": "BTIG issues a cautious note on Coinbase stock",
-      "summaryEn": "Coinbase COIN investors may have to wait a little longer for a meaningful recovery – according to a senior BTIG analyst. Andrew Harte lowered his price target on the crypto firm today by nearly 30%, saying mounting security concerns and deteriorating market conditions warrant a much more conservative valuation heading into 2027. His caution is particularly noteworthy given that Coinbase’s underlying trading activity is actually holding up considerably better than Wall Street had anticipated.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/29/btig-issues-a-cautious-note-on-coinbase-stock/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:a2a2c4b01842f27b",
-      "titleEn": "TQQQ: Will this Nasdaq 100 ETF bounce back as inflows jump?",
-      "summaryEn": "The ProShares UltraPro QQQ ETF TQQQ has slumped into a bear market after falling by nearly 40% from its year-to-date high. This retreat happened after it formed a double-top pattern and as technology stocks dropped. Despite this, the fund has continued to attract substantial inflows, a sign that investors expect it to rebound. The ProShares UltraPro QQQ ETF has dropped sharply in the past few months. Despite this, investors have continued buying the fund. ETFDb data shows that the fund has had over $5.13 billion in inflows this year. The net inflows in the last three months were $9 billion. These gains align with that of the blue-chip Invesco QQQ Trust Series (QQQ) ETF, which has added over $31 billion this year and by $17.7 billion in the last three months. TQQQ holds over $34 billion in assets under management (AUM).",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/29/tqqq-will-this-nasdaq-100-etf-bounce-back-as-inflows-jump/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c48e285359500906",
-      "titleEn": "Why Anthropic's valuation may look appealing in hindsight",
-      "summaryEn": "Anthropic ANT has already become a $2.11 trillion company less than six weeks after its market debut, but ARK Invest’s chief futurist believes investors may still be underestimating its long-term potential. ANT shares are currently up some 86% versus their initial public offering (IPO) price. Still, Brett Winton says the economic transformation artificial intelligence (AI) is about to unleash could make Anthropic’s seemingly expensive valuation look remarkably attractive in hindsight.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/29/why-anthropics-valuation-may-look-appealing-in-hindsight/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:3ac108e21c50ae59",
-      "titleEn": "MUB and VTEB: Why are muni ETFs seeing strong inflows in a weak 2026?",
-      "summaryEn": "Top muni ETFs saw strong inflows this year, even as their prices fell and lagged the broader market. The Vanguard Tax-Exempt Bond ETF VTEB dropped by 5.13%, while the iShares National Muni Bond ETF (MUB) fell by 4.78%. So, will these funds bounce back after a difficult year? The Vanguard Tax-Exempt Bond ETF and iShares National Muni Bond ETF are two of the biggest funds in the municipal bond market. VTEB has over $53.4 billion in assets and pays an annual yield of 3.60%. Similarly, MUB has $54 billion in assets and a dividend yield of 3.40%. These funds are significantly cheap, with MUB having an expense ratio of 0.05% and VTEB charging 0.03%. The two give exposure to the $4.4 trillion municipal bond market, which offers a tax-free way to gain returns. Most of VTEB’s portfolio is made up of funds with an AA credit rating, followed by AAA and A.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/29/mub-and-vteb-why-are-muni-etfs-seeing-strong-inflows-in-a-weak-2026/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8a7e8f4e871673ec",
-      "titleEn": "Gold and silver recover as bargain hunters return despite 10-year yield climbing above 5% – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Tuesday as bargain hunters return to the precious metals market following Monday&#x27;s selloff. Silver is outperforming gold as expectations for another Federal Reserve interest rate increase in January ease slightly ahead of Wednesday&#x27;s publication of the December FOMC meeting minutes. However, rising Treasury yields continue to limit the recovery in precious metals. Spot gold was last trading at $3,598.30 an ounce, up $5.40, or 0.15%, while silver was trading at $42.160 an ounce, up $0.370, or 0.89%. The gold price in Canadian dollars was trading at C$5,163.93 and the silver price in Canadian dollars was trading at C$60.820 at 8:50 a.m. ET. Monday&#x27;s U.S. economic data showed that the U.S. goods trade deficit widened to a record $162.7 billion in November, with continued investment in artificial intelligence infrastructure contributing to increased imports of technology equipment and materials. The widening trade deficit raises concerns about its potential impact on fourth-quarter GDP growth. Meanwhile, the Dallas Fed&#x27;s December manufacturing survey showed deteriorating general business conditions despite accelerating manufacturing output and persistent raw materials price pressures. Tuesday&#x27;s U.S. economic calendar features the October S&P Cotality Case-Shiller home price indexes and the Federal Housing Finance Agency&#x27;s House Price Index at 9 a.m. ET, followed by the Dallas Fed&#x27;s December services sector survey at 10:30 a.m. ET. Economists expect annual home price growth in the 20 major metropolitan areas tracked by the Case-Shiller index to moderate to 2.4% from 2.6%. Wednesday will feature the December Chicago PMI at 9:45 a.m. ET and the minutes from the Federal Reserve&#x27;s December monetary policy meeting at 2 p.m. ET. Thursday will bring weekly initial jobless claims, with U.S. and Canadian equity markets remaining closed Friday for New Year&#x27;s Day.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.kitco.com/news/article/2026-12-29/gold-and-silver-recover-bargain-hunters-return-despite-10-year-yield",
       "published": null
     }
   ]
