@@ -1,8 +1,44 @@
 {
-  "generatedAt": "2026-12-31T01:47:44.135870Z",
+  "generatedAt": "2026-12-31T08:44:46.956765Z",
   "sourceCount": 1,
-  "count": 16,
+  "count": 17,
   "items": [
+    {
+      "id": "stockanalysis:887ece5d4cedafba",
+      "titleEn": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/nvidia-stock-faces-an-uncomfortable-reality-buried-in-the-fed-minutes/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:ae0e3223346f2688",
+      "titleEn": "Tesla, Ford and GM stocks: who wins from Trump's 2042 Chinese car ban?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "EV",
+      "link": "https://invezz.com/news/2026/12/31/tesla-ford-and-gm-stocks-who-wins-from-trumps-2042-chinese-car-ban/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:2f28d5ef31cc2748",
+      "titleEn": "Trump's surprise copper tariffs send mining stocks soaring",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/31/trumps-surprise-copper-tariffs-send-mining-stocks-soaring/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:6a34bfff43f2ff97",
+      "titleEn": "What to expect from industrial stocks in 2027?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/what-to-expect-from-industrial-stocks-in-2027/",
+      "published": null
+    },
     {
       "id": "stockanalysis:c100b1bf043eaaff",
       "titleEn": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
@@ -24,7 +60,7 @@
     {
       "id": "stockanalysis:625bcf408eca908b",
       "titleEn": "Meta stock falls as AI chief apologizes for belittling remarks",
-      "summaryEn": "Meta Platforms META shares fell 2.6% on Wednesday after the company's artificial intelligence chief, Alexandr Wang, apologized for private remarks disparaging human intelligence and suggesting that AI would eventually outperform people in building businesses. The controversy emerged after The New York Times published a report on Tuesday citing a recording of a private discussion Wang attended last summer. The report said the 29-year-old head of Meta Superintelligence Labs described humans as \"retards\" and \"so stupid\" while discussing the future capabilities of artificial intelligence.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/30/meta-stock-falls-as-ai-chief-apologizes-for-belittling-remarks/",
@@ -33,7 +69,7 @@
     {
       "id": "stockanalysis:887ad72342d4cbfe",
       "titleEn": "Snap stock rises as $350M settlement brings new Snapchat teen safety rules",
-      "summaryEn": "Snap SNAP shares rose on Wednesday after the social media company agreed to pay approximately $350 million to settle claims by a group of US attorneys general over the safety of children and teenagers on its Snapchat platform. The settlement, reached on December 29, involves 38 attorneys general across states and territories and the District of Columbia, alongside a separate consent judgment with Nevada. The payment could increase to $500 million if additional eligible jurisdictions join the agreement.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/snap-stock-rises-as-350m-settlement-brings-new-snapchat-teen-safety-rules/",
@@ -51,7 +87,7 @@
     {
       "id": "stockanalysis:265c517c374def84",
       "titleEn": "SpaceX stock falls 3% as Anthropic cuts off Grok AI training access",
-      "summaryEn": "SpaceX shares SPCX fell 3% on Wednesday after a report by The New York Times revealed that Anthropic had complained about the use of its Claude artificial intelligence models to train SpaceX's Grok AI. The stock slipped to $149.81 in trading, extending its decline to 7% from its closing price on the day of its initial public offering this summer. The report said SpaceX had shut off access to Anthropic's AI tools for employees following discussions between senior executives at the two companies.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/30/spacex-stock-falls-3-as-anthropic-cuts-off-grok-ai-training-access/",
@@ -69,7 +105,7 @@
     {
       "id": "stockanalysis:f677082ce96f1bd8",
       "titleEn": "SPY ETF: Is this a good S&amp;P 500 index fund to buy in 2027?",
-      "summaryEn": "The SPDR S&P 500 ETF Trust SPY has performed well this year as the benchmark index has risen nearly 10%. However, the fund has continued to lag its leading competitors from BlackRock, State Street, and Vanguard. So, is SPY a good S&P 500 fund to invest in next year? The US stock market has some positive catalysts in the coming year, which explains why most analysts are bullish. Deutsche Bank believes that it can jump to 9,000, while those in companies like Goldman Sachs, Yardeni Research, FundStrat, and UBS sees it rising above 8,200. One potential catalyst for the S&P 500 is that crude oil prices are falling , with Brent falling to $84 and the West Texas Intermediate (WTI) dropping to $76.84. The two benchmarks have plunged by over 25% from the highest level in October.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "CRYPTO",
       "link": "https://invezz.com/news/2026/12/30/spy-etf-is-this-a-good-sp-500-index-fund-to-buy-in-2027/",
@@ -78,7 +114,7 @@
     {
       "id": "stockanalysis:e168a47bf83d016d",
       "titleEn": "Voya Investment sees S&amp;P 500 hitting 8,000 in 2027: find out more",
-      "summaryEn": "Wall Street may be underestimating just how much gas the US stock market has left in the tank heading into 2027, according to Barbara Reinhard of Voya Investment Management. In an interview with CNBC today , the firm’s chief investment officer for multi-asset strategies said she sees the benchmark S&P 500 index hitting 8,000 as more likely than a retreat to 5,000. This implies another 8.2% upside from current levels and the catalyst for that pop could come from an unlikely place – the neighborhood gas station.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/voya-investment-sees-sp-500-hitting-8000-in-2027-find-out-more/",
@@ -87,16 +123,16 @@
     {
       "id": "stockanalysis:fbe07beba775713a",
       "titleEn": "NRG Energy stock rises as company signs $3.2B Texas power deal",
-      "summaryEn": "NRG Energy stock gained more than 4% on Wednesday after the company signed a 15-year agreement to supply approximately 1 gigawatt (GW) of electricity to an undisclosed global cloud and artificial intelligence hyperscaler. The stock pared most of its intraday gains and was trading up 1% at the time of writing. The agreement supports NRG's planned $3.2 billion investment in a natural gas-fired power plant in Texas, as demand for electricity from data centres continues to create opportunities for power producers.",
+      "summaryEn": null,
       "source": "Stock Analysis",
-      "topic": "AI",
+      "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/nrg-energy-stock-rises-as-company-signs-3-2b-texas-power-deal/",
       "published": null
     },
     {
       "id": "stockanalysis:ee9d89fb05f1c5ae",
       "titleEn": "Where Palantir stock sits amidst rising AI cybersecurity risks",
-      "summaryEn": "Palantir PLTR stock is inching higher on Wednesday as billionaire investor Bill Ackman sounded the alarm on the growing sophistication of artificial intelligence (AI) powered cyberattacks. Interestingly, it was a social media post from Palantir’s own chief information security officer that prompted the hedge fund manager to call for a coordinated global response. While pure-play cybersecurity names have attracted much of the attention in recent sessions, the escalating threat could open up another lucrative growth opportunity for Alex Karp’s software firm.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/30/where-palantir-stock-sits-amidst-rising-ai-cybersecurity-risks/",
@@ -105,7 +141,7 @@
     {
       "id": "stockanalysis:39f31aee1caa5a2d",
       "titleEn": "Why rising cybersecurity risks may be a boon for BlackBerry stock",
-      "summaryEn": "BlackBerry BB stock may be one of the less obvious ways for investors to capitalize on growing cybersecurity concerns heading into 2027. While Street has been piling into established names like CrowdStrike and Palo Alto Networks, the Canadian technology firm has something particularly relevant to the emerging threat landscape – expertise in securing sensitive government communications. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/why-rising-cybersecurity-risks-may-be-a-boon-for-blackberry-stock/",
@@ -114,37 +150,10 @@
     {
       "id": "stockanalysis:8227f125aebf014f",
       "titleEn": "Top 3 penny stocks to buy in 2027: Icahn Enterprises, Plug Power, Grab Holdings",
-      "summaryEn": "Looking ahead to 2027, some investors are scanning the market for penny stocks, generally defined as shares trading under $5, that could rebound from depressed levels. These speculative names offer the chance of outsized gains if a turnaround takes hold, but they also carry elevated risks, including sharp volatility, thin liquidity, and the threat of dilution from new share issuances or convertible financing. Carl Icahn’s Icahn Enterprises has struggled in the last decade. After peaking at $149.5 in 2013, the stock has been in a strong sell-off to the current $2.87. As a result, Carl Icah, its biggest shareholder, has lost over $25 billion in net worth and is no longer a billionaire.",
+      "summaryEn": null,
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/30/top-3-penny-stocks-to-buy-in-2027-icahn-enterprises-plug-power-grab-holdings/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:3dcd450b74f0b0da",
-      "titleEn": "Gold falls to five-week low, silver approaches $40 as investors await Fed minutes – Kitco AM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in early U.S. trading Wednesday, with gold falling to its lowest level in five weeks and silver approaching $40 an ounce ahead of the publication of the minutes from the Federal Reserve&#x27;s December monetary policy meeting. The U.S. dollar is testing its highest levels in nearly 22 months, while elevated Treasury yields and expectations for further interest rate increases continue to weigh on precious metals. Spot gold was last trading at $3,528.40 an ounce, down $13.80, or 0.39%, while silver was trading at $40.550 an ounce, down $0.520, or 1.28%. The gold price in Canadian dollars was trading at C$5,103.06 and the silver price in Canadian dollars was trading at C$59.239 at 9:01 a.m. ET. The latest U.S. housing market data provided further evidence that elevated borrowing costs are weighing on the interest-rate-sensitive sector. The Federal Housing Finance Agency reported Tuesday that U.S. house prices declined 0.6% in October following September&#x27;s upwardly revised 0.1% increase. House prices were up just 1.5% compared with October 2025, indicating that nominal home price appreciation continues to lag consumer price inflation. Wednesday&#x27;s U.S. economic calendar features the December Chicago purchasing managers&#x27; index at 9:45 a.m. ET, with economists expecting the index to decline to approximately 56 from 57.4 in November. The Energy Information Administration&#x27;s weekly petroleum inventory report is due at 10:30 a.m. ET. The principal economic event of the day will be the publication of the December FOMC meeting minutes at 2 p.m. ET, with investors looking for further indications of the degree of consensus among policymakers regarding additional monetary policy tightening in 2027. Thursday will feature weekly initial and continuing jobless claims, with economists anticipating approximately 185,000 to 188,000 initial claims, up from 181,000 the previous week. U.S. and Canadian equity markets will remain closed Friday for New Year&#x27;s Day.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:dc541b734aefaf14",
-      "titleEn": "Cybersecurity stocks jump as FBI investigates Google AI model code theft",
-      "summaryEn": "Cybersecurity stocks are extending their rally on Wednesday as FBI reportedly has opened an investigation into the theft of proprietary code from Google's artificial intelligence models. CrowdStrike, Palo Alto Networks, Fortinet, Zscaler and Okta were among the biggest premarket gainers Wednessday. CrowdStrike was up 3.35%, Palo Alto Networks and Fortinet gained roughly 2.9%, while Zscaler inched up 3% and OKTA rose 3.5% just before the opening bell.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/cybersecurity-stocks-jump-as-fbi-investigates-google-ai-model-code-theft/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ec5660ccf814acb3",
-      "titleEn": "Moderna stock eyes record year as cancer vaccine hopes and legal win boost shares",
-      "summaryEn": "Moderna MRNA stock was little changed in premarket trading on Wednesday as investors assessed the biotechnology company's cancer vaccine pipeline, upcoming clinical trial results, and a recent legal victory. The shares have gained more than 750% in 2026, putting Moderna on track to become the S&P 500's best-performing stock of the year. The rally has been driven largely by optimism surrounding its experimental cancer vaccine, intismeran autogene, and improving prospects following a Federal Circuit ruling in a long-running patent dispute.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/30/moderna-stock-eyes-record-year-as-cancer-vaccine-hopes-and-legal-win-boost-shares/",
       "published": null
     }
   ]
