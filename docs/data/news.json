@@ -1,8 +1,143 @@
 {
-  "generatedAt": "2026-12-31T08:44:46.956765Z",
+  "generatedAt": "2026-12-31T16:47:23.776104Z",
   "sourceCount": 1,
-  "count": 17,
+  "count": 20,
   "items": [
+    {
+      "id": "stockanalysis:2babf0e7259e1ee8",
+      "titleEn": "Dan Ives shares view on chip stocks heading into 2027",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/dan-ives-shares-view-on-chip-stocks-heading-into-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:06c225229a66754c",
+      "titleEn": "United, Delta Airline stocks fall as oil prices rise on renewed Iran war fears",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/united-delta-airline-stocks-fall-as-oil-prices-rise-on-renewed-iran-war-fears/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:5a57c36c8ae53d34",
+      "titleEn": "Why Anthropic shares are tumbling on Thursday?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/31/why-anthropic-shares-are-tumbling-on-thursday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:6e242e1917bb5988",
+      "titleEn": "DCLA's Sarat Sethi names his favourite stocks for 2027",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/dclas-sarat-sethi-names-his-favourite-stocks-for-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:bf3d612f5d0e67b2",
+      "titleEn": "Precious metals rally as U.S. jobless claims rise, copper surges on new import tariffs – Kitco AM Report",
+      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are higher in early U.S. trading Thursday, with silver significantly outperforming gold on the final trading day of 2026. Renewed concerns about military escalation in the Middle East and a dramatic rally in copper prices following the announcement of new U.S. import tariffs are supporting precious metals despite rising Treasury yields and persistent expectations for further Federal Reserve interest rate increases. Spot gold was last trading at $3,554.80 an ounce, up $29.70, or 0.84%, while silver was trading at $42.050 an ounce, up $1.680, or 4.17%. The gold price in Canadian dollars was trading at C$5,153.09 and the silver price in Canadian dollars was trading at C$61.251 at 8:53 a.m. ET. Thursday morning&#x27;s U.S. employment data showed that initial weekly jobless claims increased by 6,000 to 188,000 in the week ending December 26, in line with economists&#x27; expectations. The U.S. Labor Department also revised the previous week&#x27;s reading higher to 182,000 from the initially reported 181,000. Despite the increase, initial unemployment claims remain relatively low, suggesting that employers continue to retain workers amid uncertainty surrounding the economic outlook for 2027. The four-week moving average of initial claims increased by 1,750 to 186,250. Meanwhile, continuing unemployment claims declined by 1,000 to 1.637 million in the week ending December 19, with the previous week&#x27;s reading revised substantially lower to 1.638 million from 1.652 million. The insured unemployment rate remained unchanged at 1.1%.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:0d271579251df09a",
+      "titleEn": "Gold attracts some bargain hunting as U.S. labor market remains robust",
+      "summaryEn": "(Kitco News) - The gold market is holding key support around $3,550 an ounce even as the U.S. labor market remains resilient in the final days of 2026. Initial claims for state unemployment benefits increased by 6,000 to a seasonally adjusted 188,000 for the week ending December 26, the Labor Department announced on Thursday. The increase was in line with market expectations. The previous week’s figure was revised up by 1,000 claims to 182,000. The gold market is not seeing much reaction to the last economic report of the year. Spot gold last traded at $3,560.20 an ounce, up nearly 1% on the day. Analysts note that gold appears to be attracting some bargain hunting after three consecutive days of declines.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-31/gold-attracts-some-bargain-hunting-us-labor-market-remains-robust",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:f6c380067c895d6d",
+      "titleEn": "Trump just sent Freeport-McMoRan stock up 10%",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/trump-just-sent-freeport-mcmoran-stock-up-10/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:2d7c753fb00d4a72",
+      "titleEn": "Rubrik stock has surged to a record high: Why it may reverse soon",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/rubrik-stock-has-surged-to-a-record-high-why-it-may-reverse-soon/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:d0bd081727302c74",
+      "titleEn": "Why cybersecurity stocks are rallying again on Thursday?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/why-cybersecurity-stocks-are-rallying-again-on-thursday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:89ad56cb44eda106",
+      "titleEn": "Nvidia stock has more downside than upside in 2027: find out more",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/nvidia-stock-has-more-downside-than-upside-in-2027-find-out-more/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:7c67e147cf2538ff",
+      "titleEn": "Why Nvidia, AMD and Intel stocks are falling in premarket today",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:892486e98d2ff764",
+      "titleEn": "Musk hits back at SpaceX secretly using Claude to train Grok report: 'Half-truths'",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/31/musk-hits-back-at-spacex-secretly-using-claude-to-train-grok-report-half-truths/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:5e3ca45ef151c8d7",
+      "titleEn": "Rolls-Royce stock ends the year under pressure: a warning for 2027?",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/rolls-royce-stock-ends-the-year-under-pressure-a-warning-for-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:459264aad286c50a",
+      "titleEn": "Amodei making security 'top priority' after Anthropic thwarts hacking attempts",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/31/amodei-making-security-top-priority-after-anthropic-thwarts-hacking-attempts/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:5f61952cc4661430",
+      "titleEn": "Why Strategy, Coinbase and Robinhood stocks are soaring today",
+      "summaryEn": null,
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/31/why-strategy-coinbase-and-robinhood-stocks-are-soaring-today/",
+      "published": null
+    },
     {
       "id": "stockanalysis:887ece5d4cedafba",
       "titleEn": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
@@ -46,114 +181,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:d3736a385443f911",
-      "titleEn": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
-      "summaryEn": "(Kitco News) – The AI buildout and ongoing environmental concerns will push the growth of global electrification projects and boost copper prices in the coming year, while the need for diversification and worries over the fiscal position of the United States will drive the gold price $1,000 higher in 2027, according to strategists at Deutsche Bank. In their annual outlook, strategists at the German bank predicted that the central banks of major developed economies will once again fail to reach their inflation targets in 2027. “Sustained falls in oil prices could bring year-on-year rates down, if only temporarily, during the year: life might anyway become slightly easier for central banks simply because the effects of the oil price spike following the start of the Iran conflict fall out of the year-on-year inflation calculation,” they wrote. “Nonetheless there is still a risk that, at the end of 2027, inflation rates in many developed economies are again well above what could be described as their central banks’ comfort zones. Commodity-driven price inflation could be exacerbated by the ongoing El Niño weather cycle.”",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:625bcf408eca908b",
-      "titleEn": "Meta stock falls as AI chief apologizes for belittling remarks",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/meta-stock-falls-as-ai-chief-apologizes-for-belittling-remarks/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:887ad72342d4cbfe",
-      "titleEn": "Snap stock rises as $350M settlement brings new Snapchat teen safety rules",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/30/snap-stock-rises-as-350m-settlement-brings-new-snapchat-teen-safety-rules/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e4a6d7a914392e3e",
-      "titleEn": "Gold and silver will gain in 2027 as economic weakness softens Fed hawks and the dollar – Trade Nation's Morrison",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) – The Federal Reserve’s renewed hawkishness is adding momentum to the U.S. dollar rally, but the FOMC may be pushing too far with its tightening, and when the economy weakens, the dollar will soften, and gold and silver should see fresh buying as the demand drivers that have dominated over recent years reassert themselves in 2027, according to David Morrison, Senior Market Analyst at Trade Nation. In his look ahead at 2027, Morrison said 2026 may go down as the year the AI trade broke down. “Hyperscalers, neoclouds and chip stocks all got their wings clipped to some degree in the last quarter of the year,” he said. “These are the companies at the foundation of the AI infrastructure buildout.”",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.kitco.com/news/article/2026-12-30/gold-and-silver-will-gain-2027-economic-weakness-softens-fed-hawks-and",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:265c517c374def84",
-      "titleEn": "SpaceX stock falls 3% as Anthropic cuts off Grok AI training access",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/spacex-stock-falls-3-as-anthropic-cuts-off-grok-ai-training-access/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:148e817626ad873b",
-      "titleEn": "Gold could reclaim $4,500 in 2027 even as silver's recovery potential builds – Saxo Bank",
-      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - The last trading days of 2026 have not been kind to gold and silver as prices look to retest key support levels; however, one market strategist warns investors not to read too much into the holiday price action. Both gold and silver are facing their fourth consecutive weekly loss. Spot gold last traded at $3,542 an ounce, down 2.4% so far this week, while spot silver prices are trading at $41.28 an ounce, down more than 3%.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://www.kitco.com/news/article/2026-12-30/gold-could-reclaim-4500-2027-even-silvers-recovery-potential-builds-saxo",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:f677082ce96f1bd8",
-      "titleEn": "SPY ETF: Is this a good S&amp;P 500 index fund to buy in 2027?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/30/spy-etf-is-this-a-good-sp-500-index-fund-to-buy-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:e168a47bf83d016d",
-      "titleEn": "Voya Investment sees S&amp;P 500 hitting 8,000 in 2027: find out more",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/30/voya-investment-sees-sp-500-hitting-8000-in-2027-find-out-more/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:fbe07beba775713a",
-      "titleEn": "NRG Energy stock rises as company signs $3.2B Texas power deal",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/30/nrg-energy-stock-rises-as-company-signs-3-2b-texas-power-deal/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:ee9d89fb05f1c5ae",
-      "titleEn": "Where Palantir stock sits amidst rising AI cybersecurity risks",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/30/where-palantir-stock-sits-amidst-rising-ai-cybersecurity-risks/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:39f31aee1caa5a2d",
-      "titleEn": "Why rising cybersecurity risks may be a boon for BlackBerry stock",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/30/why-rising-cybersecurity-risks-may-be-a-boon-for-blackberry-stock/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:8227f125aebf014f",
-      "titleEn": "Top 3 penny stocks to buy in 2027: Icahn Enterprises, Plug Power, Grab Holdings",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/30/top-3-penny-stocks-to-buy-in-2027-icahn-enterprises-plug-power-grab-holdings/",
       "published": null
     }
   ]
