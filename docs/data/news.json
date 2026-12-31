@@ -1,21 +1,111 @@
 {
-  "generatedAt": "2026-12-31T16:47:23.776104Z",
+  "generatedAt": "2026-12-31T22:23:45.792418Z",
   "sourceCount": 1,
-  "count": 20,
+  "count": 27,
   "items": [
+    {
+      "id": "stockanalysis:0ca8acf73bec9cf1",
+      "titleEn": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds' Eric Strand",
+      "summaryEn": "Editor’s Note: Kitco News’ annual Outlook is our flagship editorial series. The 2027 edition brings together analysts, economists, mining executives and portfolio managers to examine what lies ahead for gold, silver, other precious metals, copper, mining and Bitcoin. Explore Kitco’s full 2027 Outlook , sponsored by Fortuna Mining Corp. , for the forecasts, investment themes and risks shaping the year ahead. (Kitco News) - The same factors that drove gold prices into a historic correction in 2026 could fuel an equally dramatic recovery in 2027, with one fund manager expecting the precious metal to potentially return to all-time highs by the end of next year. In an exclusive interview with Kitco News, Eric Strand, portfolio manager of AuAg Funds, said that although gold has suffered significant technical damage this year, the fundamental factors supporting the precious metal’s long-term bull market have only strengthened.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://www.kitco.com/news/article/2026-12-31/gold-could-return-record-highs-2027-once-fed-blinks-auag-funds-eric-strand",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:c98227109af054b3",
+      "titleEn": "Datadog stock falls after reported data breach as cybersecurity fears grow",
+      "summaryEn": "Datadog stock fell on Thursday after a report by The Information revealed that an unauthorised party had accessed sensitive information from one of the software company's systems, adding to growing concerns about cybersecurity threats facing US businesses. Shares of Datadog DDOG declined around 1.33% to $199.75 in afternoon trading, although the stock remains up approximately 46% in 2026. The reported breach comes amid a broader increase in cybersecurity incidents involving technology companies and growing concerns that artificial intelligence could make cyberattacks more sophisticated.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/31/datadog-stock-falls-after-reported-data-breach-as-cybersecurity-fears-grow/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:8978ab82b08e8b28",
+      "titleEn": "Robinhood stock falls as Goldman Sachs cuts Q4 earnings estimates",
+      "summaryEn": "Robinhood stock HOOD fell around 1% on Thursday, reversing gains recorded in premarket trading, as investors assessed the company's December trading activity and a reduction in fourth-quarter earnings expectations from Goldman Sachs. Robinhood Markets (HOOD) had gained approximately 2.8% in premarket trading after releasing selected trading metrics for December. The data showed that equity and cryptocurrency trading activity remained relatively resilient, although crypto volumes came in below Goldman Sachs' expectations.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/31/robinhood-stock-falls-as-goldman-sachs-cuts-q4-earnings-estimates/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:83126d4eb0b640c6",
+      "titleEn": "U.S. copper tariffs ignite fresh inflation fears, creating another headwind for gold in 2027",
+      "summaryEn": "(Kitco News) - After a disappointing year, the gold market continues to hold on to critical support on the final trading day of 2026; however, a new inflation threat could keep pressure on the yellow metal in the new year. Gold prices are looking to end the year down more than 17%, their worst selloff since 2013, as disruptions to the global energy market due to the war in Iran drove oil prices higher. Central banks were forced to adopt tightening biases worldwide to deal with renewed inflation. According to some analysts, a new inflation threat could come from the copper market as the U.S., after months of waiting and uncertainty, announced new tariffs on copper imports.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://www.kitco.com/news/article/2026-12-31/us-copper-tariffs-ignite-fresh-inflation-fears-creating-another-headwind",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:cd78fd95600c7317",
+      "titleEn": "Why IREN, Nebius and CoreWeave shares are down on Thursday?",
+      "summaryEn": "Shares of IREN, Nebius and CoreWeave are extending their losses on Thursday as investors reassess the financial risks of the rapidly expanding AI infrastructure industry, particularly the heavy borrowing required to build data centers. IREN was down around 3.7%, Nebius declined 3.2% and CoreWeave lost about 4.3% around midday on December 31. All three had also fallen during Wednesday's session, extending a difficult end to the year for the so-called neocloud providers.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/31/why-iren-nebius-and-coreweave-shares-are-down-on-thursday/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e17326a8e0a91934",
+      "titleEn": "Goldman Sachs names 3 stocks poised to rally in 2027",
+      "summaryEn": "Investors looking for market-beating returns in 2027 may want to look beyond the familiar names dominating the artificial intelligence trade. Goldman Sachs sees significant upside potential in companies operating across three distinctly different industries, ranging from leisure travel to steelmaking and renewable energy. What ties these stocks together is the investment bank’s belief that Wall Street is underestimating their ability to grow earnings next year.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/31/goldman-sachs-names-3-stocks-poised-to-rally-in-2027/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:65bb24d843ed46ac",
+      "titleEn": "Micron continues to fall on final session of 2026, can 2027 revive its fortunes?",
+      "summaryEn": "Micron Technology stock MU extended its decline on Thursday as concerns over memory chip demand, increasing competition and pricing pressures continued to weigh on investor sentiment. The shares fell 2.46%, following a 2% decline on Wednesday, putting them on track for a ninth consecutive session of losses. Micron stock has shed around 20% during the losing streak, which would mark its longest since November 2015.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/micron-continues-to-fall-on-final-session-of-2026-can-2027-revive-its-fortunes/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:1b23f890ef11cf14",
+      "titleEn": "Mark Mahaney isn't throwing in the towel on Netflix stock",
+      "summaryEn": "Netflix NFLX is wrapping up its worst year since 2022, but one of Wall Street’s most prominent internet analysts believes the streaming giant could be setting investors up for a major comeback. Despite mounting concerns over viewer engagement, advertising growth, and the escalating cost of sports rights, Mark Mahaney has named NFLX among his top three picks for 2027. Speaking this morning with CNBC , the Evercore ISI analyst outlined a scenario in which Netflix stock could rally as much as 50% in the new year.",
+      "source": "Stock Analysis",
+      "topic": "MACRO",
+      "link": "https://invezz.com/news/2026/12/31/mark-mahaney-isnt-throwing-in-the-towel-on-netflix-stock/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:e7996ac0487be038",
+      "titleEn": "Starlink gets India licence, but spectrum allocation delays launch",
+      "summaryEn": "Elon Musk's Starlink has secured a key regulatory approval to provide satellite internet services in India, but the company cannot begin commercial operations until it receives the necessary spectrum allocation and fulfils the remaining licensing conditions. The Department of Telecommunications (DoT) has granted satellite communication licences to three companies: Starlink Satellite Communications Private Limited, Reliance Jio's satellite communications arm, Jio Satellite Communications Limited, and OneWeb India Communications Private Limited. The Indian government confirmed the development on December 24 in a written reply to the Rajya Sabha, while also addressing allegations that influential business interests were attempting to obstruct Starlink's entry into the Indian market.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2026/12/31/starlink-gets-india-licence-but-spectrum-allocation-delays-launch/",
+      "published": null
+    },
+    {
+      "id": "stockanalysis:28ee5c1267da27c7",
+      "titleEn": "Why Oracle stock is down today?",
+      "summaryEn": "Oracle shares are falling on Thursday as investors reassess the company's aggressive AI infrastructure expansion and rising financing requirements. ORCL stock declined around 2.8% to $110.24 in midday trading on December 31, extending losses for a fourth consecutive session. Oracle is now heading towards its worst annual performance since 2001, with shares down over 40% in 2026.",
+      "source": "Stock Analysis",
+      "topic": "AI",
+      "link": "https://invezz.com/news/2026/12/31/why-oracle-stock-is-down-today/",
+      "published": null
+    },
     {
       "id": "stockanalysis:2babf0e7259e1ee8",
       "titleEn": "Dan Ives shares view on chip stocks heading into 2027",
-      "summaryEn": null,
+      "summaryEn": "Chip stocks may have considerably more room to recover in 2027 despite Washington’s renewed push to restrict China’s access to advanced artificial intelligence (AI) chips, according to veteran tech analyst Dan Ives. His bullish assessment comes as Nvidia (NVDA) shares have already rebounded more than 15% from their low on December 16. Still, Ives believes investors are disproportionately focused on geopolitical headwinds at a time when the underlying economics of the AI infrastructure boom remain exceptionally compelling.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/dan-ives-shares-view-on-chip-stocks-heading-into-2027/",
       "published": null
     },
     {
       "id": "stockanalysis:06c225229a66754c",
       "titleEn": "United, Delta Airline stocks fall as oil prices rise on renewed Iran war fears",
-      "summaryEn": null,
+      "summaryEn": "Airline stocks fell on Thursday as oil prices surged amid renewed concerns that the United States could resume military action against Iran, raising the prospect of higher fuel costs for carriers. United Airlines UAL shares declined more than 4%, while American Airlines stock dropped over 3%. Delta Air Lines shares fell 3%. Oil prices rose around 5% on Thursday after reports that President Donald Trump was seriously considering another round of strikes against Iran.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/31/united-delta-airline-stocks-fall-as-oil-prices-rise-on-renewed-iran-war-fears/",
@@ -24,7 +114,7 @@
     {
       "id": "stockanalysis:5a57c36c8ae53d34",
       "titleEn": "Why Anthropic shares are tumbling on Thursday?",
-      "summaryEn": null,
+      "summaryEn": "Anthropic shares are falling on Thursday ahead of an upcoming release of insider shares next week. ANT stock dropped as much as 5% to $145.7 during morning session, after closing 2% higher at $153.37 on Wednesday. The latest decline comes despite fresh analyst support, with Rosenblatt raising its price target on the company.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/why-anthropic-shares-are-tumbling-on-thursday/",
@@ -33,9 +123,9 @@
     {
       "id": "stockanalysis:6e242e1917bb5988",
       "titleEn": "DCLA's Sarat Sethi names his favourite stocks for 2027",
-      "summaryEn": null,
+      "summaryEn": "Momentum investing may prove considerably less rewarding in 2027 as elevated bond yields force Wall Street to scrutinize what companies are actually earning on their investments – according to Sarat Sethi. With the US 10-year Treasury yield now hovering around 5%, the senior DCLA portfolio manager is prioritising earnings growth and cash generation heading into the new year. Speaking with CNBC this morning , Sethi identified four stocks he believes can deliver remarkable returns in the coming year despite mounting macroeconomic uncertainty.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "CRYPTO",
       "link": "https://invezz.com/news/2026/12/31/dclas-sarat-sethi-names-his-favourite-stocks-for-2027/",
       "published": null
     },
@@ -60,7 +150,7 @@
     {
       "id": "stockanalysis:f6c380067c895d6d",
       "titleEn": "Trump just sent Freeport-McMoRan stock up 10%",
-      "summaryEn": null,
+      "summaryEn": "Freeport-McMoRan FCX investors are wrapping up 2026 on a strong note after President Donald Trump handed domestic copper producers a potentially lucrative competitive advantage. FCX shares rallied over 10% in premarket trading on Thursday as Washington confirmed plans of imposing fresh tariffs on refined copper imports. What makes the announcement especially significant for Freeport-McMoRan is that the financial benefits could extend well beyond 2027 – with the administration already committing to doubling the levy the following year.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/31/trump-just-sent-freeport-mcmoran-stock-up-10/",
@@ -69,7 +159,7 @@
     {
       "id": "stockanalysis:2d7c753fb00d4a72",
       "titleEn": "Rubrik stock has surged to a record high: Why it may reverse soon",
-      "summaryEn": null,
+      "summaryEn": "Rubrik stock extended its bull run as investors piled into companies in the cybersecurity industry. RBRK jumped to a record high of $164.50 in the regular session and then soared further to $174 in the extended hours. It has soared by over 310% from the lowest point this year. Still, technicals suggest that the stock is highly overbought, pointing to a reversal. One of the main reasons why Rubrik shares may retreat in the coming months is that it has become highly overbought. The daily chart shows that the Relative Strength Index (RSI) has jumped to the overbought zone of 74, its highest level since August this year. This indicator has been in a strong rally after bottoming out at 6 in November. Other oscillators shows that the stock has become overbought, with the Stochastic Oscillator moving to extreme levels. While an overbought asset may continue rising, history shows that it is usually one of the most reliable indicators of reversals.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/31/rubrik-stock-has-surged-to-a-record-high-why-it-may-reverse-soon/",
@@ -78,16 +168,16 @@
     {
       "id": "stockanalysis:d0bd081727302c74",
       "titleEn": "Why cybersecurity stocks are rallying again on Thursday?",
-      "summaryEn": null,
+      "summaryEn": "Cybersecurity stocks are extending their rally for a third consecutive session on Thursday as a series of cyberattacks targeting major technology companies and businesses keeps investors focused on the growing demand for digital protection. Palo Alto Networks rose 0.4% in premarket trading, while CrowdStrike CRWD was up 0.85%. Cloudflare advanced 0.75%, while Rubrik jumped 3.6%, building on strong gains during Wednesday's session. The latest rally follows reports of attempted intrusions at Anthropic which took place around the same time when attackers breached two of Google's Gemini AI models' codes.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/why-cybersecurity-stocks-are-rallying-again-on-thursday/",
       "published": null
     },
     {
       "id": "stockanalysis:89ad56cb44eda106",
       "titleEn": "Nvidia stock has more downside than upside in 2027: find out more",
-      "summaryEn": null,
+      "summaryEn": "Nvidia NVDA stock may look increasingly inexpensive heading into 2027, but Seaport Research analyst Jay Goldberg believes investors would be wise to resist the temptation to buy the dip. Speaking with CNBC , Goldberg warned of another potential “leg down” in NVDA citing mounting political risks, deteriorating bargaining power, and competitive pressures that could undermine its profitability. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/31/nvidia-stock-has-more-downside-than-upside-in-2027-find-out-more/",
@@ -96,16 +186,16 @@
     {
       "id": "stockanalysis:7c67e147cf2538ff",
       "titleEn": "Why Nvidia, AMD and Intel stocks are falling in premarket today",
-      "summaryEn": null,
+      "summaryEn": "Nvidia, AMD and Intel stocks fell in premarket trading on Thursday as rising bond yields and concerns over artificial intelligence spending weighed on semiconductor stocks ahead of the final Wall Street session of 2026. Nvidia stock (NASDAQ: NVDA) was down 0.73% at $135.67, while Advanced Micro Devices (NASDAQ: AMD) fell 1.18% to $467.46 and Intel (NASDAQ: INTC) slipped 0.97% to $56.02 in early trading. At 6:03 am ET, Nasdaq 100 futures were down 0.38%, S&P 500 futures declined 0.37%, and Dow futures fell 0.46%.",
       "source": "Stock Analysis",
-      "topic": "MACRO",
+      "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/",
       "published": null
     },
     {
       "id": "stockanalysis:892486e98d2ff764",
       "titleEn": "Musk hits back at SpaceX secretly using Claude to train Grok report: 'Half-truths'",
-      "summaryEn": null,
+      "summaryEn": "Elon Musk has pushed back against a New York Times report alleging that engineers at SpaceX secretly used Anthropic's artificial intelligence models to train its rival chatbot Grok. Dismissing the claims as misleading, Musk said that the disagreement between the companies has been resolved. The NYT report had claimed that SpaceX engineers used Anthropic's Claude models for more than a year to improve Grok.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/musk-hits-back-at-spacex-secretly-using-claude-to-train-grok-report-half-truths/",
@@ -114,7 +204,7 @@
     {
       "id": "stockanalysis:5e3ca45ef151c8d7",
       "titleEn": "Rolls-Royce stock ends the year under pressure: a warning for 2027?",
-      "summaryEn": null,
+      "summaryEn": "Rolls-Royce stock fell in early trading on Thursday, the final session of a year in which the British engineering group’s stock has gained nearly 29% so far. The Rolls-Royce share price was down 1.13% at 1,479.75p at 8:45 am in London, extending Wednesday’s 0.37% decline. Shares in the FTSE 100 company are now trading about 7% below their 52-week high of 1,585.20p.",
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/31/rolls-royce-stock-ends-the-year-under-pressure-a-warning-for-2027/",
@@ -123,7 +213,7 @@
     {
       "id": "stockanalysis:459264aad286c50a",
       "titleEn": "Amodei making security 'top priority' after Anthropic thwarts hacking attempts",
-      "summaryEn": null,
+      "summaryEn": "Anthropic CEO Dario Amodei has pledged to make cybersecurity the company's top priority in 2027 after the artificial intelligence developer thwarted attempts to break into its systems. The announcement came after Reuters reported on Wednesday that Anthropic had detected and blocked hacking attempts around the same time Google disclosed the theft of proprietary code from two of its Gemini AI models. Amodei said the company had avoided being compromised but acknowledged that preventing cyberattacks could involve an element of luck.",
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/amodei-making-security-top-priority-after-anthropic-thwarts-hacking-attempts/",
@@ -154,33 +244,6 @@
       "source": "Stock Analysis",
       "topic": "EV",
       "link": "https://invezz.com/news/2026/12/31/tesla-ford-and-gm-stocks-who-wins-from-trumps-2042-chinese-car-ban/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:2f28d5ef31cc2748",
-      "titleEn": "Trump's surprise copper tariffs send mining stocks soaring",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/31/trumps-surprise-copper-tariffs-send-mining-stocks-soaring/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:6a34bfff43f2ff97",
-      "titleEn": "What to expect from industrial stocks in 2027?",
-      "summaryEn": null,
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/31/what-to-expect-from-industrial-stocks-in-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:c100b1bf043eaaff",
-      "titleEn": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
-      "summaryEn": "(Kitco NewsWire) - Spot gold and silver prices are lower in late-afternoon U.S. trading Wednesday, with gold trading near a five-week low and silver approaching $40 an ounce as the minutes from the Federal Reserve&#x27;s December monetary policy meeting reinforced expectations for further interest rate increases in 2027. North American equity markets also came under selling pressure, while crude oil prices fell sharply following an unexpected increase in U.S. petroleum inventories. Spot gold was last trading at $3,522.00 an ounce, down $20.20, or 0.57%, while silver was trading at $40.320 an ounce, down $0.750, or 1.83%. The gold price in Canadian dollars was trading at C$5,079.25 and the silver price in Canadian dollars was trading at C$58.200 at 4:38 p.m. ET. The minutes from the Federal Reserve&#x27;s December 8-9 monetary policy meeting, published Wednesday afternoon, showed broad support among policymakers for further interest rate increases in 2027 as progress toward the central bank&#x27;s 2% inflation target has stalled. FOMC voters unanimously supported the quarter-point increase in the benchmark federal funds rate to a range of 4.00% to 4.25%, although the deliberations indicated that some policymakers favored a more aggressive approach to containing inflation. Federal Reserve officials expressed concerns about the inflationary implications of elevated energy prices, tariffs and strong investment in artificial intelligence infrastructure. Policymakers generally considered the labor market sufficiently resilient to withstand additional monetary policy tightening, despite recent evidence of weakening employment growth. The minutes reinforced the hawkish message conveyed by the central bank&#x27;s December economic projections, which pointed to additional interest rate increases in 2027.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://www.kitco.com/news/article/2026-12-30/gold-and-silver-extend-losses-hawkish-fed-minutes-sink-wall-street-crude",
       "published": null
     }
   ]
