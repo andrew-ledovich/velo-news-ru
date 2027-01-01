@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T02:57:46.112807Z",
+  "generatedAt": "2027-01-01T10:38:14.067707Z",
   "sourceCount": 1,
-  "count": 28,
+  "count": 25,
   "items": [
     {
       "id": "stockanalysis:1d2371eed47c29d2",
@@ -226,33 +226,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/musk-hits-back-at-spacex-secretly-using-claude-to-train-grok-report-half-truths/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:5e3ca45ef151c8d7",
-      "titleEn": "Rolls-Royce stock ends the year under pressure: a warning for 2027?",
-      "summaryEn": "Rolls-Royce stock fell in early trading on Thursday, the final session of a year in which the British engineering group’s stock has gained nearly 29% so far. The Rolls-Royce share price was down 1.13% at 1,479.75p at 8:45 am in London, extending Wednesday’s 0.37% decline. Shares in the FTSE 100 company are now trading about 7% below their 52-week high of 1,585.20p.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/31/rolls-royce-stock-ends-the-year-under-pressure-a-warning-for-2027/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:459264aad286c50a",
-      "titleEn": "Amodei making security 'top priority' after Anthropic thwarts hacking attempts",
-      "summaryEn": "Anthropic CEO Dario Amodei has pledged to make cybersecurity the company's top priority in 2027 after the artificial intelligence developer thwarted attempts to break into its systems. The announcement came after Reuters reported on Wednesday that Anthropic had detected and blocked hacking attempts around the same time Google disclosed the theft of proprietary code from two of its Gemini AI models. Amodei said the company had avoided being compromised but acknowledged that preventing cyberattacks could involve an element of luck.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/31/amodei-making-security-top-priority-after-anthropic-thwarts-hacking-attempts/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:5f61952cc4661430",
-      "titleEn": "Why Strategy, Coinbase and Robinhood stocks are soaring today",
-      "summaryEn": "Shares of Strategy, Coinbase and Robinhood rallied in overnight trading on Thursday as Bitcoin climbed above $51,000, following signs of progress towards addressing one of the cryptocurrency’s most significant long-term security risks. Strategy stock (NASDAQ: MSTR) jumped 7.91% to $67.36, while Coinbase stock (NASDAQ: COIN) gained 4.50% to $97.50. The rally followed regular-session losses for all three stocks on Wednesday. The respite comes after a bruising year for crypto stocks.",
-      "source": "Stock Analysis",
-      "topic": "CRYPTO",
-      "link": "https://invezz.com/news/2026/12/31/why-strategy-coinbase-and-robinhood-stocks-are-soaring-today/",
       "published": null
     }
   ]
