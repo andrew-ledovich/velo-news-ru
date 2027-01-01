@@ -1,8 +1,17 @@
 {
-  "generatedAt": "2027-01-01T10:38:14.067707Z",
+  "generatedAt": "2027-01-01T18:30:31.209623Z",
   "sourceCount": 1,
   "count": 25,
   "items": [
+    {
+      "id": "stockanalysis:f06d955b65371b50",
+      "titleEn": "Toy sales are booming: 3 stocks to benefit in 2027",
+      "summaryEn": "America’s toy industry is heading into 2027 with an increasingly valuable customer base – adults with disposable income and a growing appetite for collectibles. US toy sales jumped about 20% year-over-year through November 28, comfortably outperforming most other retail categories, according to data from Circana . From collectible trading cards to elaborate building sets, the growing popularity of “kidult” products is helping manufacturers expand beyond their traditional demographic.",
+      "source": "Stock Analysis",
+      "topic": "CRYPTO",
+      "link": "https://invezz.com/news/2027/01/01/toy-sales-are-booming-3-stocks-to-benefit-in-2027/",
+      "published": null
+    },
     {
       "id": "stockanalysis:1d2371eed47c29d2",
       "titleEn": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report",
@@ -217,15 +226,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:892486e98d2ff764",
-      "titleEn": "Musk hits back at SpaceX secretly using Claude to train Grok report: 'Half-truths'",
-      "summaryEn": "Elon Musk has pushed back against a New York Times report alleging that engineers at SpaceX secretly used Anthropic's artificial intelligence models to train its rival chatbot Grok. Dismissing the claims as misleading, Musk said that the disagreement between the companies has been resolved. The NYT report had claimed that SpaceX engineers used Anthropic's Claude models for more than a year to improve Grok.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/31/musk-hits-back-at-spacex-secretly-using-claude-to-train-grok-report-half-truths/",
       "published": null
     }
   ]
