@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T18:30:31.209623Z",
+  "generatedAt": "2027-01-02T00:08:15.017533Z",
   "sourceCount": 1,
-  "count": 25,
+  "count": 24,
   "items": [
     {
       "id": "stockanalysis:f06d955b65371b50",
@@ -217,15 +217,6 @@
       "source": "Stock Analysis",
       "topic": "MACRO",
       "link": "https://invezz.com/news/2026/12/31/nvidia-stock-has-more-downside-than-upside-in-2027-find-out-more/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:7c67e147cf2538ff",
-      "titleEn": "Why Nvidia, AMD and Intel stocks are falling in premarket today",
-      "summaryEn": "Nvidia, AMD and Intel stocks fell in premarket trading on Thursday as rising bond yields and concerns over artificial intelligence spending weighed on semiconductor stocks ahead of the final Wall Street session of 2026. Nvidia stock (NASDAQ: NVDA) was down 0.73% at $135.67, while Advanced Micro Devices (NASDAQ: AMD) fell 1.18% to $467.46 and Intel (NASDAQ: INTC) slipped 0.97% to $56.02 in early trading. At 6:03 am ET, Nasdaq 100 futures were down 0.38%, S&P 500 futures declined 0.37%, and Dow futures fell 0.46%.",
-      "source": "Stock Analysis",
-      "topic": "AI",
-      "link": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/",
       "published": null
     }
   ]
