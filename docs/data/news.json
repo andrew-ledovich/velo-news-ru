@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-02T00:08:15.017533Z",
+  "generatedAt": "2027-01-02T05:57:42.655042Z",
   "sourceCount": 1,
-  "count": 24,
+  "count": 23,
   "items": [
     {
       "id": "stockanalysis:f06d955b65371b50",
@@ -208,15 +208,6 @@
       "source": "Stock Analysis",
       "topic": "AI",
       "link": "https://invezz.com/news/2026/12/31/why-cybersecurity-stocks-are-rallying-again-on-thursday/",
-      "published": null
-    },
-    {
-      "id": "stockanalysis:89ad56cb44eda106",
-      "titleEn": "Nvidia stock has more downside than upside in 2027: find out more",
-      "summaryEn": "Nvidia NVDA stock may look increasingly inexpensive heading into 2027, but Seaport Research analyst Jay Goldberg believes investors would be wise to resist the temptation to buy the dip. Speaking with CNBC , Goldberg warned of another potential “leg down” in NVDA citing mounting political risks, deteriorating bargaining power, and competitive pressures that could undermine its profitability. Go beyond the headlines with the insight serious investors rely on. Start your first month for just $1.99 and cancel anytime.",
-      "source": "Stock Analysis",
-      "topic": "MACRO",
-      "link": "https://invezz.com/news/2026/12/31/nvidia-stock-has-more-downside-than-upside-in-2027-find-out-more/",
       "published": null
     }
   ]
